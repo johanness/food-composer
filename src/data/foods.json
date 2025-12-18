@@ -1,1002 +1,6937 @@
 [
-    {
-        "id": "1",
-        "name": "Chicken Breast (Raw)",
-        "group": "Meat",
-        "nutrition": {
-            "calories": 110,
-            "protein": 23.1,
-            "carbs": 0,
-            "fat": 1.2,
-            "saturatedFat": 0.3,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 65,
-            "potassium": 256,
-            "calcium": 11,
-            "iron": 0.9,
-            "vitaminA": 20,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "2",
-        "name": "Chicken Thigh (Raw, Skinless)",
-        "group": "Meat",
-        "nutrition": {
-            "calories": 120,
-            "protein": 19,
-            "carbs": 0,
-            "fat": 4,
-            "saturatedFat": 1,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 86,
-            "potassium": 230,
-            "calcium": 9,
-            "iron": 0.8,
-            "vitaminA": 30,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "3",
-        "name": "Ground Beef (93% Lean, Raw)",
-        "group": "Meat",
-        "nutrition": {
-            "calories": 152,
-            "protein": 21,
-            "carbs": 0,
-            "fat": 7,
-            "saturatedFat": 3,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 65,
-            "potassium": 300,
-            "calcium": 12,
-            "iron": 2.5,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "4",
-        "name": "Salmon (Raw)",
-        "group": "Fish",
-        "nutrition": {
-            "calories": 208,
-            "protein": 20.4,
-            "carbs": 0,
-            "fat": 13.4,
-            "saturatedFat": 3.1,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 59,
-            "potassium": 363,
-            "calcium": 9,
-            "iron": 0.3,
-            "vitaminA": 50,
-            "vitaminC": 3.9
-        }
-    },
-    {
-        "id": "5",
-        "name": "Tuna (Canned in Water)",
-        "group": "Fish",
-        "nutrition": {
-            "calories": 86,
-            "protein": 19.4,
-            "carbs": 0,
-            "fat": 0.8,
-            "saturatedFat": 0.2,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 250,
-            "potassium": 180,
-            "calcium": 12,
-            "iron": 1.5,
-            "vitaminA": 20,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "6",
-        "name": "Large Egg",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 143,
-            "protein": 12.6,
-            "carbs": 0.7,
-            "fat": 9.5,
-            "saturatedFat": 3.1,
-            "fiber": 0,
-            "sugar": 0.4,
-            "sodium": 142,
-            "potassium": 138,
-            "calcium": 56,
-            "iron": 1.7,
-            "vitaminA": 520,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "7",
-        "name": "Egg White (Raw)",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 52,
-            "protein": 11,
-            "carbs": 0.7,
-            "fat": 0.2,
-            "saturatedFat": 0,
-            "fiber": 0,
-            "sugar": 0.7,
-            "sodium": 166,
-            "potassium": 163,
-            "calcium": 7,
-            "iron": 0.1,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "8",
-        "name": "Greek Yogurt (Non-fat)",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 59,
-            "protein": 10.2,
-            "carbs": 3.6,
-            "fat": 0.4,
-            "saturatedFat": 0.1,
-            "fiber": 0,
-            "sugar": 3.2,
-            "sodium": 36,
-            "potassium": 141,
-            "calcium": 110,
-            "iron": 0.1,
-            "vitaminA": 10,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "9",
-        "name": "Cottage Cheese (Low fat)",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 81,
-            "protein": 11,
-            "carbs": 4,
-            "fat": 2,
-            "saturatedFat": 1,
-            "fiber": 0,
-            "sugar": 3,
-            "sodium": 364,
-            "potassium": 104,
-            "calcium": 83,
-            "iron": 0.1,
-            "vitaminA": 130,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "10",
-        "name": "White Rice (Uncooked)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 365,
-            "protein": 7.1,
-            "carbs": 80,
-            "fat": 0.7,
-            "saturatedFat": 0.2,
-            "fiber": 1.3,
-            "sugar": 0.1,
-            "sodium": 5,
-            "potassium": 115,
-            "calcium": 28,
-            "iron": 0.8,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "11",
-        "name": "Brown Rice (Uncooked)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 367,
-            "protein": 7.5,
-            "carbs": 76,
-            "fat": 3.2,
-            "saturatedFat": 0.6,
-            "fiber": 3.4,
-            "sugar": 0.9,
-            "sodium": 5,
-            "potassium": 268,
-            "calcium": 23,
-            "iron": 1.5,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "12",
-        "name": "Oats (Rolled)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 379,
-            "protein": 13.2,
-            "carbs": 67.7,
-            "fat": 6.5,
-            "saturatedFat": 1,
-            "fiber": 10,
-            "sugar": 1,
-            "sodium": 2,
-            "potassium": 360,
-            "calcium": 52,
-            "iron": 4.3,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "13",
-        "name": "Quinoa (Raw)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 368,
-            "protein": 14,
-            "carbs": 64,
-            "fat": 6,
-            "saturatedFat": 0.7,
-            "fiber": 7,
-            "sugar": 0,
-            "sodium": 5,
-            "potassium": 563,
-            "calcium": 47,
-            "iron": 4.6,
-            "vitaminA": 14,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "14",
-        "name": "Sweet Potato (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 86,
-            "protein": 1.6,
-            "carbs": 20.1,
-            "fat": 0.1,
-            "saturatedFat": 0,
-            "fiber": 3,
-            "sugar": 4.2,
-            "sodium": 55,
-            "potassium": 337,
-            "calcium": 30,
-            "iron": 0.6,
-            "vitaminA": 14187,
-            "vitaminC": 2.4
-        }
-    },
-    {
-        "id": "15",
-        "name": "Potato (Russet, Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 79,
-            "protein": 2,
-            "carbs": 17,
-            "fat": 0.1,
-            "saturatedFat": 0,
-            "fiber": 2.2,
-            "sugar": 0.8,
-            "sodium": 6,
-            "potassium": 421,
-            "calcium": 12,
-            "iron": 0.8,
-            "vitaminA": 0,
-            "vitaminC": 19.7
-        }
-    },
-    {
-        "id": "16",
-        "name": "Whole Wheat Bread",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 250,
-            "protein": 12,
-            "carbs": 43,
-            "fat": 3.5,
-            "saturatedFat": 0.6,
-            "fiber": 6,
-            "sugar": 5,
-            "sodium": 400,
-            "potassium": 190,
-            "calcium": 160,
-            "iron": 2.5,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "17",
-        "name": "Pasta (Semolina, Dry)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 371,
-            "protein": 13,
-            "carbs": 75,
-            "fat": 1.5,
-            "saturatedFat": 0.3,
-            "fiber": 3.2,
-            "sugar": 2.7,
-            "sodium": 6,
-            "potassium": 223,
-            "calcium": 21,
-            "iron": 1.3,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "18",
-        "name": "Broccoli (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 34,
-            "protein": 2.8,
-            "carbs": 6.6,
-            "fat": 0.4,
-            "saturatedFat": 0,
-            "fiber": 2.6,
-            "sugar": 1.7,
-            "sodium": 33,
-            "potassium": 316,
-            "calcium": 47,
-            "iron": 0.7,
-            "vitaminA": 623,
-            "vitaminC": 89.2
-        }
-    },
-    {
-        "id": "19",
-        "name": "Spinach (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 23,
-            "protein": 2.9,
-            "carbs": 3.6,
-            "fat": 0.4,
-            "saturatedFat": 0,
-            "fiber": 2.2,
-            "sugar": 0.4,
-            "sodium": 79,
-            "potassium": 558,
-            "calcium": 99,
-            "iron": 2.7,
-            "vitaminA": 9377,
-            "vitaminC": 28.1
-        }
-    },
-    {
-        "id": "20",
-        "name": "Kale (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 49,
-            "protein": 4.3,
-            "carbs": 8.8,
-            "fat": 0.9,
-            "saturatedFat": 0.1,
-            "fiber": 3.6,
-            "sugar": 2.3,
-            "sodium": 38,
-            "potassium": 491,
-            "calcium": 150,
-            "iron": 1.5,
-            "vitaminA": 9990,
-            "vitaminC": 120
-        }
-    },
-    {
-        "id": "21",
-        "name": "Carrot (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 41,
-            "protein": 0.9,
-            "carbs": 9.6,
-            "fat": 0.2,
-            "saturatedFat": 0,
-            "fiber": 2.8,
-            "sugar": 4.7,
-            "sodium": 69,
-            "potassium": 320,
-            "calcium": 33,
-            "iron": 0.3,
-            "vitaminA": 16706,
-            "vitaminC": 5.9
-        }
-    },
-    {
-        "id": "22",
-        "name": "Cucumber (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 15,
-            "protein": 0.7,
-            "carbs": 3.6,
-            "fat": 0.1,
-            "saturatedFat": 0,
-            "fiber": 0.5,
-            "sugar": 1.7,
-            "sodium": 2,
-            "potassium": 147,
-            "calcium": 16,
-            "iron": 0.3,
-            "vitaminA": 105,
-            "vitaminC": 2.8
-        }
-    },
-    {
-        "id": "23",
-        "name": "Red Bell Pepper (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 31,
-            "protein": 1,
-            "carbs": 6,
-            "fat": 0.3,
-            "saturatedFat": 0,
-            "fiber": 2.1,
-            "sugar": 4.2,
-            "sodium": 2,
-            "potassium": 211,
-            "calcium": 7,
-            "iron": 0.4,
-            "vitaminA": 3131,
-            "vitaminC": 127.7
-        }
-    },
-    {
-        "id": "24",
-        "name": "Avocado",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 160,
-            "protein": 2,
-            "carbs": 8.5,
-            "fat": 14.7,
-            "saturatedFat": 2.1,
-            "fiber": 6.7,
-            "sugar": 0.7,
-            "sodium": 7,
-            "potassium": 485,
-            "calcium": 12,
-            "iron": 0.6,
-            "vitaminA": 146,
-            "vitaminC": 10
-        }
-    },
-    {
-        "id": "25",
-        "name": "Almonds",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 579,
-            "protein": 21.2,
-            "carbs": 21.6,
-            "fat": 49.9,
-            "saturatedFat": 3.8,
-            "fiber": 12.5,
-            "sugar": 4.4,
-            "sodium": 1,
-            "potassium": 733,
-            "calcium": 269,
-            "iron": 3.7,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "26",
-        "name": "Walnuts",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 654,
-            "protein": 15.2,
-            "carbs": 13.7,
-            "fat": 65.2,
-            "saturatedFat": 6.1,
-            "fiber": 6.7,
-            "sugar": 2.6,
-            "sodium": 2,
-            "potassium": 441,
-            "calcium": 98,
-            "iron": 2.9,
-            "vitaminA": 20,
-            "vitaminC": 1.3
-        }
-    },
-    {
-        "id": "27",
-        "name": "Peanut Butter",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 588,
-            "protein": 25.1,
-            "carbs": 20,
-            "fat": 50.4,
-            "saturatedFat": 10,
-            "fiber": 6,
-            "sugar": 9,
-            "sodium": 17,
-            "potassium": 649,
-            "calcium": 43,
-            "iron": 1.9,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "28",
-        "name": "Olive Oil",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 884,
-            "protein": 0,
-            "carbs": 0,
-            "fat": 100,
-            "saturatedFat": 14,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 2,
-            "potassium": 1,
-            "calcium": 1,
-            "iron": 0.6,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "29",
-        "name": "Butter (Salted)",
-        "group": "Fat",
-        "nutrition": {
-            "calories": 717,
-            "protein": 0.9,
-            "carbs": 0.1,
-            "fat": 81,
-            "saturatedFat": 51,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 576,
-            "potassium": 24,
-            "calcium": 24,
-            "iron": 0,
-            "vitaminA": 2499,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "30",
-        "name": "Banana",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 89,
-            "protein": 1.1,
-            "carbs": 22.8,
-            "fat": 0.3,
-            "saturatedFat": 0.1,
-            "fiber": 2.6,
-            "sugar": 12.2,
-            "sodium": 1,
-            "potassium": 358,
-            "calcium": 5,
-            "iron": 0.3,
-            "vitaminA": 64,
-            "vitaminC": 8.7
-        }
-    },
-    {
-        "id": "31",
-        "name": "Apple (with Skin)",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 52,
-            "protein": 0.3,
-            "carbs": 13.8,
-            "fat": 0.2,
-            "saturatedFat": 0,
-            "fiber": 2.4,
-            "sugar": 10.4,
-            "sodium": 1,
-            "potassium": 107,
-            "calcium": 6,
-            "iron": 0.1,
-            "vitaminA": 54,
-            "vitaminC": 4.6
-        }
-    },
-    {
-        "id": "32",
-        "name": "Orange",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 47,
-            "protein": 0.9,
-            "carbs": 11.8,
-            "fat": 0.1,
-            "saturatedFat": 0,
-            "fiber": 2.4,
-            "sugar": 9.4,
-            "sodium": 0,
-            "potassium": 181,
-            "calcium": 40,
-            "iron": 0.1,
-            "vitaminA": 225,
-            "vitaminC": 53.2
-        }
-    },
-    {
-        "id": "33",
-        "name": "Blueberries",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 57,
-            "protein": 0.7,
-            "carbs": 14.5,
-            "fat": 0.3,
-            "saturatedFat": 0,
-            "fiber": 2.4,
-            "sugar": 10,
-            "sodium": 1,
-            "potassium": 77,
-            "calcium": 6,
-            "iron": 0.3,
-            "vitaminA": 54,
-            "vitaminC": 9.7
-        }
-    },
-    {
-        "id": "34",
-        "name": "Strawberries",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 32,
-            "protein": 0.7,
-            "carbs": 7.7,
-            "fat": 0.3,
-            "saturatedFat": 0,
-            "fiber": 2,
-            "sugar": 4.9,
-            "sodium": 1,
-            "potassium": 153,
-            "calcium": 16,
-            "iron": 0.4,
-            "vitaminA": 12,
-            "vitaminC": 58.8
-        }
-    },
-    {
-        "id": "35",
-        "name": "Pineapple",
-        "group": "Fruit",
-        "nutrition": {
-            "calories": 50,
-            "protein": 0.5,
-            "carbs": 13.1,
-            "fat": 0.1,
-            "saturatedFat": 0,
-            "fiber": 1.4,
-            "sugar": 9.9,
-            "sodium": 1,
-            "potassium": 109,
-            "calcium": 13,
-            "iron": 0.3,
-            "vitaminA": 58,
-            "vitaminC": 47.8
-        }
-    },
-    {
-        "id": "36",
-        "name": "Milk (Whole)",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 61,
-            "protein": 3.2,
-            "carbs": 4.8,
-            "fat": 3.3,
-            "saturatedFat": 1.9,
-            "fiber": 0,
-            "sugar": 5.1,
-            "sodium": 43,
-            "potassium": 132,
-            "calcium": 113,
-            "iron": 0,
-            "vitaminA": 162,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "37",
-        "name": "Almond Milk (Unsweetened)",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 13,
-            "protein": 0.4,
-            "carbs": 0.1,
-            "fat": 1.1,
-            "saturatedFat": 0,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 70,
-            "potassium": 65,
-            "calcium": 184,
-            "iron": 0.2,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "38",
-        "name": "Cheddar Cheese",
-        "group": "Dairy/Egg",
-        "nutrition": {
-            "calories": 402,
-            "protein": 25,
-            "carbs": 1.3,
-            "fat": 33,
-            "saturatedFat": 21,
-            "fiber": 0,
-            "sugar": 0.5,
-            "sodium": 621,
-            "potassium": 98,
-            "calcium": 721,
-            "iron": 0.7,
-            "vitaminA": 1002,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "39",
-        "name": "Lentils (Cooked)",
-        "group": "Legume",
-        "nutrition": {
-            "calories": 116,
-            "protein": 9,
-            "carbs": 20,
-            "fat": 0.4,
-            "saturatedFat": 0,
-            "fiber": 7.9,
-            "sugar": 1.8,
-            "sodium": 2,
-            "potassium": 369,
-            "calcium": 19,
-            "iron": 3.3,
-            "vitaminA": 8,
-            "vitaminC": 1.5
-        }
-    },
-    {
-        "id": "40",
-        "name": "Chickpeas (Cooked)",
-        "group": "Legume",
-        "nutrition": {
-            "calories": 164,
-            "protein": 8.9,
-            "carbs": 27,
-            "fat": 2.6,
-            "saturatedFat": 0.3,
-            "fiber": 7.6,
-            "sugar": 4.8,
-            "sodium": 7,
-            "potassium": 291,
-            "calcium": 49,
-            "iron": 2.9,
-            "vitaminA": 1,
-            "vitaminC": 1.3
-        }
-    },
-    {
-        "id": "41",
-        "name": "Black Beans (Cooked)",
-        "group": "Legume",
-        "nutrition": {
-            "calories": 132,
-            "protein": 8.9,
-            "carbs": 23.7,
-            "fat": 0.5,
-            "saturatedFat": 0.1,
-            "fiber": 8.7,
-            "sugar": 0.3,
-            "sodium": 1,
-            "potassium": 355,
-            "calcium": 27,
-            "iron": 2.1,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "42",
-        "name": "Tofu (Firm)",
-        "group": "Legume",
-        "nutrition": {
-            "calories": 76,
-            "protein": 8,
-            "carbs": 1.9,
-            "fat": 4.8,
-            "saturatedFat": 0.7,
-            "fiber": 0.3,
-            "sugar": 0,
-            "sodium": 7,
-            "potassium": 121,
-            "calcium": 350,
-            "iron": 5.4,
-            "vitaminA": 85,
-            "vitaminC": 0.1
-        }
-    },
-    {
-        "id": "43",
-        "name": "Whey Protein Powder",
-        "group": "Supplement",
-        "nutrition": {
-            "calories": 393,
-            "protein": 78,
-            "carbs": 6,
-            "fat": 6,
-            "saturatedFat": 3,
-            "fiber": 0,
-            "sugar": 3,
-            "sodium": 200,
-            "potassium": 500,
-            "calcium": 400,
-            "iron": 1,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "44",
-        "name": "Honey",
-        "group": "Condiment",
-        "nutrition": {
-            "calories": 304,
-            "protein": 0.3,
-            "carbs": 82,
-            "fat": 0,
-            "saturatedFat": 0,
-            "fiber": 0.2,
-            "sugar": 82,
-            "sodium": 4,
-            "potassium": 52,
-            "calcium": 6,
-            "iron": 0.4,
-            "vitaminA": 0,
-            "vitaminC": 0.5
-        }
-    },
-    {
-        "id": "45",
-        "name": "Maple Syrup",
-        "group": "Condiment",
-        "nutrition": {
-            "calories": 260,
-            "protein": 0,
-            "carbs": 67,
-            "fat": 0,
-            "saturatedFat": 0,
-            "fiber": 0,
-            "sugar": 60,
-            "sodium": 12,
-            "potassium": 212,
-            "calcium": 102,
-            "iron": 0.1,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "46",
-        "name": "Dark Chocolate (70%)",
-        "group": "Sweet",
-        "nutrition": {
-            "calories": 598,
-            "protein": 7.8,
-            "carbs": 46,
-            "fat": 43,
-            "saturatedFat": 24,
-            "fiber": 11,
-            "sugar": 24,
-            "sodium": 20,
-            "potassium": 715,
-            "calcium": 73,
-            "iron": 12,
-            "vitaminA": 39,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "47",
-        "name": "Popcorn (Air Popped)",
-        "group": "Grains",
-        "nutrition": {
-            "calories": 387,
-            "protein": 13,
-            "carbs": 78,
-            "fat": 4.5,
-            "saturatedFat": 0.6,
-            "fiber": 15,
-            "sugar": 0.9,
-            "sodium": 8,
-            "potassium": 274,
-            "calcium": 7,
-            "iron": 3.2,
-            "vitaminA": 196,
-            "vitaminC": 0
-        }
-    },
-    {
-        "id": "48",
-        "name": "Mushrooms (White, Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 22,
-            "protein": 3.1,
-            "carbs": 3.3,
-            "fat": 0.3,
-            "saturatedFat": 0,
-            "fiber": 1,
-            "sugar": 2,
-            "sodium": 5,
-            "potassium": 318,
-            "calcium": 3,
-            "iron": 0.5,
-            "vitaminA": 0,
-            "vitaminC": 2.1
-        }
-    },
-    {
-        "id": "49",
-        "name": "Zucchini (Raw)",
-        "group": "Vegetable",
-        "nutrition": {
-            "calories": 17,
-            "protein": 1.2,
-            "carbs": 3.1,
-            "fat": 0.3,
-            "saturatedFat": 0.1,
-            "fiber": 1,
-            "sugar": 2.5,
-            "sodium": 8,
-            "potassium": 261,
-            "calcium": 16,
-            "iron": 0.4,
-            "vitaminA": 200,
-            "vitaminC": 17.9
-        }
-    },
-    {
-        "id": "50",
-        "name": "Shrimp (Cooked)",
-        "group": "Fish",
-        "nutrition": {
-            "calories": 99,
-            "protein": 24,
-            "carbs": 0.2,
-            "fat": 0.3,
-            "saturatedFat": 0.1,
-            "fiber": 0,
-            "sugar": 0,
-            "sodium": 111,
-            "potassium": 259,
-            "calcium": 70,
-            "iron": 0.5,
-            "vitaminA": 0,
-            "vitaminC": 0
-        }
+  {
+    "id": "178",
+    "name": "Almond butter, creamy",
+    "nutrition": {
+      "calories": 645,
+      "protein": 20.8,
+      "carbs": 21.2,
+      "fat": 53,
+      "saturatedFat": 4.25,
+      "fiber": 9.72,
+      "sugar": 0,
+      "sodium": 0.996,
+      "potassium": 745,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 264,
+      "iron": 4.11
     }
+  },
+  {
+    "id": "160",
+    "name": "Almond milk, unsweetened, plain, refrigerated",
+    "nutrition": {
+      "calories": 19.3,
+      "protein": 0.656,
+      "carbs": 0.671,
+      "fat": 1.56,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 59.2,
+      "potassium": 49.3,
+      "vitaminA": 60.9,
+      "vitaminC": 0,
+      "calcium": 158,
+      "iron": 0.125
+    }
+  },
+  {
+    "id": "136",
+    "name": "Almond milk, unsweetened, plain, shelf stable",
+    "nutrition": {
+      "calories": 14.6,
+      "protein": 0.555,
+      "carbs": 0.337,
+      "fat": 1.22,
+      "saturatedFat": 0.104,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 59.6,
+      "potassium": 30.8,
+      "vitaminA": 41.4,
+      "vitaminC": 0,
+      "calcium": 173,
+      "iron": 0.29
+    }
+  },
+  {
+    "id": "341",
+    "name": "Anchovies, canned in olive oil, with salt, drained",
+    "nutrition": {
+      "calories": 206,
+      "protein": 26.9,
+      "carbs": 2.41,
+      "fat": 9.85,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 5400,
+      "potassium": 298,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 240,
+      "iron": 2.69
+    }
+  },
+  {
+    "id": "144",
+    "name": "Apple juice, with added vitamin C, from concentrate, shelf stable",
+    "nutrition": {
+      "calories": 48.4,
+      "protein": 0.086,
+      "carbs": 11.4,
+      "fat": 0.286,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 10.3,
+      "sodium": 4.87,
+      "potassium": 95.9,
+      "vitaminA": 0,
+      "vitaminC": 51.2,
+      "calcium": 7.1,
+      "iron": 0.04
+    }
+  },
+  {
+    "id": "123",
+    "name": "Apples, fuji, with skin, raw",
+    "nutrition": {
+      "calories": 64.7,
+      "protein": 0.148,
+      "carbs": 15.7,
+      "fat": 0.162,
+      "saturatedFat": 0,
+      "fiber": 2.08,
+      "sugar": 13.3,
+      "sodium": 1.01,
+      "potassium": 104,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.98,
+      "iron": 0.015
+    }
+  },
+  {
+    "id": "124",
+    "name": "Apples, gala, with skin, raw",
+    "nutrition": {
+      "calories": 61,
+      "protein": 0.133,
+      "carbs": 14.8,
+      "fat": 0.15,
+      "saturatedFat": 0,
+      "fiber": 2.11,
+      "sugar": 11.8,
+      "sodium": 0.279,
+      "potassium": 106,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.64,
+      "iron": 0.06
+    }
+  },
+  {
+    "id": "125",
+    "name": "Apples, granny smith, with skin, raw",
+    "nutrition": {
+      "calories": 58.9,
+      "protein": 0.266,
+      "carbs": 14.1,
+      "fat": 0.138,
+      "saturatedFat": 0,
+      "fiber": 2.51,
+      "sugar": 10.7,
+      "sodium": 0,
+      "potassium": 116,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.48,
+      "iron": 0.07
+    }
+  },
+  {
+    "id": "126",
+    "name": "Apples, honeycrisp, with skin, raw",
+    "nutrition": {
+      "calories": 60,
+      "protein": 0.102,
+      "carbs": 14.7,
+      "fat": 0.1,
+      "saturatedFat": 0,
+      "fiber": 1.72,
+      "sugar": 12.4,
+      "sodium": 0.138,
+      "potassium": 98,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.87,
+      "iron": 0
+    }
+  },
+  {
+    "id": "122",
+    "name": "Apples, red delicious, with skin, raw",
+    "nutrition": {
+      "calories": 61.8,
+      "protein": 0.188,
+      "carbs": 14.8,
+      "fat": 0.212,
+      "saturatedFat": 0,
+      "fiber": 2.04,
+      "sugar": 12.2,
+      "sodium": 0,
+      "potassium": 95.3,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.66,
+      "iron": 0
+    }
+  },
+  {
+    "id": "210",
+    "name": "Applesauce, unsweetened, with added vitamin C",
+    "nutrition": {
+      "calories": 51.6,
+      "protein": 0.273,
+      "carbs": 12.3,
+      "fat": 0.162,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 9.66,
+      "sodium": 0.504,
+      "potassium": 108,
+      "vitaminA": 0,
+      "vitaminC": 43.7,
+      "calcium": 3.82,
+      "iron": 0.045
+    }
+  },
+  {
+    "id": "288",
+    "name": "Apricot, with skin, raw",
+    "nutrition": {
+      "calories": 48.4,
+      "protein": 0.961,
+      "carbs": 10.2,
+      "fat": 0.405,
+      "saturatedFat": 0,
+      "fiber": 1.51,
+      "sugar": 6.25,
+      "sodium": 0,
+      "potassium": 231,
+      "vitaminA": 0,
+      "vitaminC": 3.07,
+      "calcium": 11.6,
+      "iron": 0.163
+    }
+  },
+  {
+    "id": "295",
+    "name": "Arugula, baby, raw",
+    "nutrition": {
+      "calories": 31,
+      "protein": 1.65,
+      "carbs": 5.37,
+      "fat": 0.325,
+      "saturatedFat": 0,
+      "fiber": 2.28,
+      "sugar": 0,
+      "sodium": 86.9,
+      "potassium": 407,
+      "vitaminA": 0,
+      "vitaminC": 101,
+      "calcium": 204,
+      "iron": 1.39
+    }
+  },
+  {
+    "id": "296",
+    "name": "Asparagus, green, raw",
+    "nutrition": {
+      "calories": 28.1,
+      "protein": 1.44,
+      "carbs": 5.1,
+      "fat": 0.216,
+      "saturatedFat": 0,
+      "fiber": 1.88,
+      "sugar": 0,
+      "sodium": 2.46,
+      "potassium": 278,
+      "vitaminA": 0,
+      "vitaminC": 9.15,
+      "calcium": 20.6,
+      "iron": 0.444
+    }
+  },
+  {
+    "id": "297",
+    "name": "Avocado, Hass, peeled, raw",
+    "nutrition": {
+      "calories": 223,
+      "protein": 1.81,
+      "carbs": 8.32,
+      "fat": 20.3,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 576,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14.5,
+      "iron": 0.613
+    }
+  },
+  {
+    "id": "120",
+    "name": "Bananas, overripe, raw",
+    "nutrition": {
+      "calories": 85,
+      "protein": 0.73,
+      "carbs": 20.1,
+      "fat": 0.22,
+      "saturatedFat": 0,
+      "fiber": 1.7,
+      "sugar": 15.8,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 1,
+      "vitaminC": 9.7,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "121",
+    "name": "Bananas, ripe and slightly ripe, raw",
+    "nutrition": {
+      "calories": 97,
+      "protein": 0.74,
+      "carbs": 23,
+      "fat": 0.29,
+      "saturatedFat": 0,
+      "fiber": 1.7,
+      "sugar": 15.8,
+      "sodium": 0,
+      "potassium": 326,
+      "vitaminA": 1,
+      "vitaminC": 12.3,
+      "calcium": 5,
+      "iron": 0
+    }
+  },
+  {
+    "id": "241",
+    "name": "Beans, black, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 118,
+      "protein": 6.91,
+      "carbs": 19.8,
+      "fat": 1.27,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 218,
+      "potassium": 253,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 43.3,
+      "iron": 1.69
+    }
+  },
+  {
+    "id": "243",
+    "name": "Beans, cannellini, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 115,
+      "protein": 7.41,
+      "carbs": 18.8,
+      "fat": 1.17,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 164,
+      "potassium": 203,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 69.2,
+      "iron": 1.4
+    }
+  },
+  {
+    "id": "237",
+    "name": "Beans, cannellini, dry",
+    "nutrition": {
+      "calories": 345,
+      "protein": 21.6,
+      "carbs": 59.8,
+      "fat": 2.2,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1420,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 143,
+      "iron": 6.67
+    }
+  },
+  {
+    "id": "89",
+    "name": "Beans, Dry, Black (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.4,
+      "carbs": 0,
+      "fat": 1.45,
+      "saturatedFat": 0,
+      "fiber": 4.2,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1540,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 191,
+      "iron": 5.34
+    }
+  },
+  {
+    "id": "78",
+    "name": "Beans, Dry, Brown (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 25.6,
+      "carbs": 0,
+      "fat": 1.12,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1580,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 158,
+      "iron": 4.7
+    }
+  },
+  {
+    "id": "81",
+    "name": "Beans, Dry, Carioca (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 25.2,
+      "carbs": 0,
+      "fat": 1.44,
+      "saturatedFat": 0,
+      "fiber": 4.5,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1390,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 194,
+      "iron": 5.87
+    }
+  },
+  {
+    "id": "82",
+    "name": "Beans, Dry, Cranberry (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.4,
+      "carbs": 0,
+      "fat": 1.23,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1340,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 152,
+      "iron": 5.26
+    }
+  },
+  {
+    "id": "85",
+    "name": "Beans, Dry, Dark Red Kidney (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 25.9,
+      "carbs": 0,
+      "fat": 1.31,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1490,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 98,
+      "iron": 6.58
+    }
+  },
+  {
+    "id": "77",
+    "name": "Beans, Dry, Flor de Mayo (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 23.3,
+      "carbs": 0,
+      "fat": 0.86,
+      "saturatedFat": 0,
+      "fiber": 4,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1490,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 180,
+      "iron": 4.47
+    }
+  },
+  {
+    "id": "91",
+    "name": "Beans, Dry, Great Northern (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.7,
+      "carbs": 0,
+      "fat": 1.24,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1520,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 192,
+      "iron": 5.48
+    }
+  },
+  {
+    "id": "83",
+    "name": "Beans, Dry, Light Red Kidney (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 25,
+      "carbs": 0,
+      "fat": 1.03,
+      "saturatedFat": 0,
+      "fiber": 4.5,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1540,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 103,
+      "iron": 6.95
+    }
+  },
+  {
+    "id": "80",
+    "name": "Beans, Dry, Light Tan (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.6,
+      "carbs": 0,
+      "fat": 1.28,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1230,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 98,
+      "iron": 7.29
+    }
+  },
+  {
+    "id": "75",
+    "name": "Beans, Dry, Medium Red (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 25.5,
+      "carbs": 0,
+      "fat": 1.04,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1490,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 193,
+      "iron": 6.27
+    }
+  },
+  {
+    "id": "86",
+    "name": "Beans, Dry, Navy (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.1,
+      "carbs": 0,
+      "fat": 1.51,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1470,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 229,
+      "iron": 5.29
+    }
+  },
+  {
+    "id": "84",
+    "name": "Beans, Dry, Pink (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 23.4,
+      "carbs": 0,
+      "fat": 1.2,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1490,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 137,
+      "iron": 5.46
+    }
+  },
+  {
+    "id": "90",
+    "name": "Beans, Dry, Pinto (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 23.7,
+      "carbs": 0,
+      "fat": 1.24,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1510,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 161,
+      "iron": 5.4
+    }
+  },
+  {
+    "id": "76",
+    "name": "Beans, Dry, Red (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 21.3,
+      "carbs": 0,
+      "fat": 1.16,
+      "saturatedFat": 0,
+      "fiber": 4,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1540,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 148,
+      "iron": 5.05
+    }
+  },
+  {
+    "id": "88",
+    "name": "Beans, Dry, Small Red (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 23.5,
+      "carbs": 0,
+      "fat": 1.28,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1520,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 149,
+      "iron": 4.95
+    }
+  },
+  {
+    "id": "87",
+    "name": "Beans, Dry, Small White (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 24.5,
+      "carbs": 0,
+      "fat": 1.32,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1540,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 236,
+      "iron": 4.93
+    }
+  },
+  {
+    "id": "79",
+    "name": "Beans, Dry, Tan (0% moisture)",
+    "nutrition": {
+      "calories": 0,
+      "protein": 26.8,
+      "carbs": 0,
+      "fat": 1.14,
+      "saturatedFat": 0,
+      "fiber": 4.4,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1620,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 178,
+      "iron": 5.85
+    }
+  },
+  {
+    "id": "250",
+    "name": "Beans, great northern, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 117,
+      "protein": 7.03,
+      "carbs": 19.3,
+      "fat": 1.27,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 223,
+      "potassium": 213,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 67.2,
+      "iron": 1.38
+    }
+  },
+  {
+    "id": "245",
+    "name": "Beans, kidney, dark red, canned, sodium added, sugar added, drained and rinsed",
+    "nutrition": {
+      "calories": 127,
+      "protein": 7.8,
+      "carbs": 21,
+      "fat": 1.26,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 172,
+      "potassium": 227,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 56.9,
+      "iron": 1.44
+    }
+  },
+  {
+    "id": "246",
+    "name": "Beans, kidney, light red, canned, sodium added, sugar added, drained and rinsed",
+    "nutrition": {
+      "calories": 127,
+      "protein": 7.31,
+      "carbs": 21.4,
+      "fat": 1.3,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 158,
+      "potassium": 209,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 60.2,
+      "iron": 1.3
+    }
+  },
+  {
+    "id": "242",
+    "name": "Beans, navy, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 119,
+      "protein": 6.57,
+      "carbs": 20,
+      "fat": 1.4,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 190,
+      "potassium": 184,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 63.9,
+      "iron": 1.6
+    }
+  },
+  {
+    "id": "248",
+    "name": "Beans, pinto, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 117,
+      "protein": 6.69,
+      "carbs": 19.6,
+      "fat": 1.27,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 202,
+      "potassium": 210,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 55.2,
+      "iron": 1.28
+    }
+  },
+  {
+    "id": "3",
+    "name": "Beans, snap, green, canned, regular pack, drained solids",
+    "nutrition": {
+      "calories": 21,
+      "protein": 1.04,
+      "carbs": 4.11,
+      "fat": 0.39,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 1.29,
+      "sodium": 282,
+      "potassium": 97,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 36,
+      "iron": 0.78
+    }
+  },
+  {
+    "id": "196",
+    "name": "Beans, snap, green, raw",
+    "nutrition": {
+      "calories": 40,
+      "protein": 1.97,
+      "carbs": 7.41,
+      "fat": 0.275,
+      "saturatedFat": 0,
+      "fiber": 3.01,
+      "sugar": 2.33,
+      "sodium": 0,
+      "potassium": 290,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 40,
+      "iron": 0.652
+    }
+  },
+  {
+    "id": "257",
+    "name": "Beef, chuck, roast, boneless, choice, raw",
+    "nutrition": {
+      "calories": 232,
+      "protein": 18.4,
+      "carbs": 0,
+      "fat": 17.8,
+      "saturatedFat": 6.34,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 48.4,
+      "potassium": 281,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.58,
+      "iron": 2.06
+    }
+  },
+  {
+    "id": "258",
+    "name": "Beef, flank, steak, boneless, choice, raw",
+    "nutrition": {
+      "calories": 164,
+      "protein": 20.1,
+      "carbs": 0,
+      "fat": 9.4,
+      "saturatedFat": 3.55,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 51.3,
+      "potassium": 332,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.84,
+      "iron": 1.83
+    }
+  },
+  {
+    "id": "223",
+    "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+    "nutrition": {
+      "calories": 243,
+      "protein": 17.5,
+      "carbs": 0,
+      "fat": 19.4,
+      "saturatedFat": 6.84,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 54.9,
+      "potassium": 273,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.89,
+      "iron": 1.96
+    }
+  },
+  {
+    "id": "222",
+    "name": "Beef, ground, 90% lean meat / 10% fat, raw",
+    "nutrition": {
+      "calories": 185,
+      "protein": 18.2,
+      "carbs": 0,
+      "fat": 12.8,
+      "saturatedFat": 5.05,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 61.6,
+      "potassium": 281,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 7.14,
+      "iron": 2.13
+    }
+  },
+  {
+    "id": "45",
+    "name": "Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted",
+    "nutrition": {
+      "calories": 176,
+      "protein": 27.7,
+      "carbs": 0,
+      "fat": 6.36,
+      "saturatedFat": 2.47,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 54,
+      "potassium": 352,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13,
+      "iron": 3.04
+    }
+  },
+  {
+    "id": "46",
+    "name": "Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, choice, raw",
+    "nutrition": {
+      "calories": 155,
+      "protein": 22.8,
+      "carbs": 0,
+      "fat": 6.39,
+      "saturatedFat": 2.56,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 45,
+      "potassium": 282,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 15,
+      "iron": 1.9
+    }
+  },
+  {
+    "id": "255",
+    "name": "Beef, ribeye, steak, boneless, choice, raw",
+    "nutrition": {
+      "calories": 254,
+      "protein": 18.7,
+      "carbs": 0,
+      "fat": 20,
+      "saturatedFat": 7.97,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 42.5,
+      "potassium": 288,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.17,
+      "iron": 1.64
+    }
+  },
+  {
+    "id": "47",
+    "name": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+    "nutrition": {
+      "calories": 122,
+      "protein": 23.4,
+      "carbs": 0,
+      "fat": 2.48,
+      "saturatedFat": 0.953,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 50,
+      "potassium": 312,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13,
+      "iron": 1.37
+    }
+  },
+  {
+    "id": "48",
+    "name": "Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+    "nutrition": {
+      "calories": 123,
+      "protein": 23.7,
+      "carbs": 0,
+      "fat": 2.41,
+      "saturatedFat": 0.924,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 55,
+      "potassium": 316,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13,
+      "iron": 2.34
+    }
+  },
+  {
+    "id": "256",
+    "name": "Beef, round, top round, boneless, choice, raw",
+    "nutrition": {
+      "calories": 141,
+      "protein": 21.5,
+      "carbs": 0.852,
+      "fat": 5.7,
+      "saturatedFat": 1.7,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 45.5,
+      "potassium": 352,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.07,
+      "iron": 1.9
+    }
+  },
+  {
+    "id": "323",
+    "name": "Beef, short loin (NY strip steak), raw",
+    "nutrition": {
+      "calories": 190,
+      "protein": 21.3,
+      "carbs": 0.221,
+      "fat": 11.5,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 43.1,
+      "potassium": 323,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.04,
+      "iron": 1.61
+    }
+  },
+  {
+    "id": "49",
+    "name": "Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8\" fat, select, raw",
+    "nutrition": {
+      "calories": 145,
+      "protein": 22.7,
+      "carbs": 0,
+      "fat": 5.32,
+      "saturatedFat": 2.07,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 43,
+      "potassium": 266,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 19,
+      "iron": 2.26
+    }
+  },
+  {
+    "id": "50",
+    "name": "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled",
+    "nutrition": {
+      "calories": 219,
+      "protein": 27.3,
+      "carbs": 0,
+      "fat": 11.4,
+      "saturatedFat": 4.68,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 67,
+      "potassium": 283,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 19,
+      "iron": 3.53
+    }
+  },
+  {
+    "id": "324",
+    "name": "Beef, tenderloin steak, raw",
+    "nutrition": {
+      "calories": 143,
+      "protein": 21.1,
+      "carbs": 0.18,
+      "fat": 6.46,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 44.8,
+      "potassium": 345,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.09,
+      "iron": 2.53
+    }
+  },
+  {
+    "id": "325",
+    "name": "Beef, top sirloin steak, raw",
+    "nutrition": {
+      "calories": 140,
+      "protein": 22,
+      "carbs": 0.218,
+      "fat": 5.71,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 42.8,
+      "potassium": 349,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.7,
+      "iron": 2.22
+    }
+  },
+  {
+    "id": "342",
+    "name": "Beet greens, raw",
+    "nutrition": {
+      "calories": 26.4,
+      "protein": 1.61,
+      "carbs": 4.66,
+      "fat": 0.144,
+      "saturatedFat": 0,
+      "fiber": 2.58,
+      "sugar": 0.89,
+      "sodium": 280,
+      "potassium": 369,
+      "vitaminA": 0,
+      "vitaminC": 8.58,
+      "calcium": 72.8,
+      "iron": 3.16
+    }
+  },
+  {
+    "id": "281",
+    "name": "Beets, raw",
+    "nutrition": {
+      "calories": 44.6,
+      "protein": 1.69,
+      "carbs": 8.79,
+      "fat": 0.302,
+      "saturatedFat": 0,
+      "fiber": 3.12,
+      "sugar": 5.1,
+      "sodium": 112,
+      "potassium": 342,
+      "vitaminA": 0,
+      "vitaminC": 4.6,
+      "calcium": 13.8,
+      "iron": 0.428
+    }
+  },
+  {
+    "id": "322",
+    "name": "Bison, ground, raw",
+    "nutrition": {
+      "calories": 159,
+      "protein": 19.9,
+      "carbs": -0.15,
+      "fat": 8.88,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 55.7,
+      "potassium": 301,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.83,
+      "iron": 2.17
+    }
+  },
+  {
+    "id": "332",
+    "name": "Blackberries, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.53,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 5.3,
+      "sugar": 6.52,
+      "sodium": 1.55,
+      "potassium": 167,
+      "vitaminA": 0,
+      "vitaminC": 15.4,
+      "calcium": 15.4,
+      "iron": 0.208
+    }
+  },
+  {
+    "id": "249",
+    "name": "Blackeye pea, canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 116,
+      "protein": 6.92,
+      "carbs": 19.2,
+      "fat": 1.3,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 227,
+      "potassium": 138,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 27.8,
+      "iron": 1.08
+    }
+  },
+  {
+    "id": "240",
+    "name": "Blackeye pea, dry",
+    "nutrition": {
+      "calories": 354,
+      "protein": 21.2,
+      "carbs": 61.8,
+      "fat": 2.42,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 3.46,
+      "potassium": 1240,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 71.4,
+      "iron": 5.93
+    }
+  },
+  {
+    "id": "207",
+    "name": "Blueberries, raw",
+    "nutrition": {
+      "calories": 63.9,
+      "protein": 0.703,
+      "carbs": 14.6,
+      "fat": 0.306,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 9.36,
+      "sodium": 0,
+      "potassium": 85.6,
+      "vitaminA": 0,
+      "vitaminC": 8.06,
+      "calcium": 11.7,
+      "iron": 0.34
+    }
+  },
+  {
+    "id": "17",
+    "name": "Bread, white, commercially prepared",
+    "nutrition": {
+      "calories": 270,
+      "protein": 9.43,
+      "carbs": 49.2,
+      "fat": 3.59,
+      "saturatedFat": 0.821,
+      "fiber": 2.3,
+      "sugar": 5.34,
+      "sodium": 477,
+      "potassium": 117,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 211,
+      "iron": 3.36
+    }
+  },
+  {
+    "id": "44",
+    "name": "Bread, whole-wheat, commercially prepared",
+    "nutrition": {
+      "calories": 254,
+      "protein": 12.3,
+      "carbs": 43.1,
+      "fat": 3.55,
+      "saturatedFat": 0.732,
+      "fiber": 6,
+      "sugar": 4.41,
+      "sodium": 450,
+      "potassium": 250,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 163,
+      "iron": 2.56
+    }
+  },
+  {
+    "id": "92",
+    "name": "Broccoli, raw",
+    "nutrition": {
+      "calories": 31,
+      "protein": 2.57,
+      "carbs": 6.27,
+      "fat": 0.34,
+      "saturatedFat": 0.039,
+      "fiber": 2.4,
+      "sugar": 1.4,
+      "sodium": 36,
+      "potassium": 303,
+      "vitaminA": 8,
+      "vitaminC": 91.3,
+      "calcium": 46,
+      "iron": 0.69
+    }
+  },
+  {
+    "id": "280",
+    "name": "Brussels sprouts, raw",
+    "nutrition": {
+      "calories": 59.5,
+      "protein": 3.98,
+      "carbs": 9.62,
+      "fat": 0.565,
+      "saturatedFat": 0,
+      "fiber": 4.78,
+      "sugar": 0,
+      "sodium": 25.7,
+      "potassium": 477,
+      "vitaminA": 0,
+      "vitaminC": 143,
+      "calcium": 38.6,
+      "iron": 0.73
+    }
+  },
+  {
+    "id": "218",
+    "name": "Buckwheat, whole grain",
+    "nutrition": {
+      "calories": 356,
+      "protein": 11.1,
+      "carbs": 71.1,
+      "fat": 3.04,
+      "saturatedFat": 0,
+      "fiber": 4.05,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 414,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13.6,
+      "iron": 2.44
+    }
+  },
+  {
+    "id": "293",
+    "name": "Bulgur, dry, raw",
+    "nutrition": {
+      "calories": 372,
+      "protein": 11.8,
+      "carbs": 75.9,
+      "fat": 2.42,
+      "saturatedFat": 0,
+      "fiber": 11.7,
+      "sugar": 0,
+      "sodium": 2.18,
+      "potassium": 358,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 34.1,
+      "iron": 2.62
+    }
+  },
+  {
+    "id": "110",
+    "name": "Butter, stick, salted",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 82.2,
+      "saturatedFat": 45.6,
+      "fiber": 0,
+      "sugar": 0.58,
+      "sodium": 524,
+      "potassium": 23,
+      "vitaminA": 758,
+      "vitaminC": 0,
+      "calcium": 21,
+      "iron": 0.06
+    }
+  },
+  {
+    "id": "102",
+    "name": "Butter, stick, unsalted",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 81.5,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 10,
+      "potassium": 19,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14,
+      "iron": 0.03
+    }
+  },
+  {
+    "id": "168",
+    "name": "Buttermilk, low fat",
+    "nutrition": {
+      "calories": 42.8,
+      "protein": 3.46,
+      "carbs": 4.81,
+      "fat": 1.08,
+      "saturatedFat": 0.552,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 92.5,
+      "potassium": 158,
+      "vitaminA": 36,
+      "vitaminC": 0,
+      "calcium": 120,
+      "iron": 0.013
+    }
+  },
+  {
+    "id": "277",
+    "name": "Cabbage, bok choy, raw",
+    "nutrition": {
+      "calories": 20.3,
+      "protein": 1.02,
+      "carbs": 3.51,
+      "fat": 0.234,
+      "saturatedFat": 0,
+      "fiber": 1.26,
+      "sugar": 0,
+      "sodium": 14.3,
+      "potassium": 228,
+      "vitaminA": 0,
+      "vitaminC": 30.3,
+      "calcium": 61.9,
+      "iron": 0.439
+    }
+  },
+  {
+    "id": "203",
+    "name": "Cabbage, green, raw",
+    "nutrition": {
+      "calories": 31.4,
+      "protein": 0.961,
+      "carbs": 6.38,
+      "fat": 0.228,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 16.1,
+      "potassium": 207,
+      "vitaminA": 0,
+      "vitaminC": 40.3,
+      "calcium": 41.8,
+      "iron": 0.066
+    }
+  },
+  {
+    "id": "334",
+    "name": "Cabbage, napa, leaf, destemmed, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.06,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 1.2,
+      "sugar": 2.77,
+      "sodium": 12.6,
+      "potassium": 235,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 35,
+      "iron": 0.255
+    }
+  },
+  {
+    "id": "204",
+    "name": "Cabbage, red, raw",
+    "nutrition": {
+      "calories": 34.1,
+      "protein": 1.24,
+      "carbs": 6.79,
+      "fat": 0.214,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 11.7,
+      "potassium": 269,
+      "vitaminA": 0,
+      "vitaminC": 53.9,
+      "calcium": 31,
+      "iron": 0
+    }
+  },
+  {
+    "id": "163",
+    "name": "Carrots, baby, raw",
+    "nutrition": {
+      "calories": 40.8,
+      "protein": 0.805,
+      "carbs": 9.08,
+      "fat": 0.138,
+      "saturatedFat": 0,
+      "fiber": 2.69,
+      "sugar": 0,
+      "sodium": 62.7,
+      "potassium": 237,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 42.2,
+      "iron": 0.088
+    }
+  },
+  {
+    "id": "51",
+    "name": "Carrots, frozen, unprepared",
+    "nutrition": {
+      "calories": 37,
+      "protein": 0.81,
+      "carbs": 7.92,
+      "fat": 0.47,
+      "saturatedFat": 0,
+      "fiber": 3.2,
+      "sugar": 4.2,
+      "sodium": 66,
+      "potassium": 210,
+      "vitaminA": 0,
+      "vitaminC": 2.2,
+      "calcium": 33,
+      "iron": 0.43
+    }
+  },
+  {
+    "id": "162",
+    "name": "Carrots, mature, raw",
+    "nutrition": {
+      "calories": 48,
+      "protein": 0.941,
+      "carbs": 10.3,
+      "fat": 0.351,
+      "saturatedFat": 0,
+      "fiber": 3.1,
+      "sugar": 0,
+      "sodium": 86.6,
+      "potassium": 280,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 30.5,
+      "iron": 0.15
+    }
+  },
+  {
+    "id": "278",
+    "name": "Cauliflower, raw",
+    "nutrition": {
+      "calories": 27.6,
+      "protein": 1.64,
+      "carbs": 4.72,
+      "fat": 0.238,
+      "saturatedFat": 0,
+      "fiber": 1.95,
+      "sugar": 0,
+      "sodium": 20,
+      "potassium": 274,
+      "vitaminA": 0,
+      "vitaminC": 67.1,
+      "calcium": 20.4,
+      "iron": 0.334
+    }
+  },
+  {
+    "id": "201",
+    "name": "Celery, raw",
+    "nutrition": {
+      "calories": 16.7,
+      "protein": 0.492,
+      "carbs": 3.32,
+      "fat": 0.162,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 97.2,
+      "potassium": 265,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 46.3,
+      "iron": 0
+    }
+  },
+  {
+    "id": "74",
+    "name": "Cheese, American, restaurant",
+    "nutrition": {
+      "calories": 375,
+      "protein": 17.5,
+      "carbs": 6.35,
+      "fat": 31.1,
+      "saturatedFat": 17.7,
+      "fiber": 0,
+      "sugar": 3.76,
+      "sodium": 1600,
+      "potassium": 173,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 508,
+      "iron": 0.24
+    }
+  },
+  {
+    "id": "22",
+    "name": "Cheese, cheddar",
+    "nutrition": {
+      "calories": 408,
+      "protein": 23.3,
+      "carbs": 2.44,
+      "fat": 34,
+      "saturatedFat": 19.2,
+      "fiber": 0,
+      "sugar": 0.33,
+      "sodium": 654,
+      "potassium": 77,
+      "vitaminA": 316,
+      "vitaminC": 0,
+      "calcium": 707,
+      "iron": 0.16
+    }
+  },
+  {
+    "id": "265",
+    "name": "Cheese, cotija, solid",
+    "nutrition": {
+      "calories": 351,
+      "protein": 23.8,
+      "carbs": 2.72,
+      "fat": 27.2,
+      "saturatedFat": 15.9,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1620,
+      "potassium": 117,
+      "vitaminA": 166,
+      "vitaminC": 0,
+      "calcium": 700,
+      "iron": 0
+    }
+  },
+  {
+    "id": "23",
+    "name": "Cheese, cottage, lowfat, 2% milkfat",
+    "nutrition": {
+      "calories": 84,
+      "protein": 11,
+      "carbs": 4.31,
+      "fat": 2.3,
+      "saturatedFat": 1.26,
+      "fiber": 0,
+      "sugar": 4.1,
+      "sodium": 321,
+      "potassium": 120,
+      "vitaminA": 69,
+      "vitaminC": 0,
+      "calcium": 103,
+      "iron": 0.13
+    }
+  },
+  {
+    "id": "52",
+    "name": "Cheese, dry white, queso seco",
+    "nutrition": {
+      "calories": 326,
+      "protein": 24.5,
+      "carbs": 2.07,
+      "fat": 24.3,
+      "saturatedFat": 13.7,
+      "fiber": 0,
+      "sugar": 0.43,
+      "sodium": 1810,
+      "potassium": 116,
+      "vitaminA": 226,
+      "vitaminC": 0,
+      "calcium": 661,
+      "iron": 0.18
+    }
+  },
+  {
+    "id": "172",
+    "name": "Cheese, feta, whole milk, crumbled",
+    "nutrition": {
+      "calories": 273,
+      "protein": 19.7,
+      "carbs": 5.58,
+      "fat": 19.1,
+      "saturatedFat": 11.2,
+      "fiber": 0,
+      "sugar": 1.63,
+      "sodium": 1030,
+      "potassium": 105,
+      "vitaminA": 147,
+      "vitaminC": 0,
+      "calcium": 371,
+      "iron": 0.068
+    }
+  },
+  {
+    "id": "260",
+    "name": "Cheese, monterey jack, solid",
+    "nutrition": {
+      "calories": 392,
+      "protein": 22.6,
+      "carbs": 1.9,
+      "fat": 32.6,
+      "saturatedFat": 19.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 662,
+      "potassium": 82.9,
+      "vitaminA": 192,
+      "vitaminC": 0,
+      "calcium": 715,
+      "iron": 0
+    }
+  },
+  {
+    "id": "24",
+    "name": "Cheese, mozzarella, low moisture, part-skim",
+    "nutrition": {
+      "calories": 298,
+      "protein": 23.7,
+      "carbs": 4.44,
+      "fat": 20.4,
+      "saturatedFat": 11.7,
+      "fiber": 0,
+      "sugar": 1.81,
+      "sodium": 699,
+      "potassium": 116,
+      "vitaminA": 203,
+      "vitaminC": 0,
+      "calcium": 693,
+      "iron": 0.2
+    }
+  },
+  {
+    "id": "263",
+    "name": "Cheese, oaxaca, solid",
+    "nutrition": {
+      "calories": 297,
+      "protein": 22.1,
+      "carbs": 2.4,
+      "fat": 22.1,
+      "saturatedFat": 12.7,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 734,
+      "potassium": 80.7,
+      "vitaminA": 135,
+      "vitaminC": 0,
+      "calcium": 532,
+      "iron": 0
+    }
+  },
+  {
+    "id": "12",
+    "name": "Cheese, parmesan, grated",
+    "nutrition": {
+      "calories": 421,
+      "protein": 29.6,
+      "carbs": 12.4,
+      "fat": 28,
+      "saturatedFat": 15.5,
+      "fiber": 0,
+      "sugar": 0.07,
+      "sodium": 1750,
+      "potassium": 184,
+      "vitaminA": 228,
+      "vitaminC": 0,
+      "calcium": 884,
+      "iron": 0.45
+    }
+  },
+  {
+    "id": "171",
+    "name": "Cheese, parmesan, grated, refrigerated",
+    "nutrition": {
+      "calories": 403,
+      "protein": 30.1,
+      "carbs": 4.33,
+      "fat": 29.5,
+      "saturatedFat": 17.2,
+      "fiber": 0,
+      "sugar": 0.638,
+      "sodium": 1050,
+      "potassium": 74,
+      "vitaminA": 233,
+      "vitaminC": 0,
+      "calcium": 950,
+      "iron": 0.14
+    }
+  },
+  {
+    "id": "261",
+    "name": "Cheese, pasteurized process cheese food or product, American, singles",
+    "nutrition": {
+      "calories": 310,
+      "protein": 15.6,
+      "carbs": 8.19,
+      "fat": 23.9,
+      "saturatedFat": 13.7,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1420,
+      "potassium": 212,
+      "vitaminA": 156,
+      "vitaminC": 0,
+      "calcium": 1500,
+      "iron": 1.3
+    }
+  },
+  {
+    "id": "13",
+    "name": "Cheese, pasteurized process, American, vitamin D fortified",
+    "nutrition": {
+      "calories": 366,
+      "protein": 18,
+      "carbs": 5.27,
+      "fat": 30.6,
+      "saturatedFat": 18.1,
+      "fiber": 0,
+      "sugar": 2.63,
+      "sodium": 1660,
+      "potassium": 149,
+      "vitaminA": 300,
+      "vitaminC": 0,
+      "calcium": 866,
+      "iron": 0.48
+    }
+  },
+  {
+    "id": "262",
+    "name": "Cheese, provolone, sliced",
+    "nutrition": {
+      "calories": 357,
+      "protein": 23.5,
+      "carbs": 2.45,
+      "fat": 28.1,
+      "saturatedFat": 16.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 601,
+      "potassium": 94.8,
+      "vitaminA": 200,
+      "vitaminC": 0,
+      "calcium": 749,
+      "iron": 0
+    }
+  },
+  {
+    "id": "264",
+    "name": "Cheese, queso fresco, solid",
+    "nutrition": {
+      "calories": 298,
+      "protein": 18.9,
+      "carbs": 2.96,
+      "fat": 23.4,
+      "saturatedFat": 14,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 626,
+      "potassium": 126,
+      "vitaminA": 152,
+      "vitaminC": 0,
+      "calcium": 602,
+      "iron": 0
+    }
+  },
+  {
+    "id": "53",
+    "name": "Cheese, ricotta, whole milk",
+    "nutrition": {
+      "calories": 157,
+      "protein": 7.81,
+      "carbs": 6.86,
+      "fat": 11,
+      "saturatedFat": 6.97,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 105,
+      "potassium": 230,
+      "vitaminA": 127,
+      "vitaminC": 0,
+      "calcium": 224,
+      "iron": 0.1
+    }
+  },
+  {
+    "id": "54",
+    "name": "Cheese, swiss",
+    "nutrition": {
+      "calories": 393,
+      "protein": 27,
+      "carbs": 1.44,
+      "fat": 31,
+      "saturatedFat": 18.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 185,
+      "potassium": 71,
+      "vitaminA": 292,
+      "vitaminC": 0,
+      "calcium": 890,
+      "iron": 0.13
+    }
+  },
+  {
+    "id": "195",
+    "name": "Cherries, sweet, dark red, raw",
+    "nutrition": {
+      "calories": 70.5,
+      "protein": 1.04,
+      "carbs": 16.2,
+      "fat": 0.192,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 13.9,
+      "sodium": 0,
+      "potassium": 230,
+      "vitaminA": 0,
+      "vitaminC": 10.4,
+      "calcium": 12.3,
+      "iron": 0.105
+    }
+  },
+  {
+    "id": "292",
+    "name": "Chia seeds, dry, raw",
+    "nutrition": {
+      "calories": 517,
+      "protein": 17,
+      "carbs": 38.3,
+      "fat": 32.9,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 642,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 595,
+      "iron": 6.04
+    }
+  },
+  {
+    "id": "253",
+    "name": "Chicken, breast, boneless, skinless, raw",
+    "nutrition": {
+      "calories": 106,
+      "protein": 22.5,
+      "carbs": 0,
+      "fat": 1.93,
+      "saturatedFat": 0.349,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 65.8,
+      "potassium": 330,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.94,
+      "iron": 0.354
+    }
+  },
+  {
+    "id": "320",
+    "name": "Chicken, breast, meat and skin, raw",
+    "nutrition": {
+      "calories": 127,
+      "protein": 21.4,
+      "carbs": -0.428,
+      "fat": 4.78,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 48.1,
+      "potassium": 332,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.9,
+      "iron": 0.354
+    }
+  },
+  {
+    "id": "32",
+    "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",
+    "nutrition": {
+      "calories": 166,
+      "protein": 32.1,
+      "carbs": 0,
+      "fat": 3.24,
+      "saturatedFat": 1.01,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 47,
+      "potassium": 343,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6,
+      "iron": 0.49
+    }
+  },
+  {
+    "id": "31",
+    "name": "Chicken, broilers or fryers, drumstick, meat only, cooked, braised",
+    "nutrition": {
+      "calories": 156,
+      "protein": 23.9,
+      "carbs": 0,
+      "fat": 5.95,
+      "saturatedFat": 1.6,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 117,
+      "potassium": 239,
+      "vitaminA": 7,
+      "vitaminC": 0,
+      "calcium": 12,
+      "iron": 0.94
+    }
+  },
+  {
+    "id": "317",
+    "name": "Chicken, drumstick, meat and skin, raw",
+    "nutrition": {
+      "calories": 125,
+      "protein": 18.4,
+      "carbs": -0.475,
+      "fat": 5.94,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 91,
+      "potassium": 244,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 8.28,
+      "iron": 0.666
+    }
+  },
+  {
+    "id": "225",
+    "name": "Chicken, ground, with additives, raw",
+    "nutrition": {
+      "calories": 133,
+      "protein": 17.9,
+      "carbs": 0,
+      "fat": 7.16,
+      "saturatedFat": 1.56,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 63,
+      "potassium": 302,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.82,
+      "iron": 0.593
+    }
+  },
+  {
+    "id": "254",
+    "name": "Chicken, thigh, boneless, skinless, raw",
+    "nutrition": {
+      "calories": 144,
+      "protein": 18.6,
+      "carbs": 0,
+      "fat": 7.92,
+      "saturatedFat": 1.66,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 62.3,
+      "potassium": 272,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.65,
+      "iron": 0.602
+    }
+  },
+  {
+    "id": "318",
+    "name": "Chicken, thigh, meat and skin, raw",
+    "nutrition": {
+      "calories": 188,
+      "protein": 17.1,
+      "carbs": -0.173,
+      "fat": 13.4,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 63.6,
+      "potassium": 246,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.73,
+      "iron": 0.586
+    }
+  },
+  {
+    "id": "319",
+    "name": "Chicken, wing, meat and skin, raw",
+    "nutrition": {
+      "calories": 168,
+      "protein": 18.4,
+      "carbs": -0.459,
+      "fat": 10.6,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 84.1,
+      "potassium": 194,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13.6,
+      "iron": 0.511
+    }
+  },
+  {
+    "id": "244",
+    "name": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+    "nutrition": {
+      "calories": 137,
+      "protein": 7.02,
+      "carbs": 20.3,
+      "fat": 3.1,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 202,
+      "potassium": 137,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 40.5,
+      "iron": 1.04
+    }
+  },
+  {
+    "id": "238",
+    "name": "Chickpeas, (garbanzo beans, bengal gram), dry",
+    "nutrition": {
+      "calories": 383,
+      "protein": 21.3,
+      "carbs": 60.4,
+      "fat": 6.27,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 8.78,
+      "potassium": 1070,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 111,
+      "iron": 5.09
+    }
+  },
+  {
+    "id": "343",
+    "name": "Cod, Pacific or Alaskan, frozen, wild caught",
+    "nutrition": {
+      "calories": 60.8,
+      "protein": 14.2,
+      "carbs": 0.524,
+      "fat": 0.216,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 354,
+      "potassium": 192,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 9.01,
+      "iron": 0
+    }
+  },
+  {
+    "id": "279",
+    "name": "Collards, raw",
+    "nutrition": {
+      "calories": 46.9,
+      "protein": 2.97,
+      "carbs": 7.02,
+      "fat": 0.77,
+      "saturatedFat": 0,
+      "fiber": 3.82,
+      "sugar": 0,
+      "sodium": 18.4,
+      "potassium": 410,
+      "vitaminA": 0,
+      "vitaminC": 89.4,
+      "calcium": 276,
+      "iron": 0.75
+    }
+  },
+  {
+    "id": "36",
+    "name": "Cookies, oatmeal, soft, with raisins",
+    "nutrition": {
+      "calories": 430,
+      "protein": 5.79,
+      "carbs": 69.6,
+      "fat": 14.3,
+      "saturatedFat": 4.78,
+      "fiber": 3.3,
+      "sugar": 34.8,
+      "sodium": 314,
+      "potassium": 245,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 29,
+      "iron": 2.28
+    }
+  },
+  {
+    "id": "308",
+    "name": "Corn flour, masa harina, white or yellow, dry, raw",
+    "nutrition": {
+      "calories": 376,
+      "protein": 7.56,
+      "carbs": 76.7,
+      "fat": 4.34,
+      "saturatedFat": 0,
+      "fiber": 7.04,
+      "sugar": 0,
+      "sodium": 2.73,
+      "potassium": 277,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 112,
+      "iron": 1.7
+    }
+  },
+  {
+    "id": "299",
+    "name": "Corn, sweet, yellow and white kernels,  fresh, raw",
+    "nutrition": {
+      "calories": 84.6,
+      "protein": 2.79,
+      "carbs": 14.7,
+      "fat": 1.63,
+      "saturatedFat": 0,
+      "fiber": 2.43,
+      "sugar": 7.37,
+      "sodium": 0,
+      "potassium": 237,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0.656,
+      "iron": 0.388
+    }
+  },
+  {
+    "id": "180",
+    "name": "Cottage cheese, full fat, large or small curd",
+    "nutrition": {
+      "calories": 103,
+      "protein": 11.6,
+      "carbs": 4.6,
+      "fat": 4.22,
+      "saturatedFat": 2.6,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 350,
+      "potassium": 124,
+      "vitaminA": 36.5,
+      "vitaminC": 0,
+      "calcium": 88.3,
+      "iron": 0
+    }
+  },
+  {
+    "id": "148",
+    "name": "Cranberry juice, not fortified, from concentrate, shelf stable",
+    "nutrition": {
+      "calories": 32.1,
+      "protein": 0,
+      "carbs": 7.26,
+      "fat": 0.338,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 3.41,
+      "sodium": 6.34,
+      "potassium": 70.6,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.64,
+      "iron": 0.126
+    }
+  },
+  {
+    "id": "181",
+    "name": "Cream cheese, full fat, block",
+    "nutrition": {
+      "calories": 343,
+      "protein": 5.79,
+      "carbs": 4.56,
+      "fat": 33.5,
+      "saturatedFat": 19.7,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 368,
+      "potassium": 125,
+      "vitaminA": 274,
+      "vitaminC": 0,
+      "calcium": 97.1,
+      "iron": 0
+    }
+  },
+  {
+    "id": "182",
+    "name": "Cream, heavy",
+    "nutrition": {
+      "calories": 343,
+      "protein": 2.02,
+      "carbs": 3.8,
+      "fat": 35.6,
+      "saturatedFat": 20.4,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 20.6,
+      "potassium": 96.9,
+      "vitaminA": 327,
+      "vitaminC": 0,
+      "calcium": 61.2,
+      "iron": 0
+    }
+  },
+  {
+    "id": "183",
+    "name": "Cream, sour, full fat",
+    "nutrition": {
+      "calories": 196,
+      "protein": 3.07,
+      "carbs": 5.56,
+      "fat": 18,
+      "saturatedFat": 10.7,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 50,
+      "potassium": 154,
+      "vitaminA": 152,
+      "vitaminC": 0,
+      "calcium": 107,
+      "iron": 0
+    }
+  },
+  {
+    "id": "272",
+    "name": "Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated",
+    "nutrition": {
+      "calories": 81,
+      "protein": 18.6,
+      "carbs": 0,
+      "fat": 0.808,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 331,
+      "potassium": 235,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 111,
+      "iron": 0.632
+    }
+  },
+  {
+    "id": "269",
+    "name": "Crustaceans, shrimp, farm raised, raw",
+    "nutrition": {
+      "calories": 71.4,
+      "protein": 15.6,
+      "carbs": 0.485,
+      "fat": 0.801,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 475,
+      "potassium": 146,
+      "vitaminA": 0.648,
+      "vitaminC": 0,
+      "calcium": 64.6,
+      "iron": 0.522
+    }
+  },
+  {
+    "id": "202",
+    "name": "Cucumber, with peel, raw",
+    "nutrition": {
+      "calories": 15.9,
+      "protein": 0.625,
+      "carbs": 2.95,
+      "fat": 0.178,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1.52,
+      "potassium": 170,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 16.3,
+      "iron": 0
+    }
+  },
+  {
+    "id": "9",
+    "name": "Egg, white, dried",
+    "nutrition": {
+      "calories": 376,
+      "protein": 79.9,
+      "carbs": 6.02,
+      "fat": 0.65,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1250,
+      "potassium": 959,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 104,
+      "iron": 0
+    }
+  },
+  {
+    "id": "8",
+    "name": "Egg, white, raw, frozen, pasteurized",
+    "nutrition": {
+      "calories": 48,
+      "protein": 10.1,
+      "carbs": 0.74,
+      "fat": 0.16,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 144,
+      "potassium": 130,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 9,
+      "iron": 0.18
+    }
+  },
+  {
+    "id": "25",
+    "name": "Egg, whole, dried",
+    "nutrition": {
+      "calories": 575,
+      "protein": 48.1,
+      "carbs": 1.87,
+      "fat": 39.8,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 485,
+      "potassium": 468,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 220,
+      "iron": 6.97
+    }
+  },
+  {
+    "id": "7",
+    "name": "Egg, whole, raw, frozen, pasteurized",
+    "nutrition": {
+      "calories": 150,
+      "protein": 12.3,
+      "carbs": 0.91,
+      "fat": 10.3,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 121,
+      "potassium": 117,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 55,
+      "iron": 1.77
+    }
+  },
+  {
+    "id": "27",
+    "name": "Egg, yolk, dried",
+    "nutrition": {
+      "calories": 654,
+      "protein": 34.2,
+      "carbs": 1.07,
+      "fat": 55.5,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 149,
+      "potassium": 231,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 270,
+      "iron": 9.28
+    }
+  },
+  {
+    "id": "26",
+    "name": "Egg, yolk, raw, frozen, pasteurized",
+    "nutrition": {
+      "calories": 296,
+      "protein": 15.6,
+      "carbs": 0.59,
+      "fat": 25.1,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 66,
+      "potassium": 102,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 119,
+      "iron": 4.13
+    }
+  },
+  {
+    "id": "282",
+    "name": "Eggplant, raw",
+    "nutrition": {
+      "calories": 26.1,
+      "protein": 0.852,
+      "carbs": 5.4,
+      "fat": 0.12,
+      "saturatedFat": 0,
+      "fiber": 2.45,
+      "sugar": 2.35,
+      "sodium": 0.442,
+      "potassium": 222,
+      "vitaminA": 0,
+      "vitaminC": 0.8,
+      "calcium": 11.1,
+      "iron": 0
+    }
+  },
+  {
+    "id": "94",
+    "name": "Eggs, Grade A, Large, egg white",
+    "nutrition": {
+      "calories": 55,
+      "protein": 10.7,
+      "carbs": 2.36,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "100",
+    "name": "Eggs, Grade A, Large, egg whole",
+    "nutrition": {
+      "calories": 148,
+      "protein": 12.4,
+      "carbs": 0.96,
+      "fat": 9.96,
+      "saturatedFat": 3.2,
+      "fiber": 0,
+      "sugar": 0.2,
+      "sodium": 129,
+      "potassium": 132,
+      "vitaminA": 180,
+      "vitaminC": 0,
+      "calcium": 48,
+      "iron": 1.67
+    }
+  },
+  {
+    "id": "95",
+    "name": "Eggs, Grade A, Large, egg yolk",
+    "nutrition": {
+      "calories": 334,
+      "protein": 16.2,
+      "carbs": 1.02,
+      "fat": 28.8,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "300",
+    "name": "Einkorn, grain, dry, raw",
+    "nutrition": {
+      "calories": 369,
+      "protein": 15.1,
+      "carbs": 68.7,
+      "fat": 3.81,
+      "saturatedFat": 0,
+      "fiber": 8.91,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 432,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 41.4,
+      "iron": 3.69
+    }
+  },
+  {
+    "id": "301",
+    "name": "Farro, pearled, dry, raw",
+    "nutrition": {
+      "calories": 367,
+      "protein": 12.6,
+      "carbs": 72.1,
+      "fat": 3.1,
+      "saturatedFat": 0,
+      "fiber": 7.31,
+      "sugar": 0,
+      "sodium": 0.845,
+      "potassium": 385,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 25.9,
+      "iron": 3.2
+    }
+  },
+  {
+    "id": "344",
+    "name": "Fennel, bulb, raw",
+    "nutrition": {
+      "calories": 26.9,
+      "protein": 0.922,
+      "carbs": 5.49,
+      "fat": 0.14,
+      "saturatedFat": 0,
+      "fiber": 2.05,
+      "sugar": 3.2,
+      "sodium": 49,
+      "potassium": 332,
+      "vitaminA": 0,
+      "vitaminC": 14.7,
+      "calcium": 41.3,
+      "iron": 0
+    }
+  },
+  {
+    "id": "55",
+    "name": "Figs, dried, uncooked",
+    "nutrition": {
+      "calories": 249,
+      "protein": 3.3,
+      "carbs": 63.9,
+      "fat": 0.92,
+      "saturatedFat": 0,
+      "fiber": 9.8,
+      "sugar": 47.9,
+      "sodium": 10,
+      "potassium": 680,
+      "vitaminA": 0,
+      "vitaminC": 1.2,
+      "calcium": 162,
+      "iron": 2.03
+    }
+  },
+  {
+    "id": "271",
+    "name": "Fish, catfish, farm raised, raw",
+    "nutrition": {
+      "calories": 129,
+      "protein": 16.5,
+      "carbs": 0,
+      "fat": 7.31,
+      "saturatedFat": 1.6,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 60.5,
+      "potassium": 292,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 7.8,
+      "iron": 0
+    }
+  },
+  {
+    "id": "270",
+    "name": "Fish, cod, Atlantic, wild caught, raw",
+    "nutrition": {
+      "calories": 66,
+      "protein": 16.1,
+      "carbs": 0,
+      "fat": 0.668,
+      "saturatedFat": 0.044,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 299,
+      "potassium": 245,
+      "vitaminA": 0.923,
+      "vitaminC": 0,
+      "calcium": 6.59,
+      "iron": 0.065
+    }
+  },
+  {
+    "id": "38",
+    "name": "Fish, haddock, raw",
+    "nutrition": {
+      "calories": 74,
+      "protein": 16.3,
+      "carbs": 0,
+      "fat": 0.45,
+      "saturatedFat": 0.093,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 213,
+      "potassium": 286,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 11,
+      "iron": 0.17
+    }
+  },
+  {
+    "id": "39",
+    "name": "Fish, pollock, raw",
+    "nutrition": {
+      "calories": 56,
+      "protein": 12.3,
+      "carbs": 0,
+      "fat": 0.41,
+      "saturatedFat": 0.128,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 333,
+      "potassium": 160,
+      "vitaminA": 3,
+      "vitaminC": 0,
+      "calcium": 15,
+      "iron": 0.22
+    }
+  },
+  {
+    "id": "267",
+    "name": "Fish, salmon, Atlantic, farm raised, raw",
+    "nutrition": {
+      "calories": 197,
+      "protein": 20.3,
+      "carbs": 0,
+      "fat": 13.1,
+      "saturatedFat": 2.28,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 49.5,
+      "potassium": 378,
+      "vitaminA": 2.15,
+      "vitaminC": 0,
+      "calcium": 9.42,
+      "iron": 0.259
+    }
+  },
+  {
+    "id": "266",
+    "name": "Fish, salmon, sockeye, wild caught, raw",
+    "nutrition": {
+      "calories": 130,
+      "protein": 22.3,
+      "carbs": 0,
+      "fat": 4.94,
+      "saturatedFat": 0.722,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 53.3,
+      "potassium": 330,
+      "vitaminA": 42.8,
+      "vitaminC": 0,
+      "calcium": 14.8,
+      "iron": 0.402
+    }
+  },
+  {
+    "id": "268",
+    "name": "Fish, tilapia, farm raised, raw",
+    "nutrition": {
+      "calories": 94.7,
+      "protein": 19,
+      "carbs": 0,
+      "fat": 2.48,
+      "saturatedFat": 0.647,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 93.7,
+      "potassium": 342,
+      "vitaminA": 0.259,
+      "vitaminC": 0,
+      "calcium": 8.63,
+      "iron": 0
+    }
+  },
+  {
+    "id": "40",
+    "name": "Fish, tuna, light, canned in water, drained solids",
+    "nutrition": {
+      "calories": 90,
+      "protein": 19,
+      "carbs": 0.08,
+      "fat": 0.94,
+      "saturatedFat": 0.224,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 219,
+      "potassium": 176,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 18,
+      "iron": 1.67
+    }
+  },
+  {
+    "id": "179",
+    "name": "Flaxseed, ground",
+    "nutrition": {
+      "calories": 545,
+      "protein": 18,
+      "carbs": 34.4,
+      "fat": 37.3,
+      "saturatedFat": 3.28,
+      "fiber": 23.1,
+      "sugar": 0,
+      "sodium": 36.7,
+      "potassium": 793,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 230,
+      "iron": 5.78
+    }
+  },
+  {
+    "id": "140",
+    "name": "Flour, 00",
+    "nutrition": {
+      "calories": 357,
+      "protein": 11.4,
+      "carbs": 74.4,
+      "fat": 1.52,
+      "saturatedFat": 0,
+      "fiber": 2.66,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 136,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 18.7,
+      "iron": 0.986
+    }
+  },
+  {
+    "id": "173",
+    "name": "Flour, almond",
+    "nutrition": {
+      "calories": 622,
+      "protein": 26.2,
+      "carbs": 16.2,
+      "fat": 50.2,
+      "saturatedFat": 0,
+      "fiber": 9.27,
+      "sugar": 0,
+      "sodium": 0.894,
+      "potassium": 667,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 232,
+      "iron": 3.22
+    }
+  },
+  {
+    "id": "211",
+    "name": "Flour, amaranth",
+    "nutrition": {
+      "calories": 384,
+      "protein": 13.2,
+      "carbs": 68.8,
+      "fat": 6.24,
+      "saturatedFat": 0,
+      "fiber": 7.21,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 396,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 135,
+      "iron": 7.56
+    }
+  },
+  {
+    "id": "216",
+    "name": "Flour, barley",
+    "nutrition": {
+      "calories": 367,
+      "protein": 8.72,
+      "carbs": 77.4,
+      "fat": 2.45,
+      "saturatedFat": 0,
+      "fiber": 12.8,
+      "sugar": 0,
+      "sodium": 20.3,
+      "potassium": 367,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 35.6,
+      "iron": 3.3
+    }
+  },
+  {
+    "id": "107",
+    "name": "Flour, bread, white, enriched, unbleached",
+    "nutrition": {
+      "calories": 363,
+      "protein": 14.3,
+      "carbs": 72.8,
+      "fat": 1.65,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 3,
+      "potassium": 127,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 19,
+      "iron": 5.55
+    }
+  },
+  {
+    "id": "214",
+    "name": "Flour, buckwheat",
+    "nutrition": {
+      "calories": 358,
+      "protein": 8.88,
+      "carbs": 75,
+      "fat": 2.48,
+      "saturatedFat": 0,
+      "fiber": 10.4,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 378,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 30.6,
+      "iron": 3.84
+    }
+  },
+  {
+    "id": "217",
+    "name": "Flour, cassava",
+    "nutrition": {
+      "calories": 357,
+      "protein": 0.918,
+      "carbs": 87.3,
+      "fat": 0.494,
+      "saturatedFat": 0,
+      "fiber": 4.83,
+      "sugar": 0,
+      "sodium": 13.1,
+      "potassium": 198,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 74.6,
+      "iron": 3.99
+    }
+  },
+  {
+    "id": "231",
+    "name": "Flour, chestnut",
+    "nutrition": {
+      "calories": 385,
+      "protein": 5.29,
+      "carbs": 80.5,
+      "fat": 4.64,
+      "saturatedFat": 0.689,
+      "fiber": 8.71,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 1030,
+      "vitaminA": 0,
+      "vitaminC": 4.05,
+      "calcium": 55.8,
+      "iron": 1.62
+    }
+  },
+  {
+    "id": "236",
+    "name": "Flour, coconut",
+    "nutrition": {
+      "calories": 438,
+      "protein": 16.1,
+      "carbs": 58.9,
+      "fat": 15.3,
+      "saturatedFat": 14,
+      "fiber": 34.2,
+      "sugar": 0,
+      "sodium": 46.9,
+      "potassium": 2090,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 36,
+      "iron": 8.02
+    }
+  },
+  {
+    "id": "109",
+    "name": "Flour, corn, yellow, fine meal, enriched",
+    "nutrition": {
+      "calories": 364,
+      "protein": 6.2,
+      "carbs": 80.8,
+      "fat": 1.74,
+      "saturatedFat": 0,
+      "fiber": 4.3,
+      "sugar": 1.04,
+      "sodium": 0,
+      "potassium": 144,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 4.44
+    }
+  },
+  {
+    "id": "174",
+    "name": "Flour, oat, whole grain",
+    "nutrition": {
+      "calories": 389,
+      "protein": 13.2,
+      "carbs": 69.9,
+      "fat": 6.31,
+      "saturatedFat": 0,
+      "fiber": 10.5,
+      "sugar": 0,
+      "sodium": 3.62,
+      "potassium": 373,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 42.8,
+      "iron": 4
+    }
+  },
+  {
+    "id": "118",
+    "name": "Flour, pastry, unenriched, unbleached",
+    "nutrition": {
+      "calories": 358,
+      "protein": 8.75,
+      "carbs": 77.2,
+      "fat": 1.64,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1,
+      "potassium": 142,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 17,
+      "iron": 0.87
+    }
+  },
+  {
+    "id": "175",
+    "name": "Flour, potato",
+    "nutrition": {
+      "calories": 361,
+      "protein": 8.11,
+      "carbs": 79.9,
+      "fat": 0.951,
+      "saturatedFat": 0,
+      "fiber": 5.4,
+      "sugar": 0,
+      "sodium": 47.7,
+      "potassium": 1270,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 44.1,
+      "iron": 12
+    }
+  },
+  {
+    "id": "212",
+    "name": "Flour, quinoa",
+    "nutrition": {
+      "calories": 385,
+      "protein": 11.9,
+      "carbs": 69.5,
+      "fat": 6.6,
+      "saturatedFat": 0,
+      "fiber": 6.3,
+      "sugar": 0,
+      "sodium": 6.32,
+      "potassium": 551,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 37.6,
+      "iron": 4.53
+    }
+  },
+  {
+    "id": "116",
+    "name": "Flour, rice, brown",
+    "nutrition": {
+      "calories": 365,
+      "protein": 7.19,
+      "carbs": 75.5,
+      "fat": 3.85,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1,
+      "potassium": 265,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 10,
+      "iron": 1.5
+    }
+  },
+  {
+    "id": "117",
+    "name": "Flour, rice, glutinous",
+    "nutrition": {
+      "calories": 358,
+      "protein": 6.69,
+      "carbs": 80.1,
+      "fat": 1.16,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 6,
+      "potassium": 80,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 10,
+      "iron": 0.34
+    }
+  },
+  {
+    "id": "108",
+    "name": "Flour, rice, white, unenriched",
+    "nutrition": {
+      "calories": 359,
+      "protein": 6.94,
+      "carbs": 79.8,
+      "fat": 1.3,
+      "saturatedFat": 0,
+      "fiber": 0.5,
+      "sugar": 0,
+      "sodium": 5,
+      "potassium": 75,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6,
+      "iron": 0.22
+    }
+  },
+  {
+    "id": "215",
+    "name": "Flour, rye",
+    "nutrition": {
+      "calories": 359,
+      "protein": 8.4,
+      "carbs": 77.2,
+      "fat": 1.91,
+      "saturatedFat": 0,
+      "fiber": 13.7,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 434,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 32.2,
+      "iron": 2.54
+    }
+  },
+  {
+    "id": "142",
+    "name": "Flour, semolina, coarse and semi-coarse",
+    "nutrition": {
+      "calories": 357,
+      "protein": 11.7,
+      "carbs": 73.8,
+      "fat": 1.6,
+      "saturatedFat": 0,
+      "fiber": 3.22,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 174,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 17.2,
+      "iron": 1.55
+    }
+  },
+  {
+    "id": "143",
+    "name": "Flour, semolina, fine",
+    "nutrition": {
+      "calories": 358,
+      "protein": 13.3,
+      "carbs": 72,
+      "fat": 1.84,
+      "saturatedFat": 0,
+      "fiber": 3.68,
+      "sugar": 0,
+      "sodium": 0.426,
+      "potassium": 208,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 19.8,
+      "iron": 2.43
+    }
+  },
+  {
+    "id": "213",
+    "name": "Flour, sorghum",
+    "nutrition": {
+      "calories": 375,
+      "protein": 8.27,
+      "carbs": 77.4,
+      "fat": 3.59,
+      "saturatedFat": 0,
+      "fiber": 6.02,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 335,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 11.4,
+      "iron": 3.72
+    }
+  },
+  {
+    "id": "114",
+    "name": "Flour, soy, defatted",
+    "nutrition": {
+      "calories": 366,
+      "protein": 51.1,
+      "carbs": 32.9,
+      "fat": 3.33,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 2,
+      "potassium": 2480,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 338,
+      "iron": 7.34
+    }
+  },
+  {
+    "id": "115",
+    "name": "Flour, soy, full-fat",
+    "nutrition": {
+      "calories": 452,
+      "protein": 38.6,
+      "carbs": 27.9,
+      "fat": 20.7,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 2,
+      "potassium": 1860,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 258,
+      "iron": 9.51
+    }
+  },
+  {
+    "id": "141",
+    "name": "Flour, spelt, whole grain",
+    "nutrition": {
+      "calories": 364,
+      "protein": 14.5,
+      "carbs": 70.7,
+      "fat": 2.54,
+      "saturatedFat": 0,
+      "fiber": 9.34,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 350,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 30,
+      "iron": 3.77
+    }
+  },
+  {
+    "id": "103",
+    "name": "Flour, wheat, all-purpose, enriched, bleached",
+    "nutrition": {
+      "calories": 366,
+      "protein": 10.9,
+      "carbs": 77.3,
+      "fat": 1.48,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 2,
+      "potassium": 136,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 19,
+      "iron": 5.62
+    }
+  },
+  {
+    "id": "104",
+    "name": "Flour, wheat, all-purpose, enriched, unbleached",
+    "nutrition": {
+      "calories": 358,
+      "protein": 13.1,
+      "carbs": 73.2,
+      "fat": 1.48,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 4,
+      "potassium": 135,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 21,
+      "iron": 5.41
+    }
+  },
+  {
+    "id": "105",
+    "name": "Flour, wheat, all-purpose, unenriched, unbleached",
+    "nutrition": {
+      "calories": 362,
+      "protein": 12,
+      "carbs": 74.6,
+      "fat": 1.7,
+      "saturatedFat": 0,
+      "fiber": 3,
+      "sugar": 0,
+      "sodium": 2,
+      "potassium": 150,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 22,
+      "iron": 1.18
+    }
+  },
+  {
+    "id": "106",
+    "name": "Flour, whole wheat, unenriched",
+    "nutrition": {
+      "calories": 370,
+      "protein": 15.1,
+      "carbs": 71.2,
+      "fat": 2.73,
+      "saturatedFat": 0,
+      "fiber": 10.6,
+      "sugar": 0,
+      "sodium": 3,
+      "potassium": 376,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 38,
+      "iron": 3.86
+    }
+  },
+  {
+    "id": "302",
+    "name": "Fonio, grain, dry, raw",
+    "nutrition": {
+      "calories": 369,
+      "protein": 7.17,
+      "carbs": 81.3,
+      "fat": 1.69,
+      "saturatedFat": 0,
+      "fiber": 2.2,
+      "sugar": 0,
+      "sodium": 2.97,
+      "potassium": 43.8,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 11.6,
+      "iron": 2.66
+    }
+  },
+  {
+    "id": "4",
+    "name": "Frankfurter, beef, unheated",
+    "nutrition": {
+      "calories": 314,
+      "protein": 11.7,
+      "carbs": 2.89,
+      "fat": 28,
+      "saturatedFat": 11.4,
+      "fiber": 0,
+      "sugar": 1.26,
+      "sodium": 872,
+      "potassium": 343,
+      "vitaminA": 3,
+      "vitaminC": 0,
+      "calcium": 15,
+      "iron": 1.14
+    }
+  },
+  {
+    "id": "113",
+    "name": "Garlic, raw",
+    "nutrition": {
+      "calories": 143,
+      "protein": 6.62,
+      "carbs": 28.2,
+      "fat": 0.38,
+      "saturatedFat": 0,
+      "fiber": 2.7,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 10,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "146",
+    "name": "Grape juice, purple, with added vitamin C, from concentrate, shelf stable",
+    "nutrition": {
+      "calories": 66.1,
+      "protein": 0.258,
+      "carbs": 15.6,
+      "fat": 0.288,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 14,
+      "sodium": 4.02,
+      "potassium": 49.8,
+      "vitaminA": 0,
+      "vitaminC": 45.6,
+      "calcium": 9.74,
+      "iron": 0.041
+    }
+  },
+  {
+    "id": "147",
+    "name": "Grape juice, white, with added vitamin C, from concentrate, shelf stable",
+    "nutrition": {
+      "calories": 66.1,
+      "protein": 0.094,
+      "carbs": 15.8,
+      "fat": 0.265,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 14.4,
+      "sodium": 7.19,
+      "potassium": 49,
+      "vitaminA": 0,
+      "vitaminC": 55.2,
+      "calcium": 7.32,
+      "iron": 0.119
+    }
+  },
+  {
+    "id": "149",
+    "name": "Grapefruit juice, red, not fortified, not from concentrate, refrigerated",
+    "nutrition": {
+      "calories": 41.1,
+      "protein": 0.57,
+      "carbs": 9.1,
+      "fat": 0.267,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 7.12,
+      "sodium": 1.03,
+      "potassium": 128,
+      "vitaminA": 0,
+      "vitaminC": 24.1,
+      "calcium": 8.88,
+      "iron": 0.015
+    }
+  },
+  {
+    "id": "14",
+    "name": "Grapefruit juice, white, canned or bottled, unsweetened",
+    "nutrition": {
+      "calories": 37,
+      "protein": 0.55,
+      "carbs": 7.59,
+      "fat": 0.7,
+      "saturatedFat": 0,
+      "fiber": 0.2,
+      "sugar": 7.72,
+      "sodium": 1,
+      "potassium": 141,
+      "vitaminA": 0,
+      "vitaminC": 39.4,
+      "calcium": 16,
+      "iron": 0.07
+    }
+  },
+  {
+    "id": "209",
+    "name": "Grapes, green, seedless, raw",
+    "nutrition": {
+      "calories": 80.1,
+      "protein": 0.899,
+      "carbs": 18.6,
+      "fat": 0.232,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 16.1,
+      "sodium": 3.17,
+      "potassium": 218,
+      "vitaminA": 0,
+      "vitaminC": 3.02,
+      "calcium": 9.9,
+      "iron": 0.199
+    }
+  },
+  {
+    "id": "208",
+    "name": "Grapes, red, seedless, raw",
+    "nutrition": {
+      "calories": 85.9,
+      "protein": 0.914,
+      "carbs": 20.2,
+      "fat": 0.164,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 17.3,
+      "sodium": 7,
+      "potassium": 229,
+      "vitaminA": 0,
+      "vitaminC": 3.31,
+      "calcium": 10.2,
+      "iron": 0.162
+    }
+  },
+  {
+    "id": "336",
+    "name": "Green onion, (scallion), bulb and greens, root removed, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.669,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 2.3,
+      "sugar": 2.62,
+      "sodium": 9.95,
+      "potassium": 232,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 59.4,
+      "iron": 1.04
+    }
+  },
+  {
+    "id": "345",
+    "name": "Halibut, frozen, wild caught",
+    "nutrition": {
+      "calories": 81.3,
+      "protein": 19.1,
+      "carbs": -0.06,
+      "fat": 0.592,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 108,
+      "potassium": 430,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.1,
+      "iron": 0
+    }
+  },
+  {
+    "id": "34",
+    "name": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+    "nutrition": {
+      "calories": 106,
+      "protein": 16.7,
+      "carbs": 0.27,
+      "fat": 3.73,
+      "saturatedFat": 1.12,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 1040,
+      "potassium": 425,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5,
+      "iron": 0.58
+    }
+  },
+  {
+    "id": "73",
+    "name": "Ham, sliced, restaurant",
+    "nutrition": {
+      "calories": 121,
+      "protein": 19.6,
+      "carbs": 2.36,
+      "fat": 3.68,
+      "saturatedFat": 1.25,
+      "fiber": 0,
+      "sugar": 2.2,
+      "sodium": 1030,
+      "potassium": 484,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6,
+      "iron": 0.86
+    }
+  },
+  {
+    "id": "1",
+    "name": "Hummus, commercial",
+    "nutrition": {
+      "calories": 229,
+      "protein": 7.35,
+      "carbs": 14.9,
+      "fat": 17.1,
+      "saturatedFat": 2.22,
+      "fiber": 5.4,
+      "sugar": 0.34,
+      "sodium": 438,
+      "potassium": 289,
+      "vitaminA": 1,
+      "vitaminC": 0,
+      "calcium": 41,
+      "iron": 2.41
+    }
+  },
+  {
+    "id": "339",
+    "name": "Juice, pomegranate, from concentrate, shelf-stable",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 13.3,
+      "sodium": 4.04,
+      "potassium": 166,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 11,
+      "iron": 0.031
+    }
+  },
+  {
+    "id": "338",
+    "name": "Juice, prune, shelf-stable",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.423,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 14.8,
+      "sodium": 10.3,
+      "potassium": 216,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 16.2,
+      "iron": 0.444
+    }
+  },
+  {
+    "id": "340",
+    "name": "Juice, tart cherry, from concentrate, shelf-stable",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.147,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 10.9,
+      "sodium": 1.36,
+      "potassium": 170,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 16.2,
+      "iron": 0.203
+    }
+  },
+  {
+    "id": "18",
+    "name": "Kale, frozen, cooked, boiled, drained, without salt",
+    "nutrition": {
+      "calories": 36,
+      "protein": 2.94,
+      "carbs": 5.3,
+      "fat": 1.21,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 1.12,
+      "sodium": 16,
+      "potassium": 144,
+      "vitaminA": 146,
+      "vitaminC": 17.8,
+      "calcium": 150,
+      "iron": 0.84
+    }
+  },
+  {
+    "id": "6",
+    "name": "Kale, raw",
+    "nutrition": {
+      "calories": 35,
+      "protein": 2.92,
+      "carbs": 4.42,
+      "fat": 1.49,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0.8,
+      "sodium": 53,
+      "potassium": 348,
+      "vitaminA": 241,
+      "vitaminC": 93.4,
+      "calcium": 254,
+      "iron": 1.6
+    }
+  },
+  {
+    "id": "93",
+    "name": "Ketchup, restaurant",
+    "nutrition": {
+      "calories": 117,
+      "protein": 1.11,
+      "carbs": 26.8,
+      "fat": 0.55,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 21.8,
+      "sodium": 949,
+      "potassium": 249,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14,
+      "iron": 0.43
+    }
+  },
+  {
+    "id": "303",
+    "name": "Khorasan, grain, dry, raw",
+    "nutrition": {
+      "calories": 371,
+      "protein": 14.8,
+      "carbs": 71.8,
+      "fat": 2.8,
+      "saturatedFat": 0,
+      "fiber": 10.5,
+      "sugar": 0,
+      "sodium": 3.94,
+      "potassium": 450,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 24.1,
+      "iron": 3.87
+    }
+  },
+  {
+    "id": "304",
+    "name": "Kiwifruit (kiwi), green, peeled, raw",
+    "nutrition": {
+      "calories": 65.1,
+      "protein": 1.01,
+      "carbs": 13.8,
+      "fat": 0.64,
+      "saturatedFat": 0,
+      "fiber": 2.13,
+      "sugar": 8.56,
+      "sodium": 2.28,
+      "potassium": 302,
+      "vitaminA": 0,
+      "vitaminC": 58.8,
+      "calcium": 24.4,
+      "iron": 0.037
+    }
+  },
+  {
+    "id": "20",
+    "name": "Kiwifruit, green, raw",
+    "nutrition": {
+      "calories": 58,
+      "protein": 1.06,
+      "carbs": 14,
+      "fat": 0.44,
+      "saturatedFat": 0,
+      "fiber": 3,
+      "sugar": 8.99,
+      "sodium": 5,
+      "potassium": 198,
+      "vitaminA": 4,
+      "vitaminC": 74.7,
+      "calcium": 35,
+      "iron": 0.24
+    }
+  },
+  {
+    "id": "321",
+    "name": "Lamb, ground, raw",
+    "nutrition": {
+      "calories": 237,
+      "protein": 17.5,
+      "carbs": -0.251,
+      "fat": 18.6,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 53.4,
+      "potassium": 272,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.58,
+      "iron": 1.64
+    }
+  },
+  {
+    "id": "335",
+    "name": "Leeks, bulb and greens, root removed, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.47,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 3,
+      "sugar": 3.15,
+      "sodium": 17.7,
+      "potassium": 319,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 51.4,
+      "iron": 0.761
+    }
+  },
+  {
+    "id": "239",
+    "name": "Lentils, dry",
+    "nutrition": {
+      "calories": 360,
+      "protein": 23.6,
+      "carbs": 62.2,
+      "fat": 1.92,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 949,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 61.8,
+      "iron": 7.16
+    }
+  },
+  {
+    "id": "56",
+    "name": "Lettuce, cos or romaine, raw",
+    "nutrition": {
+      "calories": 17,
+      "protein": 1.24,
+      "carbs": 3.24,
+      "fat": 0.26,
+      "saturatedFat": 0,
+      "fiber": 1.8,
+      "sugar": 1.19,
+      "sodium": 0,
+      "potassium": 253,
+      "vitaminA": 436,
+      "vitaminC": 4.6,
+      "calcium": 35,
+      "iron": 0.95
+    }
+  },
+  {
+    "id": "184",
+    "name": "Lettuce, iceberg, raw",
+    "nutrition": {
+      "calories": 17.1,
+      "protein": 0.742,
+      "carbs": 3.37,
+      "fat": 0.074,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 16.1,
+      "potassium": 139,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14.2,
+      "iron": 0.033
+    }
+  },
+  {
+    "id": "187",
+    "name": "Lettuce, leaf, green, raw",
+    "nutrition": {
+      "calories": 22,
+      "protein": 1.09,
+      "carbs": 4.07,
+      "fat": 0.156,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 28.9,
+      "potassium": 277,
+      "vitaminA": 0,
+      "vitaminC": 15.2,
+      "calcium": 39.8,
+      "iron": 0.32
+    }
+  },
+  {
+    "id": "186",
+    "name": "Lettuce, leaf, red, raw",
+    "nutrition": {
+      "calories": 17.5,
+      "protein": 0.883,
+      "carbs": 3.26,
+      "fat": 0.106,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 24.9,
+      "potassium": 321,
+      "vitaminA": 0,
+      "vitaminC": 9.34,
+      "calcium": 42.6,
+      "iron": 0.402
+    }
+  },
+  {
+    "id": "185",
+    "name": "Lettuce, romaine, green, raw",
+    "nutrition": {
+      "calories": 20.8,
+      "protein": 0.977,
+      "carbs": 4.06,
+      "fat": 0.071,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 23,
+      "potassium": 260,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 27.6,
+      "iron": 0.267
+    }
+  },
+  {
+    "id": "346",
+    "name": "Lobster, tail only, frozen, wild caught",
+    "nutrition": {
+      "calories": 58.8,
+      "protein": 13,
+      "carbs": 0.886,
+      "fat": 0.367,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 509,
+      "potassium": 213,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 71.6,
+      "iron": 0.173
+    }
+  },
+  {
+    "id": "347",
+    "name": "Mahi mahi, frozen, wild caught",
+    "nutrition": {
+      "calories": 83.7,
+      "protein": 19.8,
+      "carbs": 0.287,
+      "fat": 0.377,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 51.9,
+      "potassium": 408,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6,
+      "iron": 0.052
+    }
+  },
+  {
+    "id": "305",
+    "name": "Mandarin, seedless, peeled, raw",
+    "nutrition": {
+      "calories": 62,
+      "protein": 1.04,
+      "carbs": 13.4,
+      "fat": 0.458,
+      "saturatedFat": 0,
+      "fiber": 1.33,
+      "sugar": 9.12,
+      "sodium": 0,
+      "potassium": 167,
+      "vitaminA": 0,
+      "vitaminC": 21.2,
+      "calcium": 44,
+      "iron": 0
+    }
+  },
+  {
+    "id": "307",
+    "name": "Mango, Ataulfo, peeled, raw",
+    "nutrition": {
+      "calories": 78.5,
+      "protein": 0.688,
+      "carbs": 17.4,
+      "fat": 0.681,
+      "saturatedFat": 0,
+      "fiber": 1.29,
+      "sugar": 11.1,
+      "sodium": 0,
+      "potassium": 204,
+      "vitaminA": 0,
+      "vitaminC": 168,
+      "calcium": 10,
+      "iron": 0
+    }
+  },
+  {
+    "id": "306",
+    "name": "Mango, Tommy Atkins, peeled, raw",
+    "nutrition": {
+      "calories": 68.5,
+      "protein": 0.562,
+      "carbs": 15.3,
+      "fat": 0.572,
+      "saturatedFat": 0,
+      "fiber": 1.75,
+      "sugar": 10.7,
+      "sodium": 0,
+      "potassium": 165,
+      "vitaminA": 0,
+      "vitaminC": 25.5,
+      "calcium": 12.4,
+      "iron": 0
+    }
+  },
+  {
+    "id": "57",
+    "name": "Melons, cantaloupe, raw",
+    "nutrition": {
+      "calories": 34,
+      "protein": 0.82,
+      "carbs": 8.16,
+      "fat": 0.18,
+      "saturatedFat": 0,
+      "fiber": 0.8,
+      "sugar": 7.88,
+      "sodium": 30,
+      "potassium": 157,
+      "vitaminA": 232,
+      "vitaminC": 10.9,
+      "calcium": 9,
+      "iron": 0.38
+    }
+  },
+  {
+    "id": "289",
+    "name": "Melons, honeydew, raw",
+    "nutrition": {
+      "calories": 36.7,
+      "protein": 0.531,
+      "carbs": 8.15,
+      "fat": 0.216,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 7.03,
+      "sodium": 21.2,
+      "potassium": 209,
+      "vitaminA": 0,
+      "vitaminC": 15.7,
+      "calcium": 6.58,
+      "iron": 0
+    }
+  },
+  {
+    "id": "59",
+    "name": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+    "nutrition": {
+      "calories": 43,
+      "protein": 3.38,
+      "carbs": 5.18,
+      "fat": 0.95,
+      "saturatedFat": 0.568,
+      "fiber": 0,
+      "sugar": 4.96,
+      "sodium": 39,
+      "potassium": 159,
+      "vitaminA": 58,
+      "vitaminC": 0,
+      "calcium": 126,
+      "iron": 0
+    }
+  },
+  {
+    "id": "63",
+    "name": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+    "nutrition": {
+      "calories": 34,
+      "protein": 3.43,
+      "carbs": 4.92,
+      "fat": 0.08,
+      "saturatedFat": 0.049,
+      "fiber": 0,
+      "sugar": 5.05,
+      "sodium": 41,
+      "potassium": 167,
+      "vitaminA": 64,
+      "vitaminC": 0,
+      "calcium": 132,
+      "iron": 0
+    }
+  },
+  {
+    "id": "65",
+    "name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+    "nutrition": {
+      "calories": 50,
+      "protein": 3.36,
+      "carbs": 4.9,
+      "fat": 1.9,
+      "saturatedFat": 1.11,
+      "fiber": 0,
+      "sugar": 4.89,
+      "sodium": 39,
+      "potassium": 159,
+      "vitaminA": 83,
+      "vitaminC": 0,
+      "calcium": 126,
+      "iron": 0
+    }
+  },
+  {
+    "id": "69",
+    "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "nutrition": {
+      "calories": 60,
+      "protein": 3.27,
+      "carbs": 4.63,
+      "fat": 3.2,
+      "saturatedFat": 1.86,
+      "fiber": 0,
+      "sugar": 4.81,
+      "sodium": 38,
+      "potassium": 150,
+      "vitaminA": 32,
+      "vitaminC": 0,
+      "calcium": 123,
+      "iron": 0
+    }
+  },
+  {
+    "id": "219",
+    "name": "Millet, whole grain",
+    "nutrition": {
+      "calories": 376,
+      "protein": 10,
+      "carbs": 74.4,
+      "fat": 4.19,
+      "saturatedFat": 0,
+      "fiber": 2.62,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 214,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 9.1,
+      "iron": 2.53
+    }
+  },
+  {
+    "id": "157",
+    "name": "Mushroom, beech",
+    "nutrition": {
+      "calories": 39.8,
+      "protein": 2.18,
+      "carbs": 6.76,
+      "fat": 0.449,
+      "saturatedFat": 0,
+      "fiber": 3.14,
+      "sugar": 0,
+      "sodium": 0.891,
+      "potassium": 376,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0.432,
+      "iron": 0.739
+    }
+  },
+  {
+    "id": "155",
+    "name": "Mushroom, crimini",
+    "nutrition": {
+      "calories": 30.2,
+      "protein": 3.09,
+      "carbs": 4.01,
+      "fat": 0.197,
+      "saturatedFat": 0,
+      "fiber": 1.78,
+      "sugar": 0,
+      "sodium": 4.57,
+      "potassium": 380,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.1,
+      "iron": 0.312
+    }
+  },
+  {
+    "id": "154",
+    "name": "Mushroom, enoki",
+    "nutrition": {
+      "calories": 44.4,
+      "protein": 2.42,
+      "carbs": 8.14,
+      "fat": 0.245,
+      "saturatedFat": 0,
+      "fiber": 2.94,
+      "sugar": 0,
+      "sodium": 0.417,
+      "potassium": 402,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 1.43,
+      "iron": 1.28
+    }
+  },
+  {
+    "id": "153",
+    "name": "Mushroom, king oyster",
+    "nutrition": {
+      "calories": 46.4,
+      "protein": 2.41,
+      "carbs": 8.5,
+      "fat": 0.308,
+      "saturatedFat": 0,
+      "fiber": 3.01,
+      "sugar": 0,
+      "sodium": 0.771,
+      "potassium": 294,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0.338
+    }
+  },
+  {
+    "id": "131",
+    "name": "Mushroom, lion's mane",
+    "nutrition": {
+      "calories": 42.7,
+      "protein": 2.5,
+      "carbs": 7.59,
+      "fat": 0.256,
+      "saturatedFat": 0,
+      "fiber": 4.38,
+      "sugar": 0,
+      "sodium": 0.336,
+      "potassium": 443,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0.688
+    }
+  },
+  {
+    "id": "156",
+    "name": "Mushroom, maitake",
+    "nutrition": {
+      "calories": 37.6,
+      "protein": 2.2,
+      "carbs": 6.6,
+      "fat": 0.265,
+      "saturatedFat": 0,
+      "fiber": 3.07,
+      "sugar": 0,
+      "sodium": 0.345,
+      "potassium": 260,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0.209
+    }
+  },
+  {
+    "id": "132",
+    "name": "Mushroom, oyster",
+    "nutrition": {
+      "calories": 41,
+      "protein": 2.9,
+      "carbs": 6.94,
+      "fat": 0.188,
+      "saturatedFat": 0,
+      "fiber": 2.85,
+      "sugar": 0,
+      "sodium": 1.13,
+      "potassium": 282,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0.698
+    }
+  },
+  {
+    "id": "158",
+    "name": "Mushroom, pioppini",
+    "nutrition": {
+      "calories": 39.2,
+      "protein": 3.5,
+      "carbs": 5.76,
+      "fat": 0.24,
+      "saturatedFat": 0,
+      "fiber": 2.75,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 392,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0.486
+    }
+  },
+  {
+    "id": "152",
+    "name": "Mushroom, portabella",
+    "nutrition": {
+      "calories": 32.4,
+      "protein": 2.75,
+      "carbs": 4.66,
+      "fat": 0.312,
+      "saturatedFat": 0,
+      "fiber": 1.88,
+      "sugar": 0,
+      "sodium": 5.31,
+      "potassium": 349,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.24,
+      "iron": 0.139
+    }
+  },
+  {
+    "id": "133",
+    "name": "Mushrooms, shiitake",
+    "nutrition": {
+      "calories": 44.1,
+      "protein": 2.41,
+      "carbs": 8.17,
+      "fat": 0.195,
+      "saturatedFat": 0,
+      "fiber": 4.17,
+      "sugar": 0,
+      "sodium": 0.936,
+      "potassium": 243,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0.766,
+      "iron": 0.144
+    }
+  },
+  {
+    "id": "134",
+    "name": "Mushrooms, white button",
+    "nutrition": {
+      "calories": 31.2,
+      "protein": 2.89,
+      "carbs": 4.08,
+      "fat": 0.371,
+      "saturatedFat": 0,
+      "fiber": 1.72,
+      "sugar": 0,
+      "sodium": 6.44,
+      "potassium": 373,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.46,
+      "iron": 0.227
+    }
+  },
+  {
+    "id": "19",
+    "name": "Mustard, prepared, yellow",
+    "nutrition": {
+      "calories": 61,
+      "protein": 4.25,
+      "carbs": 5.3,
+      "fat": 3.38,
+      "saturatedFat": 0.252,
+      "fiber": 4.3,
+      "sugar": 1.42,
+      "sodium": 1100,
+      "potassium": 150,
+      "vitaminA": 4,
+      "vitaminC": 0.4,
+      "calcium": 63,
+      "iron": 1.59
+    }
+  },
+  {
+    "id": "21",
+    "name": "Nectarines, raw",
+    "nutrition": {
+      "calories": 39,
+      "protein": 1.06,
+      "carbs": 9.18,
+      "fat": 0.28,
+      "saturatedFat": 0,
+      "fiber": 1.5,
+      "sugar": 7.89,
+      "sodium": 13,
+      "potassium": 131,
+      "vitaminA": 21,
+      "vitaminC": 2.9,
+      "calcium": 2,
+      "iron": 0.3
+    }
+  },
+  {
+    "id": "5",
+    "name": "Nuts, almonds, dry roasted, with salt added",
+    "nutrition": {
+      "calories": 620,
+      "protein": 20.4,
+      "carbs": 16.2,
+      "fat": 57.8,
+      "saturatedFat": 4.56,
+      "fiber": 11,
+      "sugar": 4.17,
+      "sodium": 256,
+      "potassium": 684,
+      "vitaminA": 2,
+      "vitaminC": 0,
+      "calcium": 273,
+      "iron": 3.17
+    }
+  },
+  {
+    "id": "189",
+    "name": "Nuts, almonds, whole, raw",
+    "nutrition": {
+      "calories": 626,
+      "protein": 21.5,
+      "carbs": 20,
+      "fat": 51.1,
+      "saturatedFat": 3.78,
+      "fiber": 10.8,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 733,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 254,
+      "iron": 3.74
+    }
+  },
+  {
+    "id": "227",
+    "name": "Nuts, brazilnuts, raw",
+    "nutrition": {
+      "calories": 664,
+      "protein": 15,
+      "carbs": 21.6,
+      "fat": 57.4,
+      "saturatedFat": 0,
+      "fiber": 5.98,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 592,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 168,
+      "iron": 2.47
+    }
+  },
+  {
+    "id": "228",
+    "name": "Nuts, cashew nuts, raw",
+    "nutrition": {
+      "calories": 565,
+      "protein": 17.4,
+      "carbs": 36.3,
+      "fat": 38.9,
+      "saturatedFat": 0,
+      "fiber": 4.1,
+      "sugar": 0,
+      "sodium": 4.76,
+      "potassium": 638,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 42,
+      "iron": 5.99
+    }
+  },
+  {
+    "id": "229",
+    "name": "Nuts, hazelnuts or filberts, raw",
+    "nutrition": {
+      "calories": 641,
+      "protein": 13.5,
+      "carbs": 26.5,
+      "fat": 53.5,
+      "saturatedFat": 0,
+      "fiber": 8.41,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 636,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 135,
+      "iron": 3.46
+    }
+  },
+  {
+    "id": "232",
+    "name": "Nuts, macadamia nuts, raw",
+    "nutrition": {
+      "calories": 712,
+      "protein": 7.79,
+      "carbs": 24.1,
+      "fat": 64.9,
+      "saturatedFat": 0,
+      "fiber": 7.56,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 373,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 52.7,
+      "iron": 1.88
+    }
+  },
+  {
+    "id": "191",
+    "name": "Nuts, pecans, halves, raw",
+    "nutrition": {
+      "calories": 750,
+      "protein": 9.96,
+      "carbs": 12.7,
+      "fat": 73.3,
+      "saturatedFat": 6.46,
+      "fiber": 5.79,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 360,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 54.8,
+      "iron": 2.37
+    }
+  },
+  {
+    "id": "188",
+    "name": "Nuts, pine nuts, raw",
+    "nutrition": {
+      "calories": 689,
+      "protein": 15.7,
+      "carbs": 18.6,
+      "fat": 61.3,
+      "saturatedFat": 0,
+      "fiber": 3.94,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 655,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 8.74,
+      "iron": 5.36
+    }
+  },
+  {
+    "id": "233",
+    "name": "Nuts, pistachio nuts, raw",
+    "nutrition": {
+      "calories": 598,
+      "protein": 20.5,
+      "carbs": 27.7,
+      "fat": 45,
+      "saturatedFat": 0,
+      "fiber": 6.97,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 947,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 117,
+      "iron": 3.46
+    }
+  },
+  {
+    "id": "190",
+    "name": "Nuts, walnuts, English, halves, raw",
+    "nutrition": {
+      "calories": 730,
+      "protein": 14.6,
+      "carbs": 10.9,
+      "fat": 69.7,
+      "saturatedFat": 6.05,
+      "fiber": 5.21,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 424,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 88.3,
+      "iron": 2.24
+    }
+  },
+  {
+    "id": "161",
+    "name": "Oat milk, unsweetened, plain, refrigerated",
+    "nutrition": {
+      "calories": 48.3,
+      "protein": 0.797,
+      "carbs": 5.1,
+      "fat": 2.75,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 2.32,
+      "sodium": 42,
+      "potassium": 148,
+      "vitaminA": 84.7,
+      "vitaminC": 0,
+      "calcium": 148,
+      "iron": 0.261
+    }
+  },
+  {
+    "id": "192",
+    "name": "Oats, whole grain, rolled, old fashioned",
+    "nutrition": {
+      "calories": 382,
+      "protein": 13.5,
+      "carbs": 68.7,
+      "fat": 5.89,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0.668,
+      "potassium": 350,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 45.5,
+      "iron": 4.34
+    }
+  },
+  {
+    "id": "193",
+    "name": "Oats, whole grain, steel cut",
+    "nutrition": {
+      "calories": 381,
+      "protein": 12.5,
+      "carbs": 69.8,
+      "fat": 5.8,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0.311,
+      "potassium": 376,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 51.3,
+      "iron": 3.8
+    }
+  },
+  {
+    "id": "96",
+    "name": "Oil, canola",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 6.61,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "30",
+    "name": "Oil, coconut",
+    "nutrition": {
+      "calories": 833,
+      "protein": 0,
+      "carbs": 0.84,
+      "fat": 99.1,
+      "saturatedFat": 82.5,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 1,
+      "iron": 0.05
+    }
+  },
+  {
+    "id": "97",
+    "name": "Oil, corn",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 13.4,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "130",
+    "name": "Oil, olive, extra light",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 15.8,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "99",
+    "name": "Oil, olive, extra virgin",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 15.4,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "127",
+    "name": "Oil, peanut",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 16.2,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "129",
+    "name": "Oil, safflower",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 7.65,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "98",
+    "name": "Oil, soybean",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 14.9,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "128",
+    "name": "Oil, sunflower",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 8.99,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 0,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 0,
+      "iron": 0
+    }
+  },
+  {
+    "id": "35",
+    "name": "Olives, green, Manzanilla, stuffed with pimiento",
+    "nutrition": {
+      "calories": 130,
+      "protein": 1.15,
+      "carbs": 4.96,
+      "fat": 12.9,
+      "saturatedFat": 2.3,
+      "fiber": 4,
+      "sugar": 0,
+      "sodium": 1620,
+      "potassium": 43,
+      "vitaminA": 25,
+      "vitaminC": 0,
+      "calcium": 121,
+      "iron": 0.31
+    }
+  },
+  {
+    "id": "10",
+    "name": "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+    "nutrition": {
+      "calories": 288,
+      "protein": 4.52,
+      "carbs": 36.3,
+      "fat": 14.4,
+      "saturatedFat": 2.15,
+      "fiber": 2.4,
+      "sugar": 4.5,
+      "sodium": 374,
+      "potassium": 135,
+      "vitaminA": 0,
+      "vitaminC": 1.6,
+      "calcium": 28,
+      "iron": 1.14
+    }
+  },
+  {
+    "id": "111",
+    "name": "Onions, red, raw",
+    "nutrition": {
+      "calories": 44,
+      "protein": 0.94,
+      "carbs": 9.93,
+      "fat": 0.1,
+      "saturatedFat": 0,
+      "fiber": 2.2,
+      "sugar": 5.76,
+      "sodium": 1,
+      "potassium": 197,
+      "vitaminA": 0,
+      "vitaminC": 8.1,
+      "calcium": 17,
+      "iron": 0.24
+    }
+  },
+  {
+    "id": "119",
+    "name": "Onions, white, raw",
+    "nutrition": {
+      "calories": 35,
+      "protein": 0.89,
+      "carbs": 7.68,
+      "fat": 0.13,
+      "saturatedFat": 0,
+      "fiber": 1.2,
+      "sugar": 5.76,
+      "sodium": 2,
+      "potassium": 141,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 21,
+      "iron": 0.15
+    }
+  },
+  {
+    "id": "112",
+    "name": "Onions, yellow, raw",
+    "nutrition": {
+      "calories": 38,
+      "protein": 0.83,
+      "carbs": 8.61,
+      "fat": 0.05,
+      "saturatedFat": 0,
+      "fiber": 1.9,
+      "sugar": 5.82,
+      "sodium": 1,
+      "potassium": 182,
+      "vitaminA": 0,
+      "vitaminC": 8.2,
+      "calcium": 15,
+      "iron": 0.28
+    }
+  },
+  {
+    "id": "145",
+    "name": "Orange juice, no pulp, not fortified, from concentrate, refrigerated",
+    "nutrition": {
+      "calories": 47.2,
+      "protein": 0.734,
+      "carbs": 10.3,
+      "fat": 0.325,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 8.28,
+      "sodium": 5.23,
+      "potassium": 180,
+      "vitaminA": 0,
+      "vitaminC": 26.9,
+      "calcium": 12.8,
+      "iron": 0.065
+    }
+  },
+  {
+    "id": "151",
+    "name": "Orange juice, no pulp, not fortified, not from concentrate, refrigerated",
+    "nutrition": {
+      "calories": 46.5,
+      "protein": 0.812,
+      "carbs": 10,
+      "fat": 0.356,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 8.08,
+      "sodium": 0.075,
+      "potassium": 183,
+      "vitaminA": 0,
+      "vitaminC": 30.5,
+      "calcium": 9.29,
+      "iron": 0.071
+    }
+  },
+  {
+    "id": "58",
+    "name": "Oranges, raw, navels",
+    "nutrition": {
+      "calories": 47,
+      "protein": 0.91,
+      "carbs": 11.8,
+      "fat": 0.15,
+      "saturatedFat": 0,
+      "fiber": 2,
+      "sugar": 8.57,
+      "sodium": 9,
+      "potassium": 166,
+      "vitaminA": 0,
+      "vitaminC": 59.1,
+      "calcium": 43,
+      "iron": 0.33
+    }
+  },
+  {
+    "id": "348",
+    "name": "Parsnips, raw",
+    "nutrition": {
+      "calories": 87.1,
+      "protein": 1.27,
+      "carbs": 19.3,
+      "fat": 0.538,
+      "saturatedFat": 0,
+      "fiber": 5.35,
+      "sugar": 10.5,
+      "sodium": 0.491,
+      "potassium": 493,
+      "vitaminA": 0,
+      "vitaminC": 11.8,
+      "calcium": 44.2,
+      "iron": 0.505
+    }
+  },
+  {
+    "id": "328",
+    "name": "Pawpaw, peeled, seeded, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.15,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 3.3,
+      "sugar": 14.1,
+      "sodium": 0.351,
+      "potassium": 221,
+      "vitaminA": 0,
+      "vitaminC": 27.6,
+      "calcium": 9.91,
+      "iron": 0.075
+    }
+  },
+  {
+    "id": "15",
+    "name": "Peaches, yellow, raw",
+    "nutrition": {
+      "calories": 42,
+      "protein": 0.91,
+      "carbs": 10.1,
+      "fat": 0.27,
+      "saturatedFat": 0,
+      "fiber": 1.5,
+      "sugar": 8.39,
+      "sodium": 13,
+      "potassium": 122,
+      "vitaminA": 24,
+      "vitaminC": 4.1,
+      "calcium": 4,
+      "iron": 0.34
+    }
+  },
+  {
+    "id": "176",
+    "name": "Peanut butter, creamy",
+    "nutrition": {
+      "calories": 632,
+      "protein": 24,
+      "carbs": 22.7,
+      "fat": 49.4,
+      "saturatedFat": 8.42,
+      "fiber": 6.32,
+      "sugar": 0,
+      "sodium": 221,
+      "potassium": 654,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 49.8,
+      "iron": 1.85
+    }
+  },
+  {
+    "id": "230",
+    "name": "Peanuts, raw",
+    "nutrition": {
+      "calories": 588,
+      "protein": 23.2,
+      "carbs": 26.5,
+      "fat": 43.3,
+      "saturatedFat": 0,
+      "fiber": 8.01,
+      "sugar": 0,
+      "sodium": 1.49,
+      "potassium": 636,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 49.1,
+      "iron": 1.55
+    }
+  },
+  {
+    "id": "309",
+    "name": "Pear, Anjou, green, with skin, raw",
+    "nutrition": {
+      "calories": 63.7,
+      "protein": 0.312,
+      "carbs": 14.8,
+      "fat": 0.371,
+      "saturatedFat": 0,
+      "fiber": 2.64,
+      "sugar": 7.8,
+      "sodium": 0.398,
+      "potassium": 122,
+      "vitaminA": 0,
+      "vitaminC": 5.51,
+      "calcium": 9.99,
+      "iron": 0
+    }
+  },
+  {
+    "id": "60",
+    "name": "Pears, raw, bartlett",
+    "nutrition": {
+      "calories": 57,
+      "protein": 0.38,
+      "carbs": 15.1,
+      "fat": 0.16,
+      "saturatedFat": 0,
+      "fiber": 3.1,
+      "sugar": 9.69,
+      "sodium": 7,
+      "potassium": 87,
+      "vitaminA": 1,
+      "vitaminC": 4.4,
+      "calcium": 8,
+      "iron": 0.17
+    }
+  },
+  {
+    "id": "247",
+    "name": "Peas, green, sweet, canned, sodium added, sugar added, drained and rinsed",
+    "nutrition": {
+      "calories": 80.1,
+      "protein": 4.73,
+      "carbs": 12.7,
+      "fat": 1.15,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 207,
+      "potassium": 109,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 28.2,
+      "iron": 1.14
+    }
+  },
+  {
+    "id": "349",
+    "name": "Peppers, banana or Hungarian wax, seeded, raw",
+    "nutrition": {
+      "calories": 23.9,
+      "protein": 0.723,
+      "carbs": 4.97,
+      "fat": 0.131,
+      "saturatedFat": 0,
+      "fiber": 1.79,
+      "sugar": 2.71,
+      "sodium": 0,
+      "potassium": 177,
+      "vitaminA": 0,
+      "vitaminC": 112,
+      "calcium": 9.82,
+      "iron": 0.162
+    }
+  },
+  {
+    "id": "164",
+    "name": "Peppers, bell, green, raw",
+    "nutrition": {
+      "calories": 22.9,
+      "protein": 0.715,
+      "carbs": 4.78,
+      "fat": 0.106,
+      "saturatedFat": 0,
+      "fiber": 0.942,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 163,
+      "vitaminA": 0,
+      "vitaminC": 99.5,
+      "calcium": 7.5,
+      "iron": 0.186
+    }
+  },
+  {
+    "id": "167",
+    "name": "Peppers, bell, orange, raw",
+    "nutrition": {
+      "calories": 31.7,
+      "protein": 0.882,
+      "carbs": 6.7,
+      "fat": 0.156,
+      "saturatedFat": 0,
+      "fiber": 0.967,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 201,
+      "vitaminA": 0,
+      "vitaminC": 158,
+      "calcium": 4.9,
+      "iron": 0.365
+    }
+  },
+  {
+    "id": "166",
+    "name": "Peppers, bell, red, raw",
+    "nutrition": {
+      "calories": 31.3,
+      "protein": 0.896,
+      "carbs": 6.65,
+      "fat": 0.126,
+      "saturatedFat": 0,
+      "fiber": 1.16,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 213,
+      "vitaminA": 0,
+      "vitaminC": 142,
+      "calcium": 6.36,
+      "iron": 0.353
+    }
+  },
+  {
+    "id": "165",
+    "name": "Peppers, bell, yellow, raw",
+    "nutrition": {
+      "calories": 30.8,
+      "protein": 0.819,
+      "carbs": 6.6,
+      "fat": 0.121,
+      "saturatedFat": 0,
+      "fiber": 1.07,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 197,
+      "vitaminA": 0,
+      "vitaminC": 139,
+      "calcium": 6.69,
+      "iron": 0.36
+    }
+  },
+  {
+    "id": "350",
+    "name": "Peppers, jalapeno, seeded, raw",
+    "nutrition": {
+      "calories": 24.1,
+      "protein": 0.621,
+      "carbs": 5.08,
+      "fat": 0.149,
+      "saturatedFat": 0,
+      "fiber": 1.72,
+      "sugar": 2.7,
+      "sodium": 0,
+      "potassium": 167,
+      "vitaminA": 0,
+      "vitaminC": 89.9,
+      "calcium": 10.1,
+      "iron": 0.038
+    }
+  },
+  {
+    "id": "351",
+    "name": "Peppers, poblano, seeded, raw",
+    "nutrition": {
+      "calories": 28,
+      "protein": 1.43,
+      "carbs": 5.14,
+      "fat": 0.191,
+      "saturatedFat": 0,
+      "fiber": 2.07,
+      "sugar": 2.68,
+      "sodium": 0,
+      "potassium": 192,
+      "vitaminA": 0,
+      "vitaminC": 128,
+      "calcium": 8.37,
+      "iron": 0.117
+    }
+  },
+  {
+    "id": "352",
+    "name": "Peppers, serrano, seeded, raw",
+    "nutrition": {
+      "calories": 29.2,
+      "protein": 0.856,
+      "carbs": 6.14,
+      "fat": 0.141,
+      "saturatedFat": 0,
+      "fiber": 2.52,
+      "sugar": 2.52,
+      "sodium": 0,
+      "potassium": 224,
+      "vitaminA": 0,
+      "vitaminC": 94.6,
+      "calcium": 12.9,
+      "iron": 0.057
+    }
+  },
+  {
+    "id": "11",
+    "name": "Pickles, cucumber, dill or kosher dill",
+    "nutrition": {
+      "calories": 12,
+      "protein": 0.48,
+      "carbs": 1.99,
+      "fat": 0.43,
+      "saturatedFat": 0,
+      "fiber": 1,
+      "sugar": 1.28,
+      "sodium": 808,
+      "potassium": 112,
+      "vitaminA": 4,
+      "vitaminC": 2.1,
+      "calcium": 54,
+      "iron": 0.23
+    }
+  },
+  {
+    "id": "194",
+    "name": "Pineapple, raw",
+    "nutrition": {
+      "calories": 60.1,
+      "protein": 0.461,
+      "carbs": 14.1,
+      "fat": 0.211,
+      "saturatedFat": 0,
+      "fiber": 0.935,
+      "sugar": 11.4,
+      "sodium": 0,
+      "potassium": 137,
+      "vitaminA": 0,
+      "vitaminC": 58.6,
+      "calcium": 12.5,
+      "iron": 0.054
+    }
+  },
+  {
+    "id": "316",
+    "name": "Plantains, overripe, raw",
+    "nutrition": {
+      "calories": 130,
+      "protein": 1.17,
+      "carbs": 29.2,
+      "fat": 0.99,
+      "saturatedFat": 0,
+      "fiber": 1.79,
+      "sugar": 19.2,
+      "sodium": 0,
+      "potassium": 408,
+      "vitaminA": 0,
+      "vitaminC": 19.1,
+      "calcium": 3.9,
+      "iron": 0.315
+    }
+  },
+  {
+    "id": "290",
+    "name": "Plantains, ripe, raw",
+    "nutrition": {
+      "calories": 136,
+      "protein": 1.16,
+      "carbs": 31,
+      "fat": 0.893,
+      "saturatedFat": 0,
+      "fiber": 2.12,
+      "sugar": 14.2,
+      "sodium": 0,
+      "potassium": 396,
+      "vitaminA": 0,
+      "vitaminC": 20.1,
+      "calcium": 3.82,
+      "iron": 0.319
+    }
+  },
+  {
+    "id": "291",
+    "name": "Plantains, underripe, raw",
+    "nutrition": {
+      "calories": 145,
+      "protein": 1.23,
+      "carbs": 33.6,
+      "fat": 0.685,
+      "saturatedFat": 0,
+      "fiber": 2.53,
+      "sugar": 2.41,
+      "sodium": 0,
+      "potassium": 406,
+      "vitaminA": 0,
+      "vitaminC": 18.5,
+      "calcium": 4.83,
+      "iron": 0.334
+    }
+  },
+  {
+    "id": "310",
+    "name": "Plum, black, with skin, raw",
+    "nutrition": {
+      "calories": 58.7,
+      "protein": 0.578,
+      "carbs": 13.5,
+      "fat": 0.282,
+      "saturatedFat": 0,
+      "fiber": 1.35,
+      "sugar": 7.96,
+      "sodium": 0,
+      "potassium": 186,
+      "vitaminA": 0,
+      "vitaminC": 1.82,
+      "calcium": 4.03,
+      "iron": 0
+    }
+  },
+  {
+    "id": "327",
+    "name": "Pork, belly, with skin, raw",
+    "nutrition": {
+      "calories": 380,
+      "protein": 15.2,
+      "carbs": -0.705,
+      "fat": 35.8,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 49.7,
+      "potassium": 208,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.2,
+      "iron": 0.382
+    }
+  },
+  {
+    "id": "326",
+    "name": "Pork, chop, center cut, raw",
+    "nutrition": {
+      "calories": 138,
+      "protein": 22.8,
+      "carbs": -0.562,
+      "fat": 5.48,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 39.3,
+      "potassium": 366,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.12,
+      "iron": 0.421
+    }
+  },
+  {
+    "id": "101",
+    "name": "Pork, cured, bacon, cooked, restaurant",
+    "nutrition": {
+      "calories": 500,
+      "protein": 40.9,
+      "carbs": 2.1,
+      "fat": 36.5,
+      "saturatedFat": 12.6,
+      "fiber": 0,
+      "sugar": 3.14,
+      "sodium": 1830,
+      "potassium": 557,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13,
+      "iron": 1.28
+    }
+  },
+  {
+    "id": "224",
+    "name": "Pork, ground, raw",
+    "nutrition": {
+      "calories": 228,
+      "protein": 17.8,
+      "carbs": 0,
+      "fat": 17.5,
+      "saturatedFat": 6.28,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 53.6,
+      "potassium": 318,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 5.86,
+      "iron": 0.788
+    }
+  },
+  {
+    "id": "251",
+    "name": "Pork, loin, boneless, raw",
+    "nutrition": {
+      "calories": 168,
+      "protein": 21.1,
+      "carbs": 0,
+      "fat": 9.47,
+      "saturatedFat": 3.28,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 40.2,
+      "potassium": 361,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.11,
+      "iron": 0.452
+    }
+  },
+  {
+    "id": "252",
+    "name": "Pork, loin, tenderloin, boneless, raw",
+    "nutrition": {
+      "calories": 119,
+      "protein": 21.6,
+      "carbs": 0,
+      "fat": 3.9,
+      "saturatedFat": 0.866,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 41.4,
+      "potassium": 397,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.53,
+      "iron": 0.929
+    }
+  },
+  {
+    "id": "199",
+    "name": "Potatoes, gold, without skin, raw",
+    "nutrition": {
+      "calories": 73.5,
+      "protein": 1.81,
+      "carbs": 16,
+      "fat": 0.264,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0.645,
+      "sodium": 2.24,
+      "potassium": 446,
+      "vitaminA": 0,
+      "vitaminC": 23.3,
+      "calcium": 5.94,
+      "iron": 0.373
+    }
+  },
+  {
+    "id": "198",
+    "name": "Potatoes, red, without skin, raw",
+    "nutrition": {
+      "calories": 75.6,
+      "protein": 2.06,
+      "carbs": 16.3,
+      "fat": 0.248,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0.664,
+      "sodium": 2.86,
+      "potassium": 472,
+      "vitaminA": 0,
+      "vitaminC": 21.3,
+      "calcium": 5.13,
+      "iron": 0.391
+    }
+  },
+  {
+    "id": "197",
+    "name": "Potatoes, russet, without skin, raw",
+    "nutrition": {
+      "calories": 83.4,
+      "protein": 2.27,
+      "carbs": 17.8,
+      "fat": 0.36,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0.526,
+      "sodium": 2.74,
+      "potassium": 450,
+      "vitaminA": 0,
+      "vitaminC": 10.9,
+      "calcium": 7.8,
+      "iron": 0.384
+    }
+  },
+  {
+    "id": "353",
+    "name": "Radicchio, raw",
+    "nutrition": {
+      "calories": 26.4,
+      "protein": 1.31,
+      "carbs": 4.96,
+      "fat": 0.143,
+      "saturatedFat": 0,
+      "fiber": 2.11,
+      "sugar": 2.25,
+      "sodium": 8.08,
+      "potassium": 335,
+      "vitaminA": 0,
+      "vitaminC": 6.18,
+      "calcium": 30.9,
+      "iron": 0.401
+    }
+  },
+  {
+    "id": "354",
+    "name": "Radishes, red, raw",
+    "nutrition": {
+      "calories": 19.6,
+      "protein": 0.656,
+      "carbs": 4.06,
+      "fat": 0.083,
+      "saturatedFat": 0,
+      "fiber": 1.31,
+      "sugar": 2.64,
+      "sodium": 51.2,
+      "potassium": 198,
+      "vitaminA": 0,
+      "vitaminC": 17.8,
+      "calcium": 21.5,
+      "iron": 0
+    }
+  },
+  {
+    "id": "206",
+    "name": "Raspberries, raw",
+    "nutrition": {
+      "calories": 57.3,
+      "protein": 1.01,
+      "carbs": 12.9,
+      "fat": 0.188,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 2.68,
+      "sodium": 0,
+      "potassium": 156,
+      "vitaminA": 0,
+      "vitaminC": 23,
+      "calcium": 16.4,
+      "iron": 0.45
+    }
+  },
+  {
+    "id": "41",
+    "name": "Restaurant, Chinese, fried rice, without meat",
+    "nutrition": {
+      "calories": 174,
+      "protein": 3.84,
+      "carbs": 32.5,
+      "fat": 3.19,
+      "saturatedFat": 0.493,
+      "fiber": 0,
+      "sugar": 0.62,
+      "sodium": 361,
+      "potassium": 69,
+      "vitaminA": 22,
+      "vitaminC": 0,
+      "calcium": 11,
+      "iron": 0.46
+    }
+  },
+  {
+    "id": "61",
+    "name": "Restaurant, Chinese, sweet and sour pork",
+    "nutrition": {
+      "calories": 260,
+      "protein": 8.88,
+      "carbs": 25.5,
+      "fat": 13.6,
+      "saturatedFat": 2.68,
+      "fiber": 1,
+      "sugar": 10.3,
+      "sodium": 304,
+      "potassium": 152,
+      "vitaminA": 29,
+      "vitaminC": 2.3,
+      "calcium": 46,
+      "iron": 3.07
+    }
+  },
+  {
+    "id": "43",
+    "name": "Restaurant, Latino, pupusas con frijoles (pupusas, bean)",
+    "nutrition": {
+      "calories": 229,
+      "protein": 5.59,
+      "carbs": 31.5,
+      "fat": 9.01,
+      "saturatedFat": 2.19,
+      "fiber": 5.8,
+      "sugar": 1.3,
+      "sodium": 305,
+      "potassium": 305,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 51,
+      "iron": 1.46
+    }
+  },
+  {
+    "id": "42",
+    "name": "Restaurant, Latino, tamale, pork",
+    "nutrition": {
+      "calories": 174,
+      "protein": 7.38,
+      "carbs": 15.8,
+      "fat": 9.04,
+      "saturatedFat": 2.69,
+      "fiber": 2.4,
+      "sugar": 0.46,
+      "sodium": 473,
+      "potassium": 152,
+      "vitaminA": 12,
+      "vitaminC": 0,
+      "calcium": 75,
+      "iron": 0.87
+    }
+  },
+  {
+    "id": "298",
+    "name": "Rice, black, unenriched, raw",
+    "nutrition": {
+      "calories": 370,
+      "protein": 7.57,
+      "carbs": 77.2,
+      "fat": 3.44,
+      "saturatedFat": 0,
+      "fiber": 4.18,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 256,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14.4,
+      "iron": 1.12
+    }
+  },
+  {
+    "id": "220",
+    "name": "Rice, brown, long grain, unenriched, raw",
+    "nutrition": {
+      "calories": 366,
+      "protein": 7.25,
+      "carbs": 76.7,
+      "fat": 3.31,
+      "saturatedFat": 0,
+      "fiber": 3.02,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 250,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 8.06,
+      "iron": 1.24
+    }
+  },
+  {
+    "id": "311",
+    "name": "Rice, red, unenriched, dry, raw",
+    "nutrition": {
+      "calories": 370,
+      "protein": 8.56,
+      "carbs": 76.2,
+      "fat": 3.44,
+      "saturatedFat": 0,
+      "fiber": 4.2,
+      "sugar": 0,
+      "sodium": 0.438,
+      "potassium": 245,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 9.22,
+      "iron": 1.2
+    }
+  },
+  {
+    "id": "221",
+    "name": "Rice, white, long grain, unenriched, raw",
+    "nutrition": {
+      "calories": 359,
+      "protein": 7.04,
+      "carbs": 80.3,
+      "fat": 1.03,
+      "saturatedFat": 0,
+      "fiber": 0.149,
+      "sugar": 0,
+      "sodium": 0.462,
+      "potassium": 82.3,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 4.46,
+      "iron": 0.14
+    }
+  },
+  {
+    "id": "331",
+    "name": "Rutabaga, peeled, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.888,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 2.9,
+      "sugar": 6.01,
+      "sodium": 4.59,
+      "potassium": 267,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 42,
+      "iron": 0.137
+    }
+  },
+  {
+    "id": "62",
+    "name": "Salt, table, iodized",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 38700,
+      "potassium": 2,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 50,
+      "iron": 0
+    }
+  },
+  {
+    "id": "33",
+    "name": "Sauce, pasta, spaghetti/marinara, ready-to-serve",
+    "nutrition": {
+      "calories": 45,
+      "protein": 1.41,
+      "carbs": 8.05,
+      "fat": 1.48,
+      "saturatedFat": 0.17,
+      "fiber": 1.8,
+      "sugar": 5.5,
+      "sodium": 419,
+      "potassium": 319,
+      "vitaminA": 32,
+      "vitaminC": 0,
+      "calcium": 27,
+      "iron": 0.78
+    }
+  },
+  {
+    "id": "64",
+    "name": "Sauce, salsa, ready-to-serve",
+    "nutrition": {
+      "calories": 29,
+      "protein": 1.44,
+      "carbs": 6.74,
+      "fat": 0.19,
+      "saturatedFat": 0,
+      "fiber": 1.8,
+      "sugar": 3.81,
+      "sodium": 656,
+      "potassium": 258,
+      "vitaminA": 24,
+      "vitaminC": 0,
+      "calcium": 28,
+      "iron": 0.42
+    }
+  },
+  {
+    "id": "66",
+    "name": "Sausage, breakfast sausage, beef, pre-cooked, unprepared",
+    "nutrition": {
+      "calories": 328,
+      "protein": 13.3,
+      "carbs": 3.37,
+      "fat": 28.7,
+      "saturatedFat": 11.3,
+      "fiber": 0,
+      "sugar": 1,
+      "sodium": 866,
+      "potassium": 263,
+      "vitaminA": 18,
+      "vitaminC": 19.2,
+      "calcium": 35,
+      "iron": 1.55
+    }
+  },
+  {
+    "id": "67",
+    "name": "Sausage, Italian, pork, mild, cooked, pan-fried",
+    "nutrition": {
+      "calories": 322,
+      "protein": 18.2,
+      "carbs": 2.15,
+      "fat": 26.2,
+      "saturatedFat": 9.15,
+      "fiber": 0,
+      "sugar": 1.46,
+      "sodium": 766,
+      "potassium": 310,
+      "vitaminA": 22,
+      "vitaminC": 0,
+      "calcium": 12,
+      "iron": 1.29
+    }
+  },
+  {
+    "id": "68",
+    "name": "Sausage, pork, chorizo, link or ground, cooked, pan-fried",
+    "nutrition": {
+      "calories": 346,
+      "protein": 19.3,
+      "carbs": 2.63,
+      "fat": 28.1,
+      "saturatedFat": 9.45,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 983,
+      "potassium": 435,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 37,
+      "iron": 2.34
+    }
+  },
+  {
+    "id": "70",
+    "name": "Sausage, turkey, breakfast links, mild, raw",
+    "nutrition": {
+      "calories": 169,
+      "protein": 16.7,
+      "carbs": 0.93,
+      "fat": 10.4,
+      "saturatedFat": 2.53,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 599,
+      "potassium": 310,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 32,
+      "iron": 1.17
+    }
+  },
+  {
+    "id": "355",
+    "name": "Scallops, bay, Patagonian, frozen, wild caught",
+    "nutrition": {
+      "calories": 78.5,
+      "protein": 16.4,
+      "carbs": 2.28,
+      "fat": 0.419,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 252,
+      "potassium": 292,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14,
+      "iron": 0.172
+    }
+  },
+  {
+    "id": "356",
+    "name": "Scallops, sea, frozen, wild caught",
+    "nutrition": {
+      "calories": 66.4,
+      "protein": 13.5,
+      "carbs": 1.97,
+      "fat": 0.493,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 313,
+      "potassium": 245,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 10.5,
+      "iron": 0.213
+    }
+  },
+  {
+    "id": "357",
+    "name": "Sea bass, Chilean, frozen, wild caught",
+    "nutrition": {
+      "calories": 209,
+      "protein": 14.9,
+      "carbs": 0.139,
+      "fat": 16.6,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 109,
+      "potassium": 236,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 6.82,
+      "iron": 0
+    }
+  },
+  {
+    "id": "234",
+    "name": "Seeds, pumpkin seeds (pepitas), raw",
+    "nutrition": {
+      "calories": 555,
+      "protein": 29.9,
+      "carbs": 18.7,
+      "fat": 40,
+      "saturatedFat": 0,
+      "fiber": 5.08,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 691,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 37.4,
+      "iron": 8.36
+    }
+  },
+  {
+    "id": "16",
+    "name": "Seeds, sunflower seed kernels, dry roasted, with salt added",
+    "nutrition": {
+      "calories": 612,
+      "protein": 21,
+      "carbs": 17.1,
+      "fat": 56.1,
+      "saturatedFat": 5.36,
+      "fiber": 10.3,
+      "sugar": 3.14,
+      "sodium": 532,
+      "potassium": 689,
+      "vitaminA": 1,
+      "vitaminC": 0,
+      "calcium": 78,
+      "iron": 5.21
+    }
+  },
+  {
+    "id": "235",
+    "name": "Seeds, sunflower seed, kernel, raw",
+    "nutrition": {
+      "calories": 609,
+      "protein": 18.9,
+      "carbs": 24.5,
+      "fat": 48.4,
+      "saturatedFat": 0,
+      "fiber": 7.22,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 657,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 116,
+      "iron": 4.37
+    }
+  },
+  {
+    "id": "177",
+    "name": "Sesame butter, creamy",
+    "nutrition": {
+      "calories": 697,
+      "protein": 19.7,
+      "carbs": 14.2,
+      "fat": 62.4,
+      "saturatedFat": 8.97,
+      "fiber": 8.37,
+      "sugar": 0,
+      "sodium": 63.6,
+      "potassium": 408,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 116,
+      "iron": 7
+    }
+  },
+  {
+    "id": "337",
+    "name": "Shallots, bulb, peeled, root removed, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.38,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 2.2,
+      "sugar": 4.35,
+      "sodium": 3.64,
+      "potassium": 252,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 26.1,
+      "iron": 0.332
+    }
+  },
+  {
+    "id": "358",
+    "name": "Snapper, frozen, wild caught",
+    "nutrition": {
+      "calories": 89.5,
+      "protein": 20.7,
+      "carbs": 0.441,
+      "fat": 0.569,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 93.1,
+      "potassium": 349,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 13.9,
+      "iron": 0.201
+    }
+  },
+  {
+    "id": "359",
+    "name": "Snow crab, legs only, frozen  ",
+    "nutrition": {
+      "calories": 69.2,
+      "protein": 15.5,
+      "carbs": 1.11,
+      "fat": 0.294,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 728,
+      "potassium": 193,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 97.8,
+      "iron": 0.276
+    }
+  },
+  {
+    "id": "312",
+    "name": "Sorghum bran, white, unenriched, dry, raw",
+    "nutrition": {
+      "calories": 403,
+      "protein": 11.2,
+      "carbs": 68.7,
+      "fat": 9.26,
+      "saturatedFat": 0,
+      "fiber": 35,
+      "sugar": 0,
+      "sodium": 2.92,
+      "potassium": 852,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 61.7,
+      "iron": 14.2
+    }
+  },
+  {
+    "id": "313",
+    "name": "Sorghum flour, white, pearled, unenriched, dry, raw",
+    "nutrition": {
+      "calories": 364,
+      "protein": 10.2,
+      "carbs": 73.5,
+      "fat": 3.24,
+      "saturatedFat": 0,
+      "fiber": 3.3,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 274,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 7.89,
+      "iron": 2.22
+    }
+  },
+  {
+    "id": "314",
+    "name": "Sorghum grain, white, pearled, unenriched, dry, raw",
+    "nutrition": {
+      "calories": 370,
+      "protein": 10.2,
+      "carbs": 74.9,
+      "fat": 3.26,
+      "saturatedFat": 0,
+      "fiber": 3.92,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 274,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 7.45,
+      "iron": 2.04
+    }
+  },
+  {
+    "id": "315",
+    "name": "Sorghum, whole grain, white, dry, raw",
+    "nutrition": {
+      "calories": 373,
+      "protein": 10.1,
+      "carbs": 73.6,
+      "fat": 4.22,
+      "saturatedFat": 0,
+      "fiber": 8.27,
+      "sugar": 0,
+      "sodium": 0.329,
+      "potassium": 367,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 14.9,
+      "iron": 3.9
+    }
+  },
+  {
+    "id": "159",
+    "name": "Soy milk, sweetened, plain, refrigerated",
+    "nutrition": {
+      "calories": 40.7,
+      "protein": 2.78,
+      "carbs": 3,
+      "fat": 1.96,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 39.4,
+      "potassium": 118,
+      "vitaminA": 89.4,
+      "vitaminC": 0,
+      "calcium": 155,
+      "iron": 0.367
+    }
+  },
+  {
+    "id": "135",
+    "name": "Soy milk, unsweetened, plain, shelf stable",
+    "nutrition": {
+      "calories": 38.5,
+      "protein": 3.55,
+      "carbs": 1.29,
+      "fat": 2.12,
+      "saturatedFat": 0.314,
+      "fiber": 0,
+      "sugar": 0.557,
+      "sodium": 34.3,
+      "potassium": 158,
+      "vitaminA": 58.2,
+      "vitaminC": 0,
+      "calcium": 101,
+      "iron": 0.542
+    }
+  },
+  {
+    "id": "137",
+    "name": "Spinach, baby",
+    "nutrition": {
+      "calories": 26.6,
+      "protein": 2.85,
+      "carbs": 2.41,
+      "fat": 0.619,
+      "saturatedFat": 0,
+      "fiber": 1.56,
+      "sugar": 0,
+      "sodium": 111,
+      "potassium": 582,
+      "vitaminA": 283,
+      "vitaminC": 26.5,
+      "calcium": 68.4,
+      "iron": 1.26
+    }
+  },
+  {
+    "id": "138",
+    "name": "Spinach, mature",
+    "nutrition": {
+      "calories": 27.6,
+      "protein": 2.91,
+      "carbs": 2.64,
+      "fat": 0.604,
+      "saturatedFat": 0,
+      "fiber": 1.59,
+      "sugar": 0,
+      "sodium": 107,
+      "potassium": 460,
+      "vitaminA": 306,
+      "vitaminC": 30.3,
+      "calcium": 66.6,
+      "iron": 1.05
+    }
+  },
+  {
+    "id": "329",
+    "name": "Squash, pie pumpkin, peeled, seeded, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.854,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 2.3,
+      "sugar": 4.14,
+      "sodium": 0.312,
+      "potassium": 472,
+      "vitaminA": 0,
+      "vitaminC": 10.1,
+      "calcium": 16.4,
+      "iron": 0.063
+    }
+  },
+  {
+    "id": "330",
+    "name": "Squash, spaghetti, peeled, seeded, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.792,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 1.4,
+      "sugar": 4.01,
+      "sodium": 0.312,
+      "potassium": 267,
+      "vitaminA": 0,
+      "vitaminC": 5.55,
+      "calcium": 16.6,
+      "iron": 0.031
+    }
+  },
+  {
+    "id": "273",
+    "name": "Squash, summer, green, zucchini, includes skin, raw",
+    "nutrition": {
+      "calories": 19,
+      "protein": 0.984,
+      "carbs": 3.27,
+      "fat": 0.205,
+      "saturatedFat": 0,
+      "fiber": 0.752,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 226,
+      "vitaminA": 0,
+      "vitaminC": 15,
+      "calcium": 20.8,
+      "iron": 0.194
+    }
+  },
+  {
+    "id": "274",
+    "name": "Squash, summer, yellow, includes skin, raw",
+    "nutrition": {
+      "calories": 22,
+      "protein": 0.891,
+      "carbs": 4.39,
+      "fat": 0.135,
+      "saturatedFat": 0,
+      "fiber": 0.956,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 220,
+      "vitaminA": 0,
+      "vitaminC": 17,
+      "calcium": 22.7,
+      "iron": 0.137
+    }
+  },
+  {
+    "id": "276",
+    "name": "Squash, winter, acorn, raw",
+    "nutrition": {
+      "calories": 48.6,
+      "protein": 1.25,
+      "carbs": 10.5,
+      "fat": 0.182,
+      "saturatedFat": 0,
+      "fiber": 2.64,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 332,
+      "vitaminA": 0,
+      "vitaminC": 7,
+      "calcium": 24.8,
+      "iron": 0.308
+    }
+  },
+  {
+    "id": "275",
+    "name": "Squash, winter, butternut, raw",
+    "nutrition": {
+      "calories": 48.1,
+      "protein": 1.15,
+      "carbs": 10.5,
+      "fat": 0.168,
+      "saturatedFat": 0,
+      "fiber": 1.96,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 329,
+      "vitaminA": 0,
+      "vitaminC": 7.6,
+      "calcium": 21.7,
+      "iron": 0.213
+    }
+  },
+  {
+    "id": "360",
+    "name": "Squid (calamari), frozen, tubes only",
+    "nutrition": {
+      "calories": 43.9,
+      "protein": 8.81,
+      "carbs": 0.932,
+      "fat": 0.551,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 272,
+      "potassium": 9.48,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 10.6,
+      "iron": 0
+    }
+  },
+  {
+    "id": "205",
+    "name": "Strawberries, raw",
+    "nutrition": {
+      "calories": 36.4,
+      "protein": 0.641,
+      "carbs": 7.96,
+      "fat": 0.22,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 4.86,
+      "sodium": 0,
+      "potassium": 161,
+      "vitaminA": 0,
+      "vitaminC": 59.6,
+      "calcium": 16.9,
+      "iron": 0.255
+    }
+  },
+  {
+    "id": "71",
+    "name": "Sugars, granulated",
+    "nutrition": {
+      "calories": 385,
+      "protein": 0,
+      "carbs": 99.6,
+      "fat": 0.32,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 99.8,
+      "sodium": 1,
+      "potassium": 2,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 1,
+      "iron": 0.05
+    }
+  },
+  {
+    "id": "200",
+    "name": "Sweet potatoes, orange flesh, without skin, raw",
+    "nutrition": {
+      "calories": 79,
+      "protein": 1.58,
+      "carbs": 17.3,
+      "fat": 0.375,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 6.06,
+      "sodium": 0,
+      "potassium": 486,
+      "vitaminA": 0,
+      "vitaminC": 14.8,
+      "calcium": 22.3,
+      "iron": 0.398
+    }
+  },
+  {
+    "id": "361",
+    "name": "Swordfish, frozen, wild caught",
+    "nutrition": {
+      "calories": 152,
+      "protein": 19.2,
+      "carbs": 0.45,
+      "fat": 8.12,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 56.9,
+      "potassium": 414,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.62,
+      "iron": 0.096
+    }
+  },
+  {
+    "id": "333",
+    "name": "Tomatillos, dehusked, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 1.06,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 1.7,
+      "sugar": 2.87,
+      "sodium": 0.311,
+      "potassium": 239,
+      "vitaminA": 0,
+      "vitaminC": 2.18,
+      "calcium": 7.14,
+      "iron": 0.245
+    }
+  },
+  {
+    "id": "150",
+    "name": "Tomato juice, with added ingredients, from concentrate, shelf stable",
+    "nutrition": {
+      "calories": 23.3,
+      "protein": 0.859,
+      "carbs": 4.32,
+      "fat": 0.288,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 2.57,
+      "sodium": 236,
+      "potassium": 198,
+      "vitaminA": 0,
+      "vitaminC": 49.8,
+      "calcium": 9.74,
+      "iron": 0.299
+    }
+  },
+  {
+    "id": "285",
+    "name": "Tomato, paste, canned, without salt added",
+    "nutrition": {
+      "calories": 104,
+      "protein": 4.23,
+      "carbs": 20.2,
+      "fat": 0.732,
+      "saturatedFat": 0,
+      "fiber": 4.7,
+      "sugar": 11.7,
+      "sodium": 61.2,
+      "potassium": 972,
+      "vitaminA": 0,
+      "vitaminC": 18.4,
+      "calcium": 36.8,
+      "iron": 3.18
+    }
+  },
+  {
+    "id": "287",
+    "name": "Tomato, puree, canned",
+    "nutrition": {
+      "calories": 40.8,
+      "protein": 1.58,
+      "carbs": 8.04,
+      "fat": 0.265,
+      "saturatedFat": 0,
+      "fiber": 1.97,
+      "sugar": 4.31,
+      "sodium": 29.4,
+      "potassium": 416,
+      "vitaminA": 0,
+      "vitaminC": 10.4,
+      "calcium": 17.6,
+      "iron": 1.24
+    }
+  },
+  {
+    "id": "139",
+    "name": "Tomato, roma",
+    "nutrition": {
+      "calories": 22,
+      "protein": 0.696,
+      "carbs": 3.84,
+      "fat": 0.425,
+      "saturatedFat": 0,
+      "fiber": 0.971,
+      "sugar": 0,
+      "sodium": 0,
+      "potassium": 193,
+      "vitaminA": 23.9,
+      "vitaminC": 17.8,
+      "calcium": 9.96,
+      "iron": 0.103
+    }
+  },
+  {
+    "id": "284",
+    "name": "Tomato, sauce, canned, with salt added",
+    "nutrition": {
+      "calories": 34.2,
+      "protein": 1.35,
+      "carbs": 6.33,
+      "fat": 0.382,
+      "saturatedFat": 0,
+      "fiber": 1.64,
+      "sugar": 3.52,
+      "sodium": 417,
+      "potassium": 356,
+      "vitaminA": 0,
+      "vitaminC": 9.2,
+      "calcium": 17.1,
+      "iron": 1.11
+    }
+  },
+  {
+    "id": "37",
+    "name": "Tomatoes, canned, red, ripe, diced",
+    "nutrition": {
+      "calories": 18,
+      "protein": 0.84,
+      "carbs": 3.32,
+      "fat": 0.5,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 2.99,
+      "sodium": 125,
+      "potassium": 198,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 30,
+      "iron": 0.57
+    }
+  },
+  {
+    "id": "286",
+    "name": "Tomatoes, crushed, canned",
+    "nutrition": {
+      "calories": 37.9,
+      "protein": 1.44,
+      "carbs": 7.14,
+      "fat": 0.398,
+      "saturatedFat": 0,
+      "fiber": 1.94,
+      "sugar": 3.74,
+      "sodium": 140,
+      "potassium": 346,
+      "vitaminA": 0,
+      "vitaminC": 9.1,
+      "calcium": 19.2,
+      "iron": 2.27
+    }
+  },
+  {
+    "id": "2",
+    "name": "Tomatoes, grape, raw",
+    "nutrition": {
+      "calories": 27,
+      "protein": 0.83,
+      "carbs": 5.51,
+      "fat": 0.63,
+      "saturatedFat": 0,
+      "fiber": 2.1,
+      "sugar": 0,
+      "sodium": 6,
+      "potassium": 260,
+      "vitaminA": 0,
+      "vitaminC": 27.2,
+      "calcium": 11,
+      "iron": 0.33
+    }
+  },
+  {
+    "id": "283",
+    "name": "Tomatoes, whole, canned, solids and liquids, with salt added",
+    "nutrition": {
+      "calories": 22.5,
+      "protein": 0.868,
+      "carbs": 4.29,
+      "fat": 0.206,
+      "saturatedFat": 0,
+      "fiber": 0.872,
+      "sugar": 2.61,
+      "sodium": 112,
+      "potassium": 203,
+      "vitaminA": 0,
+      "vitaminC": 7.7,
+      "calcium": 19.8,
+      "iron": 0.929
+    }
+  },
+  {
+    "id": "362",
+    "name": "Tuna, ahi or yellowfin, frozen, wild caught",
+    "nutrition": {
+      "calories": 102,
+      "protein": 24.7,
+      "carbs": -0.104,
+      "fat": 0.388,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 94.4,
+      "potassium": 420,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 3.19,
+      "iron": 0.591
+    }
+  },
+  {
+    "id": "72",
+    "name": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
+    "nutrition": {
+      "calories": 220,
+      "protein": 27.1,
+      "carbs": 0,
+      "fat": 11.6,
+      "saturatedFat": 2.97,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 90,
+      "potassium": 304,
+      "vitaminA": 30,
+      "vitaminC": 0,
+      "calcium": 31,
+      "iron": 1.56
+    }
+  },
+  {
+    "id": "226",
+    "name": "Turkey, ground, 93% lean/ 7% fat, raw",
+    "nutrition": {
+      "calories": 153,
+      "protein": 17.3,
+      "carbs": 0,
+      "fat": 9.59,
+      "saturatedFat": 2.26,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 80.2,
+      "potassium": 246,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 23.6,
+      "iron": 1.09
+    }
+  },
+  {
+    "id": "363",
+    "name": "Turnips, raw",
+    "nutrition": {
+      "calories": 34,
+      "protein": 0.953,
+      "carbs": 7.27,
+      "fat": 0.119,
+      "saturatedFat": 0,
+      "fiber": 1.92,
+      "sugar": 5.09,
+      "sodium": 12.8,
+      "potassium": 262,
+      "vitaminA": 0,
+      "vitaminC": 26.8,
+      "calcium": 32.7,
+      "iron": 0
+    }
+  },
+  {
+    "id": "364",
+    "name": "Watermelon, seedless, flesh only, raw",
+    "nutrition": {
+      "calories": 0,
+      "protein": 0.871,
+      "carbs": 0,
+      "fat": 0,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 7.2,
+      "sodium": 0,
+      "potassium": 117,
+      "vitaminA": 0,
+      "vitaminC": 6.46,
+      "calcium": 7.86,
+      "iron": 0.021
+    }
+  },
+  {
+    "id": "365",
+    "name": "Watermelon, seedless, rind only, raw",
+    "nutrition": {
+      "calories": 23.9,
+      "protein": 0.531,
+      "carbs": 3.27,
+      "fat": 0.966,
+      "saturatedFat": 0,
+      "fiber": 1.54,
+      "sugar": 2.22,
+      "sodium": 3.76,
+      "potassium": 272,
+      "vitaminA": 0,
+      "vitaminC": 7.09,
+      "calcium": 16.9,
+      "iron": 0
+    }
+  },
+  {
+    "id": "294",
+    "name": "Wild rice, dry, raw",
+    "nutrition": {
+      "calories": 369,
+      "protein": 12.8,
+      "carbs": 75.7,
+      "fat": 1.7,
+      "saturatedFat": 0,
+      "fiber": 4.26,
+      "sugar": 0,
+      "sodium": 1.01,
+      "potassium": 299,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 7.97,
+      "iron": 1.53
+    }
+  },
+  {
+    "id": "28",
+    "name": "Yogurt, Greek, plain, nonfat",
+    "nutrition": {
+      "calories": 61,
+      "protein": 10.3,
+      "carbs": 3.64,
+      "fat": 0.37,
+      "saturatedFat": 0.108,
+      "fiber": 0,
+      "sugar": 3.27,
+      "sodium": 36,
+      "potassium": 141,
+      "vitaminA": 1,
+      "vitaminC": 0,
+      "calcium": 111,
+      "iron": 0.07
+    }
+  },
+  {
+    "id": "170",
+    "name": "Yogurt, Greek, plain, whole milk",
+    "nutrition": {
+      "calories": 93.7,
+      "protein": 8.78,
+      "carbs": 4.75,
+      "fat": 4.39,
+      "saturatedFat": 2.39,
+      "fiber": 0,
+      "sugar": 3.25,
+      "sodium": 33.8,
+      "potassium": 147,
+      "vitaminA": 38.1,
+      "vitaminC": 0,
+      "calcium": 111,
+      "iron": 0
+    }
+  },
+  {
+    "id": "29",
+    "name": "Yogurt, Greek, strawberry, nonfat",
+    "nutrition": {
+      "calories": 83,
+      "protein": 8.06,
+      "carbs": 12.2,
+      "fat": 0.15,
+      "saturatedFat": 0.103,
+      "fiber": 0.6,
+      "sugar": 11.5,
+      "sodium": 32,
+      "potassium": 133,
+      "vitaminA": 0,
+      "vitaminC": 0.2,
+      "calcium": 97,
+      "iron": 0.09
+    }
+  },
+  {
+    "id": "259",
+    "name": "Yogurt, plain, nonfat",
+    "nutrition": {
+      "calories": 50,
+      "protein": 4.23,
+      "carbs": 8.08,
+      "fat": 0.087,
+      "saturatedFat": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "sodium": 51.5,
+      "potassium": 210,
+      "vitaminA": 0,
+      "vitaminC": 0,
+      "calcium": 167,
+      "iron": 0
+    }
+  },
+  {
+    "id": "169",
+    "name": "Yogurt, plain, whole milk",
+    "nutrition": {
+      "calories": 78,
+      "protein": 3.82,
+      "carbs": 5.57,
+      "fat": 4.48,
+      "saturatedFat": 2.32,
+      "fiber": 0,
+      "sugar": 4.09,
+      "sodium": 41.8,
+      "potassium": 164,
+      "vitaminA": 48.2,
+      "vitaminC": 0,
+      "calcium": 127,
+      "iron": 0
+    }
+  }
 ]
