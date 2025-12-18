@@ -1,0 +1,120 @@
+<script setup lang="ts">
+import { useFoodStore } from '../stores/foodStore';
+import { useAutoAnimate } from '@formkit/auto-animate/vue';
+import { XMarkIcon, ScaleIcon } from '@heroicons/vue/24/outline';
+
+const store = useFoodStore();
+const [parent] = useAutoAnimate();
+
+function updateTarget(e: Event) {
+  const customTarget = parseFloat((e.target as HTMLInputElement).value);
+  if (!isNaN(customTarget)) {
+    store.setTarget(customTarget);
+  }
+}
+</script>
+
+<template>
+  <div class="mt-8 space-y-8">
+    <!-- Target Setting -->
+    <div class="flex items-center justify-between p-4 bg-neutral-800 rounded-xl custom-shadow border border-neutral-700">
+      <div class="flex items-center space-x-3">
+        <div class="p-2 bg-emerald-500/10 rounded-lg text-emerald-400">
+          <ScaleIcon class="h-6 w-6" />
+        </div>
+        <div>
+          <h2 class="text-sm font-medium text-gray-200">Daily Target</h2>
+          <p class="text-xs text-gray-500">Auto-distributed</p>
+        </div>
+      </div>
+      <div class="flex items-center space-x-2">
+        <input
+          type="number"
+          :value="store.targetKcal"
+          @input="updateTarget"
+          class="w-24 text-right bg-transparent text-2xl font-bold text-white focus:outline-none border-b border-transparent focus:border-emerald-500 transition-colors"
+        />
+        <span class="text-sm text-gray-400 font-medium">kcal</span>
+      </div>
+    </div>
+
+    <!-- Main List -->
+    <div ref="parent" class="space-y-4">
+      <div
+        v-for="item in store.portions"
+        :key="item.food.id"
+        class="group relative bg-neutral-800 rounded-2xl p-5 border border-neutral-700/50 hover:border-emerald-500/50 transition-all duration-300 hover:shadow-emerald-500/10 hover:shadow-lg"
+      >
+        <div class="flex justify-between items-start mb-4">
+            <div>
+                 <h3 class="text-lg font-semibold text-white tracking-tight">{{ item.food.name }}</h3>
+                 <div class="text-xs text-gray-500 mt-1 space-x-2">
+                    <span>{{ item.food.nutrition.calories }} kcal/100g</span>
+                    <span>•</span>
+                    <span>P: {{ item.food.nutrition.protein }}g</span>
+                    <span>•</span>
+                     <span>C: {{ item.food.nutrition.carbs }}g</span>
+                    <span>•</span>
+                     <span>F: {{ item.food.nutrition.fat }}g</span>
+                 </div>
+            </div>
+            <button 
+                @click="store.removeFood(item.food.id)"
+                class="text-gray-500 hover:text-red-400 transition-colors p-1"
+            >
+                <XMarkIcon class="h-5 w-5" />
+            </button>
+        </div>
+
+        <div class="flex items-end justify-between border-t border-neutral-700 pt-4">
+            <div class="text-neutral-400 text-sm">
+                Allocated Portion
+            </div>
+            <div class="text-right">
+                <div class="text-3xl font-bold text-emerald-400">
+                    {{ item.weight }}<span class="text-lg text-emerald-600 font-medium lowercase ml-1">g</span>
+                </div>
+                <div class="text-xs text-neutral-500 font-mono mt-1">
+                    = {{ Math.round(item.totalCalories) }} kcal
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div v-if="store.portions.length === 0" class="text-center py-12 text-neutral-600">
+        <p class="text-lg font-medium">Your plate is empty</p>
+        <p class="text-sm mt-1">Search for food above to start composing</p>
+    </div>
+
+    <!-- Dashboard Summary -->
+    <div v-if="store.portions.length > 0" class="mt-8 p-6 bg-neutral-900 border border-neutral-800 rounded-2xl">
+        <h3 class="text-neutral-400 text-sm font-medium uppercase tracking-wider mb-4">Total Nutrition</h3>
+        <div class="grid grid-cols-4 gap-4">
+            <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                <div class="text-xs text-neutral-500 mb-1">Calories</div>
+                <div class="text-xl font-bold text-white">{{ Math.round(store.totals.calories) }}</div>
+            </div>
+             <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                <div class="text-xs text-neutral-500 mb-1">Protein</div>
+                <div class="text-xl font-bold text-blue-400">{{ Math.round(store.totals.protein) }}<span class="text-xs ml-0.5">g</span></div>
+            </div>
+             <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                <div class="text-xs text-neutral-500 mb-1">Carbs</div>
+                <div class="text-xl font-bold text-orange-400">{{ Math.round(store.totals.carbs) }}<span class="text-xs ml-0.5">g</span></div>
+            </div>
+             <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                <div class="text-xs text-neutral-500 mb-1">Fat</div>
+                <div class="text-xl font-bold text-yellow-400">{{ Math.round(store.totals.fat) }}<span class="text-xs ml-0.5">g</span></div>
+            </div>
+        </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.custom-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
+}
+</style>
