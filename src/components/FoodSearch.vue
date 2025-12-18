@@ -28,34 +28,37 @@ function selectFood(food: Food) {
 </script>
 
 <template>
-  <div class="relative w-full max-w-xl mx-auto z-50">
-    <div class="relative">
-      <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-        <MagnifyingGlassIcon class="h-5 w-5 text-gray-400" />
+  <div class="relative w-full max-w-3xl mx-auto z-50">
+    <div class="relative group">
+      <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+        <MagnifyingGlassIcon class="h-6 w-6 text-gray-500 group-focus-within:text-emerald-500 transition-colors" />
       </div>
       <input
         v-model="query"
         type="text"
-        class="block w-full pl-10 pr-3 py-4 border-none rounded-xl leading-5 bg-neutral-800 text-gray-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 sm:text-sm custom-shadow transition-all duration-200"
+        class="block w-full pl-12 pr-4 py-5 border-2 border-transparent rounded-2xl leading-5 bg-neutral-800 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-emerald-500/50 focus:bg-neutral-900 text-lg shadow-xl transition-all duration-200"
         placeholder="Search for foods (e.g. 'Chicken', 'Oats')..."
       />
     </div>
 
     <ul
       v-if="isOpen && results.length > 0"
-      class="absolute mt-2 w-full bg-neutral-800 rounded-xl shadow-2xl max-h-60 overflow-auto py-1 text-base ring-1 ring-black ring-opacity-5 focus:outline-none sm:text-sm custom-scrollbar"
+      class="absolute mt-2 w-full bg-neutral-900 border border-neutral-700 rounded-xl shadow-2xl max-h-80 overflow-auto py-2 text-base ring-1 ring-black ring-opacity-5 focus:outline-none sm:text-sm custom-scrollbar z-50"
     >
       <li
         v-for="food in results"
         :key="food.id"
         @click="selectFood(food)"
-        class="cursor-pointer select-none relative py-3 pl-3 pr-9 hover:bg-neutral-700 transition-colors duration-150 group"
+        class="cursor-pointer select-none relative py-4 pl-4 pr-4 hover:bg-neutral-800 transition-colors duration-150 group border-b border-neutral-800 last:border-none"
       >
         <div class="flex justify-between items-center">
-          <span class="block truncate font-medium text-gray-200">{{ food.name }}</span>
-          <span class="text-xs text-gray-500 group-hover:text-emerald-400">
-            {{ food.nutrition.calories }} kcal/100g
-          </span>
+          <span class="block truncate font-medium text-lg text-gray-200">{{ food.name }}</span>
+          <div class="flex flex-col items-end">
+             <span class="text-sm font-medium text-emerald-500">
+                {{ food.nutrition.calories }} kcal
+             </span>
+             <span class="text-xs text-gray-600">per 100g</span>
+          </div>
         </div>
       </li>
     </ul>
