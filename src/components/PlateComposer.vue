@@ -12,6 +12,11 @@ function updateTarget(e: Event) {
     store.setTarget(customTarget);
   }
 }
+
+function formatNum(num: number | undefined) {
+    if (num === undefined) return 0;
+    return Math.round(num);
+}
 </script>
 
 <template>
@@ -49,13 +54,8 @@ function updateTarget(e: Event) {
             <div>
                  <h3 class="text-lg font-semibold text-white tracking-tight">{{ item.food.name }}</h3>
                  <div class="text-xs text-gray-500 mt-1 space-x-2">
+                    <span class="px-2 py-0.5 bg-neutral-700 rounded text-gray-400">{{ item.food.group || 'Food' }}</span>
                     <span>{{ item.food.nutrition.calories }} kcal/100g</span>
-                    <span>•</span>
-                    <span>P: {{ item.food.nutrition.protein }}g</span>
-                    <span>•</span>
-                     <span>C: {{ item.food.nutrition.carbs }}g</span>
-                    <span>•</span>
-                     <span>F: {{ item.food.nutrition.fat }}g</span>
                  </div>
             </div>
             <button 
@@ -89,25 +89,67 @@ function updateTarget(e: Event) {
     </div>
 
     <!-- Dashboard Summary -->
-    <div v-if="store.portions.length > 0" class="mt-8 p-6 bg-neutral-900 border border-neutral-800 rounded-2xl">
-        <h3 class="text-neutral-400 text-sm font-medium uppercase tracking-wider mb-4">Total Nutrition</h3>
-        <div class="grid grid-cols-4 gap-4">
-            <div class="bg-neutral-800 p-4 rounded-xl text-center">
-                <div class="text-xs text-neutral-500 mb-1">Calories</div>
-                <div class="text-xl font-bold text-white">{{ Math.round(store.totals.calories) }}</div>
+    <div v-if="store.portions.length > 0" class="mt-8 bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden">
+        <div class="p-6 border-b border-neutral-800">
+             <h3 class="text-neutral-400 text-sm font-medium uppercase tracking-wider mb-4">Main Macros</h3>
+             <div class="grid grid-cols-4 gap-4">
+                <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                    <div class="text-xs text-neutral-500 mb-1">Calories</div>
+                    <div class="text-xl font-bold text-white">{{ formatNum(store.totals.calories) }}</div>
+                </div>
+                <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                    <div class="text-xs text-neutral-500 mb-1">Protein</div>
+                    <div class="text-xl font-bold text-blue-400">{{ formatNum(store.totals.protein) }}<span class="text-xs ml-0.5">g</span></div>
+                </div>
+                <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                    <div class="text-xs text-neutral-500 mb-1">Carbs</div>
+                    <div class="text-xl font-bold text-orange-400">{{ formatNum(store.totals.carbs) }}<span class="text-xs ml-0.5">g</span></div>
+                </div>
+                <div class="bg-neutral-800 p-4 rounded-xl text-center">
+                    <div class="text-xs text-neutral-500 mb-1">Fat</div>
+                    <div class="text-xl font-bold text-yellow-400">{{ formatNum(store.totals.fat) }}<span class="text-xs ml-0.5">g</span></div>
+                </div>
             </div>
-             <div class="bg-neutral-800 p-4 rounded-xl text-center">
-                <div class="text-xs text-neutral-500 mb-1">Protein</div>
-                <div class="text-xl font-bold text-blue-400">{{ Math.round(store.totals.protein) }}<span class="text-xs ml-0.5">g</span></div>
-            </div>
-             <div class="bg-neutral-800 p-4 rounded-xl text-center">
-                <div class="text-xs text-neutral-500 mb-1">Carbs</div>
-                <div class="text-xl font-bold text-orange-400">{{ Math.round(store.totals.carbs) }}<span class="text-xs ml-0.5">g</span></div>
-            </div>
-             <div class="bg-neutral-800 p-4 rounded-xl text-center">
-                <div class="text-xs text-neutral-500 mb-1">Fat</div>
-                <div class="text-xl font-bold text-yellow-400">{{ Math.round(store.totals.fat) }}<span class="text-xs ml-0.5">g</span></div>
-            </div>
+        </div>
+
+        <div class="p-6">
+             <h3 class="text-neutral-400 text-sm font-medium uppercase tracking-wider mb-4">Micro-Nutrients & Detail</h3>
+             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">
+                
+                <div class="space-y-1">
+                    <div class="text-gray-500 text-xs">Fiber</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.fiber) }}g</div>
+                </div>
+                 <div class="space-y-1">
+                    <div class="text-gray-500 text-xs">Sugars</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.sugar) }}g</div>
+                </div>
+                 <div class="space-y-1">
+                    <div class="text-gray-500 text-xs">Sat. Fat</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.saturatedFat) }}g</div>
+                </div>
+                 <div class="space-y-1">
+                    <div class="text-gray-500 text-xs">Sodium</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.sodium) }}mg</div>
+                </div>
+
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Potassium</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.potassium) }}mg</div>
+                </div>
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Calcium</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.calcium) }}mg</div>
+                </div>
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Iron</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.iron) }}mg</div>
+                </div>
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Vitamin C</div>
+                    <div class="font-medium text-gray-200">{{ formatNum(store.totals.vitaminC) }}mg</div>
+                </div>
+             </div>
         </div>
     </div>
   </div>

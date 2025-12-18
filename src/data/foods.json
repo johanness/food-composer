@@ -2,151 +2,1001 @@
     {
         "id": "1",
         "name": "Chicken Breast (Raw)",
+        "group": "Meat",
         "nutrition": {
             "calories": 110,
             "protein": 23.1,
             "carbs": 0,
-            "fat": 1.2
+            "fat": 1.2,
+            "saturatedFat": 0.3,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 65,
+            "potassium": 256,
+            "calcium": 11,
+            "iron": 0.9,
+            "vitaminA": 20,
+            "vitaminC": 0
         }
     },
     {
         "id": "2",
-        "name": "White Rice (Uncooked)",
+        "name": "Chicken Thigh (Raw, Skinless)",
+        "group": "Meat",
         "nutrition": {
-            "calories": 365,
-            "protein": 7.1,
-            "carbs": 80,
-            "fat": 0.7
+            "calories": 120,
+            "protein": 19,
+            "carbs": 0,
+            "fat": 4,
+            "saturatedFat": 1,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 86,
+            "potassium": 230,
+            "calcium": 9,
+            "iron": 0.8,
+            "vitaminA": 30,
+            "vitaminC": 0
         }
     },
     {
         "id": "3",
-        "name": "Broccoli (Raw)",
+        "name": "Ground Beef (93% Lean, Raw)",
+        "group": "Meat",
         "nutrition": {
-            "calories": 34,
-            "protein": 2.8,
-            "carbs": 6.6,
-            "fat": 0.4
+            "calories": 152,
+            "protein": 21,
+            "carbs": 0,
+            "fat": 7,
+            "saturatedFat": 3,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 65,
+            "potassium": 300,
+            "calcium": 12,
+            "iron": 2.5,
+            "vitaminA": 0,
+            "vitaminC": 0
         }
     },
     {
         "id": "4",
-        "name": "Large Egg",
-        "nutrition": {
-            "calories": 143,
-            "protein": 12.6,
-            "carbs": 0.7,
-            "fat": 9.5
-        }
-    },
-    {
-        "id": "5",
-        "name": "Avocado",
-        "nutrition": {
-            "calories": 160,
-            "protein": 2,
-            "carbs": 8.5,
-            "fat": 14.7
-        }
-    },
-    {
-        "id": "6",
-        "name": "Oats (Rolled)",
-        "nutrition": {
-            "calories": 379,
-            "protein": 13.2,
-            "carbs": 67.7,
-            "fat": 6.5
-        }
-    },
-    {
-        "id": "7",
         "name": "Salmon (Raw)",
+        "group": "Fish",
         "nutrition": {
             "calories": 208,
             "protein": 20.4,
             "carbs": 0,
-            "fat": 13.4
+            "fat": 13.4,
+            "saturatedFat": 3.1,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 59,
+            "potassium": 363,
+            "calcium": 9,
+            "iron": 0.3,
+            "vitaminA": 50,
+            "vitaminC": 3.9
         }
     },
     {
-        "id": "8",
-        "name": "Sweet Potato (Raw)",
-        "nutrition": {
-            "calories": 86,
-            "protein": 1.6,
-            "carbs": 20.1,
-            "fat": 0.1
-        }
-    },
-    {
-        "id": "9",
-        "name": "Almonds",
-        "nutrition": {
-            "calories": 579,
-            "protein": 21.2,
-            "carbs": 21.6,
-            "fat": 49.9
-        }
-    },
-    {
-        "id": "10",
-        "name": "Greek Yogurt (Non-fat)",
-        "nutrition": {
-            "calories": 59,
-            "protein": 10.2,
-            "carbs": 3.6,
-            "fat": 0.4
-        }
-    },
-    {
-        "id": "11",
-        "name": "Banana",
-        "nutrition": {
-            "calories": 89,
-            "protein": 1.1,
-            "carbs": 22.8,
-            "fat": 0.3
-        }
-    },
-    {
-        "id": "12",
-        "name": "Olive Oil",
-        "nutrition": {
-            "calories": 884,
-            "protein": 0,
-            "carbs": 0,
-            "fat": 100
-        }
-    },
-    {
-        "id": "13",
-        "name": "Spinach (Raw)",
-        "nutrition": {
-            "calories": 23,
-            "protein": 2.9,
-            "carbs": 3.6,
-            "fat": 0.4
-        }
-    },
-    {
-        "id": "14",
+        "id": "5",
         "name": "Tuna (Canned in Water)",
+        "group": "Fish",
         "nutrition": {
             "calories": 86,
             "protein": 19.4,
             "carbs": 0,
-            "fat": 0.8
+            "fat": 0.8,
+            "saturatedFat": 0.2,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 250,
+            "potassium": 180,
+            "calcium": 12,
+            "iron": 1.5,
+            "vitaminA": 20,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "6",
+        "name": "Large Egg",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 143,
+            "protein": 12.6,
+            "carbs": 0.7,
+            "fat": 9.5,
+            "saturatedFat": 3.1,
+            "fiber": 0,
+            "sugar": 0.4,
+            "sodium": 142,
+            "potassium": 138,
+            "calcium": 56,
+            "iron": 1.7,
+            "vitaminA": 520,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "7",
+        "name": "Egg White (Raw)",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 52,
+            "protein": 11,
+            "carbs": 0.7,
+            "fat": 0.2,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "sugar": 0.7,
+            "sodium": 166,
+            "potassium": 163,
+            "calcium": 7,
+            "iron": 0.1,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "8",
+        "name": "Greek Yogurt (Non-fat)",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 59,
+            "protein": 10.2,
+            "carbs": 3.6,
+            "fat": 0.4,
+            "saturatedFat": 0.1,
+            "fiber": 0,
+            "sugar": 3.2,
+            "sodium": 36,
+            "potassium": 141,
+            "calcium": 110,
+            "iron": 0.1,
+            "vitaminA": 10,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "9",
+        "name": "Cottage Cheese (Low fat)",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 81,
+            "protein": 11,
+            "carbs": 4,
+            "fat": 2,
+            "saturatedFat": 1,
+            "fiber": 0,
+            "sugar": 3,
+            "sodium": 364,
+            "potassium": 104,
+            "calcium": 83,
+            "iron": 0.1,
+            "vitaminA": 130,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "10",
+        "name": "White Rice (Uncooked)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 365,
+            "protein": 7.1,
+            "carbs": 80,
+            "fat": 0.7,
+            "saturatedFat": 0.2,
+            "fiber": 1.3,
+            "sugar": 0.1,
+            "sodium": 5,
+            "potassium": 115,
+            "calcium": 28,
+            "iron": 0.8,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "11",
+        "name": "Brown Rice (Uncooked)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 367,
+            "protein": 7.5,
+            "carbs": 76,
+            "fat": 3.2,
+            "saturatedFat": 0.6,
+            "fiber": 3.4,
+            "sugar": 0.9,
+            "sodium": 5,
+            "potassium": 268,
+            "calcium": 23,
+            "iron": 1.5,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "12",
+        "name": "Oats (Rolled)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 379,
+            "protein": 13.2,
+            "carbs": 67.7,
+            "fat": 6.5,
+            "saturatedFat": 1,
+            "fiber": 10,
+            "sugar": 1,
+            "sodium": 2,
+            "potassium": 360,
+            "calcium": 52,
+            "iron": 4.3,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "13",
+        "name": "Quinoa (Raw)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 368,
+            "protein": 14,
+            "carbs": 64,
+            "fat": 6,
+            "saturatedFat": 0.7,
+            "fiber": 7,
+            "sugar": 0,
+            "sodium": 5,
+            "potassium": 563,
+            "calcium": 47,
+            "iron": 4.6,
+            "vitaminA": 14,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "14",
+        "name": "Sweet Potato (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 86,
+            "protein": 1.6,
+            "carbs": 20.1,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 3,
+            "sugar": 4.2,
+            "sodium": 55,
+            "potassium": 337,
+            "calcium": 30,
+            "iron": 0.6,
+            "vitaminA": 14187,
+            "vitaminC": 2.4
         }
     },
     {
         "id": "15",
+        "name": "Potato (Russet, Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 79,
+            "protein": 2,
+            "carbs": 17,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 2.2,
+            "sugar": 0.8,
+            "sodium": 6,
+            "potassium": 421,
+            "calcium": 12,
+            "iron": 0.8,
+            "vitaminA": 0,
+            "vitaminC": 19.7
+        }
+    },
+    {
+        "id": "16",
+        "name": "Whole Wheat Bread",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 250,
+            "protein": 12,
+            "carbs": 43,
+            "fat": 3.5,
+            "saturatedFat": 0.6,
+            "fiber": 6,
+            "sugar": 5,
+            "sodium": 400,
+            "potassium": 190,
+            "calcium": 160,
+            "iron": 2.5,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "17",
+        "name": "Pasta (Semolina, Dry)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 371,
+            "protein": 13,
+            "carbs": 75,
+            "fat": 1.5,
+            "saturatedFat": 0.3,
+            "fiber": 3.2,
+            "sugar": 2.7,
+            "sodium": 6,
+            "potassium": 223,
+            "calcium": 21,
+            "iron": 1.3,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "18",
+        "name": "Broccoli (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 34,
+            "protein": 2.8,
+            "carbs": 6.6,
+            "fat": 0.4,
+            "saturatedFat": 0,
+            "fiber": 2.6,
+            "sugar": 1.7,
+            "sodium": 33,
+            "potassium": 316,
+            "calcium": 47,
+            "iron": 0.7,
+            "vitaminA": 623,
+            "vitaminC": 89.2
+        }
+    },
+    {
+        "id": "19",
+        "name": "Spinach (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 23,
+            "protein": 2.9,
+            "carbs": 3.6,
+            "fat": 0.4,
+            "saturatedFat": 0,
+            "fiber": 2.2,
+            "sugar": 0.4,
+            "sodium": 79,
+            "potassium": 558,
+            "calcium": 99,
+            "iron": 2.7,
+            "vitaminA": 9377,
+            "vitaminC": 28.1
+        }
+    },
+    {
+        "id": "20",
+        "name": "Kale (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 49,
+            "protein": 4.3,
+            "carbs": 8.8,
+            "fat": 0.9,
+            "saturatedFat": 0.1,
+            "fiber": 3.6,
+            "sugar": 2.3,
+            "sodium": 38,
+            "potassium": 491,
+            "calcium": 150,
+            "iron": 1.5,
+            "vitaminA": 9990,
+            "vitaminC": 120
+        }
+    },
+    {
+        "id": "21",
+        "name": "Carrot (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 41,
+            "protein": 0.9,
+            "carbs": 9.6,
+            "fat": 0.2,
+            "saturatedFat": 0,
+            "fiber": 2.8,
+            "sugar": 4.7,
+            "sodium": 69,
+            "potassium": 320,
+            "calcium": 33,
+            "iron": 0.3,
+            "vitaminA": 16706,
+            "vitaminC": 5.9
+        }
+    },
+    {
+        "id": "22",
+        "name": "Cucumber (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 15,
+            "protein": 0.7,
+            "carbs": 3.6,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 0.5,
+            "sugar": 1.7,
+            "sodium": 2,
+            "potassium": 147,
+            "calcium": 16,
+            "iron": 0.3,
+            "vitaminA": 105,
+            "vitaminC": 2.8
+        }
+    },
+    {
+        "id": "23",
+        "name": "Red Bell Pepper (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 31,
+            "protein": 1,
+            "carbs": 6,
+            "fat": 0.3,
+            "saturatedFat": 0,
+            "fiber": 2.1,
+            "sugar": 4.2,
+            "sodium": 2,
+            "potassium": 211,
+            "calcium": 7,
+            "iron": 0.4,
+            "vitaminA": 3131,
+            "vitaminC": 127.7
+        }
+    },
+    {
+        "id": "24",
+        "name": "Avocado",
+        "group": "Fat",
+        "nutrition": {
+            "calories": 160,
+            "protein": 2,
+            "carbs": 8.5,
+            "fat": 14.7,
+            "saturatedFat": 2.1,
+            "fiber": 6.7,
+            "sugar": 0.7,
+            "sodium": 7,
+            "potassium": 485,
+            "calcium": 12,
+            "iron": 0.6,
+            "vitaminA": 146,
+            "vitaminC": 10
+        }
+    },
+    {
+        "id": "25",
+        "name": "Almonds",
+        "group": "Fat",
+        "nutrition": {
+            "calories": 579,
+            "protein": 21.2,
+            "carbs": 21.6,
+            "fat": 49.9,
+            "saturatedFat": 3.8,
+            "fiber": 12.5,
+            "sugar": 4.4,
+            "sodium": 1,
+            "potassium": 733,
+            "calcium": 269,
+            "iron": 3.7,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "26",
+        "name": "Walnuts",
+        "group": "Fat",
+        "nutrition": {
+            "calories": 654,
+            "protein": 15.2,
+            "carbs": 13.7,
+            "fat": 65.2,
+            "saturatedFat": 6.1,
+            "fiber": 6.7,
+            "sugar": 2.6,
+            "sodium": 2,
+            "potassium": 441,
+            "calcium": 98,
+            "iron": 2.9,
+            "vitaminA": 20,
+            "vitaminC": 1.3
+        }
+    },
+    {
+        "id": "27",
         "name": "Peanut Butter",
+        "group": "Fat",
         "nutrition": {
             "calories": 588,
             "protein": 25.1,
             "carbs": 20,
-            "fat": 50.4
+            "fat": 50.4,
+            "saturatedFat": 10,
+            "fiber": 6,
+            "sugar": 9,
+            "sodium": 17,
+            "potassium": 649,
+            "calcium": 43,
+            "iron": 1.9,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "28",
+        "name": "Olive Oil",
+        "group": "Fat",
+        "nutrition": {
+            "calories": 884,
+            "protein": 0,
+            "carbs": 0,
+            "fat": 100,
+            "saturatedFat": 14,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 2,
+            "potassium": 1,
+            "calcium": 1,
+            "iron": 0.6,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "29",
+        "name": "Butter (Salted)",
+        "group": "Fat",
+        "nutrition": {
+            "calories": 717,
+            "protein": 0.9,
+            "carbs": 0.1,
+            "fat": 81,
+            "saturatedFat": 51,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 576,
+            "potassium": 24,
+            "calcium": 24,
+            "iron": 0,
+            "vitaminA": 2499,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "30",
+        "name": "Banana",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 89,
+            "protein": 1.1,
+            "carbs": 22.8,
+            "fat": 0.3,
+            "saturatedFat": 0.1,
+            "fiber": 2.6,
+            "sugar": 12.2,
+            "sodium": 1,
+            "potassium": 358,
+            "calcium": 5,
+            "iron": 0.3,
+            "vitaminA": 64,
+            "vitaminC": 8.7
+        }
+    },
+    {
+        "id": "31",
+        "name": "Apple (with Skin)",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 52,
+            "protein": 0.3,
+            "carbs": 13.8,
+            "fat": 0.2,
+            "saturatedFat": 0,
+            "fiber": 2.4,
+            "sugar": 10.4,
+            "sodium": 1,
+            "potassium": 107,
+            "calcium": 6,
+            "iron": 0.1,
+            "vitaminA": 54,
+            "vitaminC": 4.6
+        }
+    },
+    {
+        "id": "32",
+        "name": "Orange",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 47,
+            "protein": 0.9,
+            "carbs": 11.8,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 2.4,
+            "sugar": 9.4,
+            "sodium": 0,
+            "potassium": 181,
+            "calcium": 40,
+            "iron": 0.1,
+            "vitaminA": 225,
+            "vitaminC": 53.2
+        }
+    },
+    {
+        "id": "33",
+        "name": "Blueberries",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 57,
+            "protein": 0.7,
+            "carbs": 14.5,
+            "fat": 0.3,
+            "saturatedFat": 0,
+            "fiber": 2.4,
+            "sugar": 10,
+            "sodium": 1,
+            "potassium": 77,
+            "calcium": 6,
+            "iron": 0.3,
+            "vitaminA": 54,
+            "vitaminC": 9.7
+        }
+    },
+    {
+        "id": "34",
+        "name": "Strawberries",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 32,
+            "protein": 0.7,
+            "carbs": 7.7,
+            "fat": 0.3,
+            "saturatedFat": 0,
+            "fiber": 2,
+            "sugar": 4.9,
+            "sodium": 1,
+            "potassium": 153,
+            "calcium": 16,
+            "iron": 0.4,
+            "vitaminA": 12,
+            "vitaminC": 58.8
+        }
+    },
+    {
+        "id": "35",
+        "name": "Pineapple",
+        "group": "Fruit",
+        "nutrition": {
+            "calories": 50,
+            "protein": 0.5,
+            "carbs": 13.1,
+            "fat": 0.1,
+            "saturatedFat": 0,
+            "fiber": 1.4,
+            "sugar": 9.9,
+            "sodium": 1,
+            "potassium": 109,
+            "calcium": 13,
+            "iron": 0.3,
+            "vitaminA": 58,
+            "vitaminC": 47.8
+        }
+    },
+    {
+        "id": "36",
+        "name": "Milk (Whole)",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 61,
+            "protein": 3.2,
+            "carbs": 4.8,
+            "fat": 3.3,
+            "saturatedFat": 1.9,
+            "fiber": 0,
+            "sugar": 5.1,
+            "sodium": 43,
+            "potassium": 132,
+            "calcium": 113,
+            "iron": 0,
+            "vitaminA": 162,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "37",
+        "name": "Almond Milk (Unsweetened)",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 13,
+            "protein": 0.4,
+            "carbs": 0.1,
+            "fat": 1.1,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 70,
+            "potassium": 65,
+            "calcium": 184,
+            "iron": 0.2,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "38",
+        "name": "Cheddar Cheese",
+        "group": "Dairy/Egg",
+        "nutrition": {
+            "calories": 402,
+            "protein": 25,
+            "carbs": 1.3,
+            "fat": 33,
+            "saturatedFat": 21,
+            "fiber": 0,
+            "sugar": 0.5,
+            "sodium": 621,
+            "potassium": 98,
+            "calcium": 721,
+            "iron": 0.7,
+            "vitaminA": 1002,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "39",
+        "name": "Lentils (Cooked)",
+        "group": "Legume",
+        "nutrition": {
+            "calories": 116,
+            "protein": 9,
+            "carbs": 20,
+            "fat": 0.4,
+            "saturatedFat": 0,
+            "fiber": 7.9,
+            "sugar": 1.8,
+            "sodium": 2,
+            "potassium": 369,
+            "calcium": 19,
+            "iron": 3.3,
+            "vitaminA": 8,
+            "vitaminC": 1.5
+        }
+    },
+    {
+        "id": "40",
+        "name": "Chickpeas (Cooked)",
+        "group": "Legume",
+        "nutrition": {
+            "calories": 164,
+            "protein": 8.9,
+            "carbs": 27,
+            "fat": 2.6,
+            "saturatedFat": 0.3,
+            "fiber": 7.6,
+            "sugar": 4.8,
+            "sodium": 7,
+            "potassium": 291,
+            "calcium": 49,
+            "iron": 2.9,
+            "vitaminA": 1,
+            "vitaminC": 1.3
+        }
+    },
+    {
+        "id": "41",
+        "name": "Black Beans (Cooked)",
+        "group": "Legume",
+        "nutrition": {
+            "calories": 132,
+            "protein": 8.9,
+            "carbs": 23.7,
+            "fat": 0.5,
+            "saturatedFat": 0.1,
+            "fiber": 8.7,
+            "sugar": 0.3,
+            "sodium": 1,
+            "potassium": 355,
+            "calcium": 27,
+            "iron": 2.1,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "42",
+        "name": "Tofu (Firm)",
+        "group": "Legume",
+        "nutrition": {
+            "calories": 76,
+            "protein": 8,
+            "carbs": 1.9,
+            "fat": 4.8,
+            "saturatedFat": 0.7,
+            "fiber": 0.3,
+            "sugar": 0,
+            "sodium": 7,
+            "potassium": 121,
+            "calcium": 350,
+            "iron": 5.4,
+            "vitaminA": 85,
+            "vitaminC": 0.1
+        }
+    },
+    {
+        "id": "43",
+        "name": "Whey Protein Powder",
+        "group": "Supplement",
+        "nutrition": {
+            "calories": 393,
+            "protein": 78,
+            "carbs": 6,
+            "fat": 6,
+            "saturatedFat": 3,
+            "fiber": 0,
+            "sugar": 3,
+            "sodium": 200,
+            "potassium": 500,
+            "calcium": 400,
+            "iron": 1,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "44",
+        "name": "Honey",
+        "group": "Condiment",
+        "nutrition": {
+            "calories": 304,
+            "protein": 0.3,
+            "carbs": 82,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0.2,
+            "sugar": 82,
+            "sodium": 4,
+            "potassium": 52,
+            "calcium": 6,
+            "iron": 0.4,
+            "vitaminA": 0,
+            "vitaminC": 0.5
+        }
+    },
+    {
+        "id": "45",
+        "name": "Maple Syrup",
+        "group": "Condiment",
+        "nutrition": {
+            "calories": 260,
+            "protein": 0,
+            "carbs": 67,
+            "fat": 0,
+            "saturatedFat": 0,
+            "fiber": 0,
+            "sugar": 60,
+            "sodium": 12,
+            "potassium": 212,
+            "calcium": 102,
+            "iron": 0.1,
+            "vitaminA": 0,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "46",
+        "name": "Dark Chocolate (70%)",
+        "group": "Sweet",
+        "nutrition": {
+            "calories": 598,
+            "protein": 7.8,
+            "carbs": 46,
+            "fat": 43,
+            "saturatedFat": 24,
+            "fiber": 11,
+            "sugar": 24,
+            "sodium": 20,
+            "potassium": 715,
+            "calcium": 73,
+            "iron": 12,
+            "vitaminA": 39,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "47",
+        "name": "Popcorn (Air Popped)",
+        "group": "Grains",
+        "nutrition": {
+            "calories": 387,
+            "protein": 13,
+            "carbs": 78,
+            "fat": 4.5,
+            "saturatedFat": 0.6,
+            "fiber": 15,
+            "sugar": 0.9,
+            "sodium": 8,
+            "potassium": 274,
+            "calcium": 7,
+            "iron": 3.2,
+            "vitaminA": 196,
+            "vitaminC": 0
+        }
+    },
+    {
+        "id": "48",
+        "name": "Mushrooms (White, Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 22,
+            "protein": 3.1,
+            "carbs": 3.3,
+            "fat": 0.3,
+            "saturatedFat": 0,
+            "fiber": 1,
+            "sugar": 2,
+            "sodium": 5,
+            "potassium": 318,
+            "calcium": 3,
+            "iron": 0.5,
+            "vitaminA": 0,
+            "vitaminC": 2.1
+        }
+    },
+    {
+        "id": "49",
+        "name": "Zucchini (Raw)",
+        "group": "Vegetable",
+        "nutrition": {
+            "calories": 17,
+            "protein": 1.2,
+            "carbs": 3.1,
+            "fat": 0.3,
+            "saturatedFat": 0.1,
+            "fiber": 1,
+            "sugar": 2.5,
+            "sodium": 8,
+            "potassium": 261,
+            "calcium": 16,
+            "iron": 0.4,
+            "vitaminA": 200,
+            "vitaminC": 17.9
+        }
+    },
+    {
+        "id": "50",
+        "name": "Shrimp (Cooked)",
+        "group": "Fish",
+        "nutrition": {
+            "calories": 99,
+            "protein": 24,
+            "carbs": 0.2,
+            "fat": 0.3,
+            "saturatedFat": 0.1,
+            "fiber": 0,
+            "sugar": 0,
+            "sodium": 111,
+            "potassium": 259,
+            "calcium": 70,
+            "iron": 0.5,
+            "vitaminA": 0,
+            "vitaminC": 0
         }
     }
 ]
