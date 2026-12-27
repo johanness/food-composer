@@ -34,4 +34,30 @@ describe('GroupPanel', () => {
         expect((select.element as HTMLSelectElement).value).toBe(saved!.id);
         expect(wrapper.text()).toContain('Mash & Carrots');
     });
+
+    it('saves a named group immediately in a single click', async () => {
+        window.history.replaceState(null, '', '/?f=1m081.1m2v9&n=Quick+Mix');
+        const foodStore = useFoodStore();
+        const savedStore = useSavedGroupsStore();
+
+        const wrapper = mount(GroupPanel, {
+            props: {
+                slotKey: 'a',
+                portions: foodStore.portions,
+                name: foodStore.groupAName,
+                isComparing: false,
+                isActive: true,
+            },
+        });
+
+        const saveButton = wrapper.findAll('button').find((b) => b.text().trim() === 'Save');
+        expect(saveButton).toBeDefined();
+
+        await saveButton!.trigger('click');
+
+        expect(savedStore.groups).toHaveLength(1);
+        expect(savedStore.groups[0].name).toBe('Quick Mix');
+        expect(savedStore.groups[0].foodIds).toEqual(['2706337', '2709765']);
+        expect(wrapper.find('form').exists()).toBe(false);
+    });
 });

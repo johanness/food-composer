@@ -40,7 +40,7 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 
 ### Baseline Status
 
-`npx vitest run` (34 tests across 9 files), `npx vue-tsc -b`, and `npm run build` (`vue-tsc -b && vite build`) all pass cleanly with zero errors.
+`npx vitest run` (35 tests across 9 files), `npx vue-tsc -b`, and `npm run build` (`vue-tsc -b && vite build`) all pass cleanly with zero errors.
 
 Do not introduce `vue-tsc` errors in files you touch.
 

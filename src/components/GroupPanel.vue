@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed, nextTick, ref } from 'vue';
 import type { Portion } from '../types';
 import { useFoodStore, type GroupSlot } from '../stores/foodStore';
 import { useSavedGroupsStore } from '../stores/savedGroupsStore';
@@ -23,6 +23,7 @@ const savedGroupsStore = useSavedGroupsStore();
 
 const isSaving = ref(false);
 const draftSaveName = ref('');
+const saveInputRef = ref<HTMLInputElement | null>(null);
 
 const foodIds = computed(() => props.portions.map((p) => p.food.id));
 
@@ -58,9 +59,29 @@ function handleSelectSavedGroup(e: Event) {
     }
 }
 
-function openSaveForm() {
-    draftSaveName.value = props.name.trim() || matchedGroup.value?.name || '';
+const isSavedAsCurrentName = computed(() => {
+    if (!matchedGroup.value) return false;
+    const trimmed = props.name.trim();
+    return !trimmed || trimmed.toLowerCase() === matchedGroup.value.name.toLowerCase();
+});
+
+async function handleSaveClick() {
+    if (foodIds.value.length === 0) return;
+
+    const targetName = props.name.trim() || matchedGroup.value?.name || '';
+    if (targetName) {
+        const saved = savedGroupsStore.saveGroup(targetName, foodIds.value);
+        if (saved) {
+            store.setGroupName(props.slotKey, saved.name);
+        }
+        isSaving.value = false;
+        return;
+    }
+
+    draftSaveName.value = '';
     isSaving.value = true;
+    await nextTick();
+    saveInputRef.value?.focus();
 }
 
 function confirmSaveGroup() {
@@ -155,14 +176,14 @@ function deleteMatchedGroup() {
 
                 <!-- Save Current Group -->
                 <button
-                    v-if="portions.length > 0 && !isSaving"
+                    v-if="portions.length > 0 && !isSaving && !isSavedAsCurrentName"
                     type="button"
-                    @click="openSaveForm"
+                    @click="handleSaveClick"
                     title="Save group locally"
                     class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-gray-200 dark:border-neutral-700 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-neutral-800 transition-colors"
                 >
                     <BookmarkIcon class="w-3.5 h-3.5" />
-                    <span>{{ matchedGroup ? 'Update' : 'Save' }}</span>
+                    <span>Save</span>
                 </button>
 
                 <!-- Clear Group -->
@@ -187,6 +208,7 @@ function deleteMatchedGroup() {
             class="flex items-center gap-2 p-2.5 rounded-xl bg-gray-50 dark:bg-neutral-800 border border-gray-200 dark:border-neutral-700"
         >
             <input
+                ref="saveInputRef"
                 v-model="draftSaveName"
                 type="text"
                 placeholder="Name this food group..."
