@@ -38,12 +38,11 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 - **Type-check only:** `npx vue-tsc -b`
 - **Rebuild `foods.json` from raw archive:** `node src/scripts/transform.ts`
 
-### Known Baseline Issues
+### Baseline Status
 
-`npx vitest run` (28 tests across 7 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
-- Unused binding `parent` in `src/components/PlateComposer.vue` (`const [parent] = useAutoAnimate()`, bound via `ref="parent"` in template).
+`npx vitest run` (34 tests across 9 files), `npx vue-tsc -b`, and `npm run build` (`vue-tsc -b && vite build`) all pass cleanly with zero errors.
 
-Do not introduce new `vue-tsc` errors in files you touch.
+Do not introduce `vue-tsc` errors in files you touch.
 
 ## Repository Layout
 
@@ -51,16 +50,18 @@ Do not introduce new `vue-tsc` errors in files you touch.
 - `src/App.vue` — Root layout, header with share button, theme toggle, and goal modal button
 - `src/types.ts` — `Nutrition`, `Food`, and `Portion` interfaces (31 nutrient fields)
 - `src/constants/nutrients.ts` — Single source of truth for `TRACKED_NUTRIENTS` metadata and default 2000 kcal targets
-- `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (`selectedFoods`, `targetKcal`, `portions`, `totals`, `targets`) with URL state hydration/sync
+- `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (single-plate and Group A/B comparison state, `targetKcal`, `portions`, `totals`, `targets`, and URL state hydration/sync)
+- `src/stores/savedGroupsStore.ts` — Pinia setup store `useSavedGroupsStore` (persists named food groups in `localStorage` and matches URL food sets)
 - `src/stores/themeStore.ts` — Pinia setup store `useThemeStore` (persists `'light' | 'dark'` in `localStorage`)
 - `src/services/calculator.ts` — `calculatePortions` (equal calorie split, `0` weight guard for zero-calorie foods) and `calculateTotalNutrition`
 - `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`, `getFoodById`) over `src/data/foods.json`
 - `src/services/nutrientRating.ts` — Smooth gradient nutrient ratings (`getNutrientRating`, `summarizeGroupRating`) with advisory upper-limit handling for water-soluble vitamins
-- `src/services/urlState.ts` — Compact base36/diff URL parameter encoding and decoding (`f`, `k`, `g`) for shareable plates
-- `src/components/FoodSearch.vue` — Search input and dropdown results (top 50 matches)
-- `src/components/PlateComposer.vue` — Daily target input, compact food portion cards, status-colored macro/micro totals dashboard
-- `src/components/NutritionGraphs.vue` — Grouped target verification (always-visible core essentials; collapsible Minerals and Vitamins with summary badges)
-- `src/components/NutrientBar.vue` — Gradient progress bar row with min/max markers for a single tracked nutrient
+- `src/services/urlState.ts` — Compact base36/diff URL parameter encoding and decoding (`f`, `n`, `f2`, `n2`, `c`, `k`, `g`) for shareable plates and comparisons
+- `src/components/FoodSearch.vue` — Search input with active-group target switcher in comparison mode and dropdown results (top 50 matches)
+- `src/components/GroupPanel.vue` — Food group card with editable group name, local saved-group selector/matcher, save/clear controls, and compact portion rows
+- `src/components/PlateComposer.vue` — Daily target input, compare/swap controls, single or side-by-side `GroupPanel`s, and macro/micro comparison dashboard
+- `src/components/NutritionGraphs.vue` — Grouped target verification (always-visible core essentials; collapsible Minerals and Vitamins with A/B summary badges)
+- `src/components/NutrientBar.vue` — Gradient progress bar row (single or dual A/B comparison bars) with min/max markers for a tracked nutrient
 - `src/components/GoalInput.vue` — Scrollable modal form editing min/max targets in `useFoodStore`
 - `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`) and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
 - `src/data/foods-raw.json.gz`, `src/data/foods.json` — Compressed raw USDA FNDDS archive and transformed nutrition dataset

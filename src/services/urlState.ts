@@ -11,12 +11,20 @@ export type NutrientTargets = Record<TrackedNutrientKey, { min: number; max: num
 
 export interface UrlStateInput {
     foodIds: readonly string[];
+    nameA?: string;
+    foodIdsB?: readonly string[];
+    nameB?: string;
+    isComparing?: boolean;
     targetKcal: number;
     targets?: NutrientTargets;
 }
 
 export interface DecodedUrlState {
     foods: Food[];
+    nameA: string;
+    foodsB: Food[];
+    nameB: string;
+    isComparing: boolean;
     targetKcal: number;
     targets: NutrientTargets;
 }
@@ -59,7 +67,7 @@ const CODE_TO_NUTRIENT: Record<string, TrackedNutrientKey> = Object.fromEntries(
 const DEFAULT_TARGETS = createDefaultTargets();
 
 /**
- * Encodes a numeric food ID in compact base36 (e.g. "2706337" -> "1m05t"),
+ * Encodes a numeric food ID in compact base36 (e.g. "2706337" -> "1m081"),
  * falling back to an underscore-prefixed URI-encoded string for non-numeric IDs.
  */
 export function encodeFoodId(id: string): string {
@@ -160,18 +168,50 @@ export function decodeTargetsDiff(param: string): Partial<NutrientTargets> {
     return overrides;
 }
 
+function setOrDelete(params: URLSearchParams, key: string, value: string): void {
+    if (value) {
+        params.set(key, value);
+    } else {
+        params.delete(key);
+    }
+}
+
+function resolveFoodsParam(
+    param: string | null,
+    resolveFood: (id: string) => Food | undefined
+): Food[] {
+    if (!param) return [];
+    const foods: Food[] = [];
+    for (const id of decodeFoodIds(param)) {
+        const food = resolveFood(id);
+        if (food) {
+            foods.push(food);
+        }
+    }
+    return foods;
+}
+
 /**
- * Updates `f`, `k`, and `g` query parameters while preserving unrelated params
- * and omitting defaults so the resulting URL stays as short as possible.
+ * Updates `f`, `n`, `f2`, `n2`, `c`, `k`, and `g` query parameters while preserving
+ * unrelated params and omitting defaults so shared URLs stay compact.
  */
 export function applyUrlSearchParams(currentSearch: string, state: UrlStateInput): string {
     const params = new URLSearchParams(currentSearch);
 
-    if (state.foodIds.length > 0) {
-        params.set('f', encodeFoodIds(state.foodIds));
-    } else {
-        params.delete('f');
-    }
+    setOrDelete(params, 'f', state.foodIds.length > 0 ? encodeFoodIds(state.foodIds) : '');
+    setOrDelete(params, 'n', state.nameA?.trim() ?? '');
+
+    const comparing = Boolean(state.isComparing);
+    const hasFoodsB = Boolean(state.foodIdsB && state.foodIdsB.length > 0);
+    const trimmedNameB = comparing ? (state.nameB?.trim() ?? '') : '';
+
+    setOrDelete(
+        params,
+        'f2',
+        comparing && hasFoodsB && state.foodIdsB ? encodeFoodIds(state.foodIdsB) : ''
+    );
+    setOrDelete(params, 'n2', trimmedNameB);
+    setOrDelete(params, 'c', comparing && !hasFoodsB && !trimmedNameB ? '1' : '');
 
     if (
         Number.isFinite(state.targetKcal) &&
@@ -184,11 +224,7 @@ export function applyUrlSearchParams(currentSearch: string, state: UrlStateInput
     }
 
     const targetsDiff = state.targets ? encodeTargetsDiff(state.targets) : '';
-    if (targetsDiff) {
-        params.set('g', targetsDiff);
-    } else {
-        params.delete('g');
-    }
+    setOrDelete(params, 'g', targetsDiff);
 
     return params.toString();
 }
@@ -199,16 +235,11 @@ export function parseUrlSearchParams(
 ): DecodedUrlState {
     const params = new URLSearchParams(search);
 
-    const foods: Food[] = [];
-    const foodsParam = params.get('f');
-    if (foodsParam) {
-        for (const id of decodeFoodIds(foodsParam)) {
-            const food = resolveFood(id);
-            if (food) {
-                foods.push(food);
-            }
-        }
-    }
+    const foods = resolveFoodsParam(params.get('f'), resolveFood);
+    const nameA = params.get('n')?.trim() ?? '';
+    const foodsB = resolveFoodsParam(params.get('f2'), resolveFood);
+    const nameB = params.get('n2')?.trim() ?? '';
+    const isComparing = params.get('c') === '1' || foodsB.length > 0 || nameB.length > 0;
 
     let targetKcal = DEFAULT_TARGET_KCAL;
     const kcalParam = params.get('k');
@@ -230,7 +261,7 @@ export function parseUrlSearchParams(
         }
     }
 
-    return { foods, targetKcal, targets };
+    return { foods, nameA, foodsB, nameB, isComparing, targetKcal, targets };
 }
 
 export function buildShareUrl(href: string, state: UrlStateInput): string {

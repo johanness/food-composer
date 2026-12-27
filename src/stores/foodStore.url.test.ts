@@ -42,4 +42,33 @@ describe('Food Store URL sync', () => {
 
         expect(window.location.search).toBe('');
     });
+
+    it('restores and syncs two comparison groups and their names via URL', async () => {
+        window.history.replaceState(
+            null,
+            '',
+            '/?f=1m081&n=Group+Alpha&f2=1m24p.1m28u&n2=Group+Beta'
+        );
+
+        const store = useFoodStore();
+        expect(store.isComparing).toBe(true);
+        expect(store.selectedFoods.map((f) => f.id)).toEqual(['2706337']);
+        expect(store.groupAName).toBe('Group Alpha');
+        expect(store.compareFoods.map((f) => f.id)).toEqual(['2708809', '2708958']);
+        expect(store.groupBName).toBe('Group Beta');
+
+        store.swapGroups();
+        await nextTick();
+
+        expect(store.groupAName).toBe('Group Beta');
+        expect(store.groupBName).toBe('Group Alpha');
+        expect(window.location.search).toBe(
+            '?f=1m24p.1m28u&n=Group+Beta&f2=1m081&n2=Group+Alpha'
+        );
+
+        store.stopCompare();
+        await nextTick();
+        expect(store.isComparing).toBe(false);
+        expect(window.location.search).toBe('?f=1m24p.1m28u&n=Group+Beta');
+    });
 });

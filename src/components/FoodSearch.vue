@@ -1,14 +1,33 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import { searchFoods } from '../services/searchService';
 import { useFoodStore } from '../stores/foodStore';
+import { useSavedGroupsStore } from '../stores/savedGroupsStore';
 import type { Food } from '../types';
 import { MagnifyingGlassIcon } from '@heroicons/vue/24/outline';
 
 const query = ref('');
 const results = ref<Food[]>([]);
 const store = useFoodStore();
+const savedGroupsStore = useSavedGroupsStore();
 const isOpen = ref(false);
+
+const activeLabel = computed(() => {
+  if (!store.isComparing) return '';
+  if (store.activeSlot === 'a') {
+    const matched = savedGroupsStore.findMatchingGroup(store.selectedFoods.map((f) => f.id));
+    return store.groupAName.trim() || matched?.name || 'Group A';
+  }
+  const matched = savedGroupsStore.findMatchingGroup(store.compareFoods.map((f) => f.id));
+  return store.groupBName.trim() || matched?.name || 'Group B';
+});
+
+const placeholderText = computed(() => {
+  if (store.isComparing) {
+    return `Search foods to add to ${activeLabel.value}...`;
+  }
+  return "Search for foods (e.g. 'Chicken', 'Oats')...";
+});
 
 watch(query, (newVal) => {
   if (newVal.trim() === '') {
@@ -28,7 +47,7 @@ function selectFood(food: Food) {
 </script>
 
 <template>
-  <div class="relative w-full max-w-3xl mx-auto z-30">
+  <div class="relative w-full mx-auto z-30 space-y-2">
     <div class="relative group">
       <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
         <MagnifyingGlassIcon class="h-6 w-6 text-gray-400 dark:text-gray-500 group-focus-within:text-emerald-500 transition-colors" />
@@ -36,9 +55,36 @@ function selectFood(food: Food) {
       <input
         v-model="query"
         type="text"
-        class="block w-full pl-12 pr-4 py-5 border-2 border-gray-200 dark:border-transparent rounded-2xl leading-5 bg-white dark:bg-neutral-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-emerald-500 dark:focus:border-emerald-500/50 focus:bg-white dark:focus:bg-neutral-900 text-lg shadow-md dark:shadow-xl transition-all duration-200"
-        placeholder="Search for foods (e.g. 'Chicken', 'Oats')..."
+        class="block w-full pl-12 py-5 border-2 border-gray-200 dark:border-transparent rounded-2xl leading-5 bg-white dark:bg-neutral-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-emerald-500 dark:focus:border-emerald-500/50 focus:bg-white dark:focus:bg-neutral-900 text-lg shadow-md dark:shadow-xl transition-all duration-200"
+        :class="store.isComparing ? 'pr-44' : 'pr-4'"
+        :placeholder="placeholderText"
       />
+
+      <div
+        v-if="store.isComparing"
+        class="absolute inset-y-0 right-2 flex items-center gap-1"
+      >
+        <button
+          type="button"
+          @click="store.setActiveSlot('a')"
+          class="px-2.5 py-1 text-xs font-semibold rounded-lg transition-colors"
+          :class="store.activeSlot === 'a'
+            ? 'bg-emerald-600 text-white'
+            : 'bg-gray-100 dark:bg-neutral-700 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-neutral-600'"
+        >
+          + Group A
+        </button>
+        <button
+          type="button"
+          @click="store.setActiveSlot('b')"
+          class="px-2.5 py-1 text-xs font-semibold rounded-lg transition-colors"
+          :class="store.activeSlot === 'b'
+            ? 'bg-cyan-600 text-white'
+            : 'bg-gray-100 dark:bg-neutral-700 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-neutral-600'"
+        >
+          + Group B
+        </button>
+      </div>
     </div>
 
     <ul

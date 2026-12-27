@@ -77,7 +77,10 @@ onUnmounted(() => {
         <GoalInput @close="showGoals = false" />
     </div>
 
-    <div class="max-w-3xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+    <div
+      class="mx-auto px-4 py-12 sm:px-6 lg:px-8 transition-all duration-200"
+      :class="foodStore.isComparing ? 'max-w-5xl' : 'max-w-3xl'"
+    >
       
       <!-- Header -->
       <div class="text-center mb-12 space-y-4 relative">

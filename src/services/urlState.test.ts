@@ -106,4 +106,24 @@ describe('urlState', () => {
 
         expect(url).toBe('https://example.com/app/?f=1m081&utm=1&g=fi-35-60#top');
     });
+
+    it('encodes and decodes comparison groups and group names', () => {
+        const search = applyUrlSearchParams('', {
+            foodIds: ['2706337', '2708809'],
+            nameA: 'Seafood Mix',
+            foodIdsB: ['2708958'],
+            nameB: 'Rice Bowl',
+            isComparing: true,
+            targetKcal: 2000,
+        });
+
+        expect(search).toBe('f=1m081.1m24p&n=Seafood+Mix&f2=1m28u&n2=Rice+Bowl');
+
+        const parsed = parseUrlSearchParams(`?${search}`, resolveSample);
+        expect(parsed.isComparing).toBe(true);
+        expect(parsed.foods.map((f) => f.id)).toEqual(['2706337', '2708809']);
+        expect(parsed.nameA).toBe('Seafood Mix');
+        expect(parsed.foodsB.map((f) => f.id)).toEqual(['2708958']);
+        expect(parsed.nameB).toBe('Rice Bowl');
+    });
 });
