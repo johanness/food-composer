@@ -40,7 +40,7 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 
 ### Known Baseline Issues
 
-`npx vitest run` (23 tests across 6 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
+`npx vitest run` (28 tests across 7 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
 - Unused binding `parent` in `src/components/PlateComposer.vue` (`const [parent] = useAutoAnimate()`, bound via `ref="parent"` in template).
 
 Do not introduce new `vue-tsc` errors in files you touch.
@@ -55,10 +55,12 @@ Do not introduce new `vue-tsc` errors in files you touch.
 - `src/stores/themeStore.ts` — Pinia setup store `useThemeStore` (persists `'light' | 'dark'` in `localStorage`)
 - `src/services/calculator.ts` — `calculatePortions` (equal calorie split, `0` weight guard for zero-calorie foods) and `calculateTotalNutrition`
 - `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`, `getFoodById`) over `src/data/foods.json`
+- `src/services/nutrientRating.ts` — Smooth gradient nutrient ratings (`getNutrientRating`, `summarizeGroupRating`) with advisory upper-limit handling for water-soluble vitamins
 - `src/services/urlState.ts` — Compact base36/diff URL parameter encoding and decoding (`f`, `k`, `g`) for shareable plates
 - `src/components/FoodSearch.vue` — Search input and dropdown results (top 50 matches)
-- `src/components/PlateComposer.vue` — Daily target input, food portion cards, macro/micro totals dashboard
-- `src/components/NutritionGraphs.vue` — Progress bars with min/max markers and status colors for `TRACKED_NUTRIENTS`
+- `src/components/PlateComposer.vue` — Daily target input, compact food portion cards, status-colored macro/micro totals dashboard
+- `src/components/NutritionGraphs.vue` — Grouped target verification (always-visible core essentials; collapsible Minerals and Vitamins with summary badges)
+- `src/components/NutrientBar.vue` — Gradient progress bar row with min/max markers for a single tracked nutrient
 - `src/components/GoalInput.vue` — Scrollable modal form editing min/max targets in `useFoodStore`
 - `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`) and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
 - `src/data/foods-raw.json.gz`, `src/data/foods.json` — Compressed raw USDA FNDDS archive and transformed nutrition dataset
