@@ -13,9 +13,10 @@ function updateTarget(e: Event) {
   }
 }
 
-function formatNum(num: number | undefined) {
+function formatNum(num: number | undefined, decimals = 0) {
     if (num === undefined) return 0;
-    return Math.round(num);
+    const factor = 10 ** decimals;
+    return Math.round(num * factor) / factor;
 }
 </script>
 
@@ -129,10 +130,14 @@ function formatNum(num: number | undefined) {
                     <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.saturatedFat) }}g</div>
                 </div>
                  <div class="space-y-1">
+                    <div class="text-gray-500 text-xs">MUFA / PUFA</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.monounsaturatedFat) }}g / {{ formatNum(store.totals.polyunsaturatedFat) }}g</div>
+                </div>
+
+                 <div class="space-y-1 pt-4">
                     <div class="text-gray-500 text-xs">Sodium</div>
                     <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.sodium) }}mg</div>
                 </div>
-
                  <div class="space-y-1 pt-4">
                     <div class="text-gray-500 text-xs">Potassium</div>
                     <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.potassium) }}mg</div>
@@ -143,11 +148,24 @@ function formatNum(num: number | undefined) {
                 </div>
                  <div class="space-y-1 pt-4">
                     <div class="text-gray-500 text-xs">Iron</div>
-                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.iron) }}mg</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.iron, 1) }}mg</div>
+                </div>
+
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Magnesium</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.magnesium) }}mg</div>
                 </div>
                  <div class="space-y-1 pt-4">
-                    <div class="text-gray-500 text-xs">Vitamin C</div>
-                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.vitaminC) }}mg</div>
+                    <div class="text-gray-500 text-xs">Zinc</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.zinc, 1) }}mg</div>
+                </div>
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Vitamin D</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.vitaminD, 1) }}µg</div>
+                </div>
+                 <div class="space-y-1 pt-4">
+                    <div class="text-gray-500 text-xs">Vitamin B12</div>
+                    <div class="font-medium text-gray-800 dark:text-gray-200">{{ formatNum(store.totals.vitaminB12, 1) }}µg</div>
                 </div>
              </div>
         </div>

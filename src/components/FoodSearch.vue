@@ -16,7 +16,7 @@ watch(query, (newVal) => {
     isOpen.value = false;
     return;
   }
-  results.value = searchFoods(newVal);
+  results.value = searchFoods(newVal).slice(0, 50);
   isOpen.value = true;
 });
 

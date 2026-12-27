@@ -18,4 +18,14 @@ describe('searchService', () => {
         const avocado = results.find(f => f.name.includes('Avocado'));
         expect(avocado).toBeDefined();
     });
+
+    it('loads Survey Foods (FNDDS) with groups and extended nutrients like Vitamin B12', () => {
+        const all = searchFoods('');
+        expect(all.length).toBeGreaterThan(5000);
+        const salmon = all.find(f => f.name === 'Fish, salmon, baked or broiled');
+        expect(salmon).toBeDefined();
+        expect(salmon?.group).toBeTruthy();
+        expect(salmon?.nutrition.vitaminB12).toBeGreaterThan(0);
+        expect(salmon?.nutrition.vitaminD).toBeGreaterThan(0);
+    });
 });

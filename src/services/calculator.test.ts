@@ -5,13 +5,13 @@ import type { Food } from '../types';
 const mockFood1: Food = {
     id: '1',
     name: 'Test Food 100kcal',
-    nutrition: { calories: 100, protein: 10, carbs: 10, fat: 10 }
+    nutrition: { calories: 100, protein: 10, carbs: 10, fat: 10, vitaminB12: 1.5, magnesium: 25 }
 };
 
 const mockFood2: Food = {
     id: '2',
     name: 'Test Food 200kcal',
-    nutrition: { calories: 200, protein: 20, carbs: 20, fat: 20 }
+    nutrition: { calories: 200, protein: 20, carbs: 20, fat: 20, vitaminB12: 2.0, magnesium: 40 }
 };
 
 describe('calculator', () => {
@@ -43,5 +43,9 @@ describe('calculator', () => {
         // Food 2: 500g -> 100g protein
         // Total protein: 200
         expect(totals.protein).toBeCloseTo(200, 0);
+        // Food 1: 1000g -> 15 mcg B12, 250 mg Mg
+        // Food 2: 500g -> 10 mcg B12, 200 mg Mg
+        expect(totals.vitaminB12).toBeCloseTo(25, 1);
+        expect(totals.magnesium).toBeCloseTo(450, 0);
     });
 });

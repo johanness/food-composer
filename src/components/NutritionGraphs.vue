@@ -1,23 +1,12 @@
 <script setup lang="ts">
 import { useFoodStore } from '../stores/foodStore';
-import { computed } from 'vue';
+import { TRACKED_NUTRIENTS, type TrackedNutrientKey } from '../constants/nutrients';
 
 const store = useFoodStore();
 
-const nutrients = [
-    { key: 'protein', label: 'Protein', unit: 'g' },
-    { key: 'carbs', label: 'Carbs', unit: 'g' },
-    { key: 'fat', label: 'Fat', unit: 'g' },
-    { key: 'fiber', label: 'Fiber', unit: 'g' },
-    { key: 'sugar', label: 'Sugar', unit: 'g' },
-    { key: 'saturatedFat', label: 'Sat. Fat', unit: 'g' },
-    { key: 'sodium', label: 'Sodium', unit: 'mg' },
-    { key: 'potassium', label: 'Potassium', unit: 'mg' },
-    { key: 'vitaminA', label: 'Vit A', unit: 'µg' },
-    { key: 'vitaminC', label: 'Vit C', unit: 'mg' },
-    { key: 'calcium', label: 'Calcium', unit: 'mg' },
-    { key: 'iron', label: 'Iron', unit: 'mg' },
-] as const;
+function getTotal(key: TrackedNutrientKey): number {
+    return store.totals[key] ?? 0;
+}
 
 function getStatusColor(current: number, min: number, max: number) {
     if (current < min) return 'bg-yellow-500'; // Too low
@@ -27,12 +16,15 @@ function getStatusColor(current: number, min: number, max: number) {
 
 function getProgressWidth(current: number, max: number) {
     // scale relative to max * 1.2 to give some breathing room
-    const limit = max * 1.2 || 100; 
+    const limit = max * 1.2 || 100;
     const percentage = (current / limit) * 100;
     return Math.min(percentage, 100);
 }
 
 function formatNum(num: number) {
+    if (num > 0 && num < 10) {
+        return Math.round(num * 10) / 10;
+    }
     return Math.round(num);
 }
 </script>
@@ -42,16 +34,16 @@ function formatNum(num: number) {
         <h3 class="text-gray-500 dark:text-neutral-400 text-sm font-medium uppercase tracking-wider mb-6">Target Verification</h3>
         
         <div class="space-y-6">
-            <div v-for="n in nutrients" :key="n.key" class="space-y-2">
+            <div v-for="n in TRACKED_NUTRIENTS" :key="n.key" class="space-y-2">
                 <div class="flex justify-between items-end text-sm">
                     <span class="font-medium text-gray-700 dark:text-gray-300">{{ n.label }}</span>
                     <div class="text-right">
                         <span :class="{
-                            'text-yellow-600 dark:text-yellow-500': store.totals[n.key] < store.targets[n.key].min,
-                            'text-emerald-600 dark:text-emerald-500': store.totals[n.key] >= store.targets[n.key].min && store.totals[n.key] <= store.targets[n.key].max,
-                            'text-red-600 dark:text-red-500': store.totals[n.key] > store.targets[n.key].max
+                            'text-yellow-600 dark:text-yellow-500': getTotal(n.key) < store.targets[n.key].min,
+                            'text-emerald-600 dark:text-emerald-500': getTotal(n.key) >= store.targets[n.key].min && getTotal(n.key) <= store.targets[n.key].max,
+                            'text-red-600 dark:text-red-500': getTotal(n.key) > store.targets[n.key].max
                         }">
-                            {{ formatNum(store.totals[n.key]) }}
+                            {{ formatNum(getTotal(n.key)) }}
                         </span>
                         <span class="text-gray-400 dark:text-gray-600 text-xs ml-1">
                             / {{ store.targets[n.key].min }}-{{ store.targets[n.key].max }}{{ n.unit }}
@@ -76,8 +68,8 @@ function formatNum(num: number) {
                     <!-- Fill -->
                     <div 
                         class="h-full transition-all duration-500 ease-out rounded-full"
-                        :class="getStatusColor(store.totals[n.key], store.targets[n.key].min, store.targets[n.key].max)"
-                        :style="{ width: `${getProgressWidth(store.totals[n.key], store.targets[n.key].max)}%` }"
+                        :class="getStatusColor(getTotal(n.key), store.targets[n.key].min, store.targets[n.key].max)"
+                        :style="{ width: `${getProgressWidth(getTotal(n.key), store.targets[n.key].max)}%` }"
                     ></div>
                 </div>
             </div>

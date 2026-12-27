@@ -45,6 +45,9 @@ describe('Food Store', () => {
         expect(store.targets.vitaminA).toEqual({ min: 900, max: 3000 });
         expect(store.targets.vitaminC).toEqual({ min: 90, max: 2000 });
         expect(store.targets.iron).toEqual({ min: 18, max: 45 });
+        expect(store.targets.vitaminB12).toEqual({ min: 2.4, max: 25 });
+        expect(store.targets.vitaminD).toEqual({ min: 15, max: 100 });
+        expect(store.targets.magnesium).toEqual({ min: 420, max: 1200 });
     });
 
     it('updates individual nutrient targets', () => {

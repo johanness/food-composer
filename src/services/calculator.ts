@@ -28,34 +28,84 @@ export function calculatePortions(foods: Food[], targetKcal: number = 2000): Por
     });
 }
 
-export function calculateTotalNutrition(portions: Portion[]): Nutrition {
-    return portions.reduce(
-        (acc, portion) => {
-            const ratio = portion.weight / 100;
-            const n = portion.food.nutrition;
+const OPTIONAL_NUTRIENT_KEYS = [
+    'saturatedFat',
+    'monounsaturatedFat',
+    'polyunsaturatedFat',
+    'cholesterol',
+    'fiber',
+    'sugar',
+    'sodium',
+    'potassium',
+    'calcium',
+    'iron',
+    'magnesium',
+    'phosphorus',
+    'zinc',
+    'copper',
+    'selenium',
+    'vitaminA',
+    'vitaminC',
+    'vitaminD',
+    'vitaminE',
+    'vitaminK',
+    'thiamin',
+    'riboflavin',
+    'niacin',
+    'vitaminB6',
+    'folate',
+    'vitaminB12',
+    'choline',
+] as const;
 
-            return {
-                calories: acc.calories + portion.totalCalories,
-                protein: acc.protein + (n.protein * ratio),
-                carbs: acc.carbs + (n.carbs * ratio),
-                fat: acc.fat + (n.fat * ratio),
-                // Detailed macros
-                saturatedFat: (acc.saturatedFat || 0) + ((n.saturatedFat || 0) * ratio),
-                fiber: (acc.fiber || 0) + ((n.fiber || 0) * ratio),
-                sugar: (acc.sugar || 0) + ((n.sugar || 0) * ratio),
-                // Micros
-                sodium: (acc.sodium || 0) + ((n.sodium || 0) * ratio),
-                potassium: (acc.potassium || 0) + ((n.potassium || 0) * ratio),
-                vitaminA: (acc.vitaminA || 0) + ((n.vitaminA || 0) * ratio),
-                vitaminC: (acc.vitaminC || 0) + ((n.vitaminC || 0) * ratio),
-                calcium: (acc.calcium || 0) + ((n.calcium || 0) * ratio),
-                iron: (acc.iron || 0) + ((n.iron || 0) * ratio),
-            };
-        },
-        {
-            calories: 0, protein: 0, carbs: 0, fat: 0,
-            saturatedFat: 0, fiber: 0, sugar: 0,
-            sodium: 0, potassium: 0, vitaminA: 0, vitaminC: 0, calcium: 0, iron: 0
+export function calculateTotalNutrition(portions: Portion[]): Nutrition {
+    const initial: Nutrition = {
+        calories: 0,
+        protein: 0,
+        carbs: 0,
+        fat: 0,
+        saturatedFat: 0,
+        monounsaturatedFat: 0,
+        polyunsaturatedFat: 0,
+        cholesterol: 0,
+        fiber: 0,
+        sugar: 0,
+        sodium: 0,
+        potassium: 0,
+        calcium: 0,
+        iron: 0,
+        magnesium: 0,
+        phosphorus: 0,
+        zinc: 0,
+        copper: 0,
+        selenium: 0,
+        vitaminA: 0,
+        vitaminC: 0,
+        vitaminD: 0,
+        vitaminE: 0,
+        vitaminK: 0,
+        thiamin: 0,
+        riboflavin: 0,
+        niacin: 0,
+        vitaminB6: 0,
+        folate: 0,
+        vitaminB12: 0,
+        choline: 0,
+    };
+
+    return portions.reduce((acc, portion) => {
+        const ratio = portion.weight / 100;
+        const n = portion.food.nutrition;
+
+        acc.calories += portion.totalCalories;
+        acc.protein += n.protein * ratio;
+        acc.carbs += n.carbs * ratio;
+        acc.fat += n.fat * ratio;
+
+        for (const key of OPTIONAL_NUTRIENT_KEYS) {
+            acc[key] = (acc[key] ?? 0) + (n[key] ?? 0) * ratio;
         }
-    );
+
+        return acc;
+    }, initial);
 }
