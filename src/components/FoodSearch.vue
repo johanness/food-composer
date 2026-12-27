@@ -31,33 +31,33 @@ function selectFood(food: Food) {
   <div class="relative w-full max-w-3xl mx-auto z-50">
     <div class="relative group">
       <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
-        <MagnifyingGlassIcon class="h-6 w-6 text-gray-500 group-focus-within:text-emerald-500 transition-colors" />
+        <MagnifyingGlassIcon class="h-6 w-6 text-gray-400 dark:text-gray-500 group-focus-within:text-emerald-500 transition-colors" />
       </div>
       <input
         v-model="query"
         type="text"
-        class="block w-full pl-12 pr-4 py-5 border-2 border-transparent rounded-2xl leading-5 bg-neutral-800 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-emerald-500/50 focus:bg-neutral-900 text-lg shadow-xl transition-all duration-200"
+        class="block w-full pl-12 pr-4 py-5 border-2 border-gray-200 dark:border-transparent rounded-2xl leading-5 bg-white dark:bg-neutral-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-emerald-500 dark:focus:border-emerald-500/50 focus:bg-white dark:focus:bg-neutral-900 text-lg shadow-md dark:shadow-xl transition-all duration-200"
         placeholder="Search for foods (e.g. 'Chicken', 'Oats')..."
       />
     </div>
 
     <ul
       v-if="isOpen && results.length > 0"
-      class="absolute mt-2 w-full bg-neutral-900 border border-neutral-700 rounded-xl shadow-2xl max-h-80 overflow-auto py-2 text-base ring-1 ring-black ring-opacity-5 focus:outline-none sm:text-sm custom-scrollbar z-50"
+      class="absolute mt-2 w-full bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 rounded-xl shadow-xl dark:shadow-2xl max-h-80 overflow-auto py-2 text-base ring-1 ring-black/5 focus:outline-none sm:text-sm custom-scrollbar z-50"
     >
       <li
         v-for="food in results"
         :key="food.id"
         @click="selectFood(food)"
-        class="cursor-pointer select-none relative py-4 pl-4 pr-4 hover:bg-neutral-800 transition-colors duration-150 group border-b border-neutral-800 last:border-none"
+        class="cursor-pointer select-none relative py-4 pl-4 pr-4 hover:bg-gray-100 dark:hover:bg-neutral-800 transition-colors duration-150 group border-b border-gray-100 dark:border-neutral-800 last:border-none"
       >
         <div class="flex justify-between items-center">
-          <span class="block truncate font-medium text-lg text-gray-200">{{ food.name }}</span>
+          <span class="block truncate font-medium text-lg text-gray-800 dark:text-gray-200">{{ food.name }}</span>
           <div class="flex flex-col items-end">
-             <span class="text-sm font-medium text-emerald-500">
+             <span class="text-sm font-medium text-emerald-600 dark:text-emerald-500">
                 {{ food.nutrition.calories }} kcal
              </span>
-             <span class="text-xs text-gray-600">per 100g</span>
+             <span class="text-xs text-gray-500 dark:text-gray-600">per 100g</span>
           </div>
         </div>
       </li>
@@ -73,14 +73,23 @@ function selectFood(food: Food) {
   width: 8px;
 }
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #262626; 
+  background: #f3f4f6;
   border-radius: 6px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #525252; 
+  background: #d1d5db;
   border-radius: 6px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: #737373; 
+  background: #9ca3af;
+}
+:global(.dark) .custom-scrollbar::-webkit-scrollbar-track {
+  background: #262626;
+}
+:global(.dark) .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #525252;
+}
+:global(.dark) .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #737373;
 }
 </style>
