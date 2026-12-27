@@ -7,17 +7,21 @@ Guidelines and repository reference for AI coding agents working in `food-compos
 - **Never push to GitHub or any remote** (`git push` is strictly prohibited).
 - Only create local commits when explicitly asked by the user.
 
+## Documentation Maintenance
+
+- **Keep `README.md` and `AGENTS.md` up to date on important changes** (such as datasource updates, new tracked nutrients, architectural/layout changes, toolchain or command changes, and shifts in known baseline issues).
+
 ## Project Overview
 
-**Food Composer** is a client-side Vue 3 + TypeScript + Vite web application with no backend. It lets users search a static dataset of 365 USDA FoodData Central foods, add them to a plate, split a daily calorie target (default `2000` kcal) equally across selected foods, calculate gram portions for each item, and inspect macro- and micronutrient totals against configurable min/max targets.
+**Food Composer** is a client-side Vue 3 + TypeScript + Vite web application with no backend. It lets users search a static dataset of 5,431 USDA FoodData Central Survey Foods (FNDDS 2021–2023), add them to a plate, split a daily calorie target (default `2000` kcal) equally across selected foods, calculate gram portions for each item, and inspect 28 macro-, lipid-, mineral-, and vitamin targets based on official 2000 kcal adult reference values (IOM DRIs, DGA, FDA Daily Values), with a persisted light/dark theme.
 
-See [.agent/requirements.md](.agent/requirements.md) for the original product specification.
+See [.agent/requirements.md](.agent/requirements.md) for the original product specification and [README.md](README.md) for user-facing documentation.
 
 ## Environment & Toolchain
 
 - **Node.js:** `24.11.0` (pinned in `.tool-versions`)
-- **Framework & State:** Vue 3 (`<script setup lang="ts">`), Pinia (setup store)
-- **Styling & UI:** Tailwind CSS v4 (`@tailwindcss/postcss` + `@import "tailwindcss";` in `src/style.css`), Heroicons (`@heroicons/vue`), `@formkit/auto-animate`
+- **Framework & State:** Vue 3 (`<script setup lang="ts">`), Pinia (setup stores)
+- **Styling & UI:** Tailwind CSS v4 (`@tailwindcss/postcss` + `@import "tailwindcss";` + `@custom-variant dark` in `src/style.css`), Heroicons (`@heroicons/vue`), `@formkit/auto-animate`
 - **Search:** `fuse.js`
 - **Build & Test:** Vite 8, `vue-tsc`, Vitest 5
 - **Dependency notes:**
@@ -32,33 +36,36 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 - **Bundle only:** `npx vite build`
 - **Type-check + build:** `npm run build` (`vue-tsc -b && vite build`)
 - **Type-check only:** `npx vue-tsc -b`
+- **Rebuild `foods.json` from raw archive:** `node src/scripts/transform.ts`
 
 ### Known Baseline Issues
 
-`npx vitest run` (9 tests across 3 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 14 pre-existing type errors:
-- Unused imports/bindings in `src/components/GoalInput.vue` (`ref`), `src/components/NutritionGraphs.vue` (`computed`), and `src/components/PlateComposer.vue` (`parent`).
-- Optional `Nutrition` fields typed as `number | undefined` accessed without narrowing in `src/components/NutritionGraphs.vue`.
-- `src/scripts/transform.ts` uses `node:fs`, `node:path`, `node:url`, and `process.exit(1)` while matched by `tsconfig.app.json` (`"types": ["vite/client"]`).
+`npx vitest run` (15 tests across 4 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
+- Unused binding `parent` in `src/components/PlateComposer.vue` (`const [parent] = useAutoAnimate()`, bound via `ref="parent"` in template).
 
 Do not introduce new `vue-tsc` errors in files you touch.
 
 ## Repository Layout
 
-- `src/App.vue` — Root layout, header, and modal toggle for nutritional goals
-- `src/types.ts` — `Nutrition`, `Food`, and `Portion` interfaces
+- `index.html` — Entry HTML with early `localStorage` theme bootstrap to prevent flash of wrong theme
+- `src/App.vue` — Root layout, header with theme toggle and goal modal button
+- `src/types.ts` — `Nutrition`, `Food`, and `Portion` interfaces (31 nutrient fields)
+- `src/constants/nutrients.ts` — Single source of truth for `TRACKED_NUTRIENTS` metadata and default 2000 kcal targets
 - `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (`selectedFoods`, `targetKcal`, `portions`, `totals`, `targets`)
+- `src/stores/themeStore.ts` — Pinia setup store `useThemeStore` (persists `'light' | 'dark'` in `localStorage`)
 - `src/services/calculator.ts` — `calculatePortions` (equal calorie split, `0` weight guard for zero-calorie foods) and `calculateTotalNutrition`
 - `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`) over `src/data/foods.json`
-- `src/components/FoodSearch.vue` — Search input and dropdown results
+- `src/components/FoodSearch.vue` — Search input and dropdown results (top 50 matches)
 - `src/components/PlateComposer.vue` — Daily target input, food portion cards, macro/micro totals dashboard
-- `src/components/NutritionGraphs.vue` — Progress bars with min/max markers and status colors
-- `src/components/GoalInput.vue` — Modal form editing min/max targets in `useFoodStore`
-- `src/scripts/transform.ts` — Script that maps USDA `FoundationFoods` in `src/data/foods-raw.json` to `src/data/foods.json`
-- `src/data/foods-raw.json`, `src/data/foods.json` — Raw and transformed nutrition datasets
+- `src/components/NutritionGraphs.vue` — Progress bars with min/max markers and status colors for `TRACKED_NUTRIENTS`
+- `src/components/GoalInput.vue` — Scrollable modal form editing min/max targets in `useFoodStore`
+- `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`) and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
+- `src/data/foods-raw.json.gz`, `src/data/foods.json` — Compressed raw USDA FNDDS archive and transformed nutrition dataset
+- `tsconfig.app.json`, `tsconfig.node.json` — Separate TS configs for Vue app (`src/scripts` excluded) and Node scripts (`vite.config.ts`, `src/scripts/**/*.ts`)
 
 ## Coding Conventions
 
 - Use Vue 3 Composition API with `<script setup lang="ts">` and Pinia setup stores (`defineStore('name', () => { ... })`).
 - Respect `tsconfig.app.json` compiler rules (`strict`, `noUnusedLocals`, `noUnusedParameters`, `erasableSyntaxOnly`, `noFallthroughCasesInSwitch`, `noUncheckedSideEffectImports`).
-- Maintain the existing dark-mode Tailwind aesthetic (`neutral-900`/`neutral-800` surfaces, `emerald-*` accents).
+- Maintain both light and dark Tailwind styles (`dark:` variants with neutral/gray surfaces and `emerald-*` accents).
 - Add or update Vitest unit tests alongside changes to `src/services/` or `src/stores/`.
