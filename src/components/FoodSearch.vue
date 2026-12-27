@@ -28,7 +28,7 @@ function selectFood(food: Food) {
 </script>
 
 <template>
-  <div class="relative w-full max-w-3xl mx-auto z-50">
+  <div class="relative w-full max-w-3xl mx-auto z-30">
     <div class="relative group">
       <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
         <MagnifyingGlassIcon class="h-6 w-6 text-gray-400 dark:text-gray-500 group-focus-within:text-emerald-500 transition-colors" />
@@ -43,7 +43,7 @@ function selectFood(food: Food) {
 
     <ul
       v-if="isOpen && results.length > 0"
-      class="absolute mt-2 w-full bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 rounded-xl shadow-xl dark:shadow-2xl max-h-80 overflow-auto py-2 text-base ring-1 ring-black/5 focus:outline-none sm:text-sm custom-scrollbar z-50"
+      class="absolute mt-2 w-full bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 rounded-xl shadow-xl dark:shadow-2xl max-h-80 overflow-auto py-2 text-base ring-1 ring-black/5 focus:outline-none sm:text-sm custom-scrollbar z-30"
     >
       <li
         v-for="food in results"
