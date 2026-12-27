@@ -36,4 +36,20 @@ describe('Food Store', () => {
         // 3000 / 100 = 30 * 100 = 3000
         expect(store.portions[0].weight).toBe(3000);
     });
+
+    it('uses official 2000 kcal reference nutrient targets by default', () => {
+        const store = useFoodStore();
+        expect(store.targets.protein).toEqual({ min: 50, max: 175 });
+        expect(store.targets.carbs).toEqual({ min: 225, max: 325 });
+        expect(store.targets.fat).toEqual({ min: 44, max: 78 });
+        expect(store.targets.vitaminA).toEqual({ min: 900, max: 3000 });
+        expect(store.targets.vitaminC).toEqual({ min: 90, max: 2000 });
+        expect(store.targets.iron).toEqual({ min: 18, max: 45 });
+    });
+
+    it('updates individual nutrient targets', () => {
+        const store = useFoodStore();
+        store.setNutrientTarget('protein', 80, 140);
+        expect(store.targets.protein).toEqual({ min: 80, max: 140 });
+    });
 });
