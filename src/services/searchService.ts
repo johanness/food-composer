@@ -4,6 +4,7 @@ import type { Food } from '../types';
 
 // Cast the JSON to Food[] since JSON import types can be loose
 const allFoods: Food[] = foodsData as Food[];
+const foodsById = new Map<string, Food>(allFoods.map((food) => [food.id, food]));
 
 const options = {
     keys: ['name'],
@@ -23,4 +24,8 @@ export function searchFoods(query: string): Food[] {
 
 export function getAllFoods(): Food[] {
     return allFoods;
+}
+
+export function getFoodById(id: string): Food | undefined {
+    return foodsById.get(id);
 }

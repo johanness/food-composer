@@ -3,12 +3,70 @@ import FoodSearch from './components/FoodSearch.vue';
 import PlateComposer from './components/PlateComposer.vue';
 import NutritionGraphs from './components/NutritionGraphs.vue';
 import GoalInput from './components/GoalInput.vue';
-import { ref } from 'vue';
-import { Cog6ToothIcon, SunIcon, MoonIcon } from '@heroicons/vue/24/solid';
+import { ref, onMounted, onUnmounted } from 'vue';
+import { Cog6ToothIcon, SunIcon, MoonIcon, ShareIcon, CheckIcon } from '@heroicons/vue/24/solid';
 import { useThemeStore } from './stores/themeStore';
+import { useFoodStore } from './stores/foodStore';
 
 const showGoals = ref(false);
+const copied = ref(false);
+let copyResetTimer: ReturnType<typeof setTimeout> | undefined;
+
 const themeStore = useThemeStore();
+const foodStore = useFoodStore();
+
+function fallbackCopyText(text: string): boolean {
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.opacity = '0';
+  document.body.appendChild(textarea);
+  textarea.select();
+  const ok = document.execCommand('copy');
+  document.body.removeChild(textarea);
+  return ok;
+}
+
+async function sharePlate() {
+  const url = foodStore.getShareUrl();
+  if (!url) return;
+
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(url);
+    } else if (!fallbackCopyText(url)) {
+      return;
+    }
+  } catch {
+    if (!fallbackCopyText(url)) {
+      return;
+    }
+  }
+
+  copied.value = true;
+  if (copyResetTimer !== undefined) {
+    clearTimeout(copyResetTimer);
+  }
+  copyResetTimer = setTimeout(() => {
+    copied.value = false;
+  }, 2000);
+}
+
+function handlePopState() {
+  foodStore.restoreFromUrl(window.location.search);
+}
+
+onMounted(() => {
+  window.addEventListener('popstate', handlePopState);
+});
+
+onUnmounted(() => {
+  window.removeEventListener('popstate', handlePopState);
+  if (copyResetTimer !== undefined) {
+    clearTimeout(copyResetTimer);
+  }
+});
 </script>
 
 <template>
@@ -24,6 +82,19 @@ const themeStore = useThemeStore();
       <!-- Header -->
       <div class="text-center mb-12 space-y-4 relative">
         <div class="absolute right-0 top-0 flex items-center gap-1">
+          <button
+              @click="sharePlate()"
+              class="p-2 transition-colors rounded-lg flex items-center gap-1.5"
+              :class="copied
+                ? 'text-emerald-600 bg-emerald-500/10 dark:text-emerald-400'
+                : 'text-gray-500 hover:text-gray-900 hover:bg-gray-200/70 dark:text-neutral-500 dark:hover:text-white dark:hover:bg-neutral-800'"
+              :title="copied ? 'Shareable link copied!' : 'Copy shareable link'"
+              :aria-label="copied ? 'Shareable link copied' : 'Copy shareable link'"
+          >
+              <CheckIcon v-if="copied" class="w-5 h-5" />
+              <ShareIcon v-else class="w-6 h-6" />
+              <span v-if="copied" class="text-xs font-medium pr-0.5">Copied</span>
+          </button>
           <button
               @click="themeStore.toggleTheme()"
               class="p-2 text-gray-500 hover:text-gray-900 hover:bg-gray-200/70 dark:text-neutral-500 dark:hover:text-white dark:hover:bg-neutral-800 transition-colors rounded-lg"

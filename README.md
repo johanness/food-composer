@@ -10,6 +10,7 @@ Select foods from a dataset of **5,431 USDA Survey Foods (FNDDS 2021–2023)**, 
 - **Equal-Calorie Portioning:** Automatically splits your daily calorie target across all selected foods and computes required gram weights.
 - **Comprehensive Nutrient Tracking:** Aggregates 31 nutrients and verifies 28 targets (macros, lipids, minerals, and vitamins including Vitamin B12, Vitamin D, Folate, Magnesium, and Zinc) against default 2000 kcal adult reference values (National Academies / IOM DRIs, Dietary Guidelines for Americans, and FDA Daily Values).
 - **Editable Targets:** Customize min/max targets for every tracked nutrient via the settings modal.
+- **Shareable Plate URLs:** Selected foods, custom calorie targets, and modified nutrient goals are synced to compact URL query parameters (`?f=...&k=...&g=...`) with a header share button for one-click copying and restoration.
 - **Light & Dark Mode:** Toggleable theme persisted in `localStorage` (defaults to dark mode).
 
 ## Getting Started

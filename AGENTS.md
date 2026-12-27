@@ -40,7 +40,7 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 
 ### Known Baseline Issues
 
-`npx vitest run` (15 tests across 4 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
+`npx vitest run` (23 tests across 6 files) and `npx vite build` pass, while `npx vue-tsc -b` currently exits non-zero due to 1 pre-existing error:
 - Unused binding `parent` in `src/components/PlateComposer.vue` (`const [parent] = useAutoAnimate()`, bound via `ref="parent"` in template).
 
 Do not introduce new `vue-tsc` errors in files you touch.
@@ -48,13 +48,14 @@ Do not introduce new `vue-tsc` errors in files you touch.
 ## Repository Layout
 
 - `index.html` — Entry HTML with early `localStorage` theme bootstrap to prevent flash of wrong theme
-- `src/App.vue` — Root layout, header with theme toggle and goal modal button
+- `src/App.vue` — Root layout, header with share button, theme toggle, and goal modal button
 - `src/types.ts` — `Nutrition`, `Food`, and `Portion` interfaces (31 nutrient fields)
 - `src/constants/nutrients.ts` — Single source of truth for `TRACKED_NUTRIENTS` metadata and default 2000 kcal targets
-- `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (`selectedFoods`, `targetKcal`, `portions`, `totals`, `targets`)
+- `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (`selectedFoods`, `targetKcal`, `portions`, `totals`, `targets`) with URL state hydration/sync
 - `src/stores/themeStore.ts` — Pinia setup store `useThemeStore` (persists `'light' | 'dark'` in `localStorage`)
 - `src/services/calculator.ts` — `calculatePortions` (equal calorie split, `0` weight guard for zero-calorie foods) and `calculateTotalNutrition`
-- `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`) over `src/data/foods.json`
+- `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`, `getFoodById`) over `src/data/foods.json`
+- `src/services/urlState.ts` — Compact base36/diff URL parameter encoding and decoding (`f`, `k`, `g`) for shareable plates
 - `src/components/FoodSearch.vue` — Search input and dropdown results (top 50 matches)
 - `src/components/PlateComposer.vue` — Daily target input, food portion cards, macro/micro totals dashboard
 - `src/components/NutritionGraphs.vue` — Progress bars with min/max markers and status colors for `TRACKED_NUTRIENTS`
