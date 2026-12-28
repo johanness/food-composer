@@ -11,7 +11,7 @@ Select foods from a dataset of **5,431 USDA Survey Foods (FNDDS 2021–2023)**, 
 - **Comprehensive Nutrient Tracking:** Aggregates 31 nutrients and verifies 28 targets (macros, lipids, minerals, and vitamins including Vitamin B12, Vitamin D, Folate, Magnesium, and Zinc) against default 2000 kcal adult reference values (National Academies / IOM DRIs, Dietary Guidelines for Americans, and FDA Daily Values).
 - **Editable Targets:** Customize min/max targets for every tracked nutrient via the settings modal.
 - **Saved Groups & Side-by-Side Comparison:** Save named food groups locally in `localStorage`, compare two food groups side by side across macros, micros, and target verification bars, and auto-detect matching saved groups when loading shared URLs.
-- **Shareable Plate & Comparison URLs:** Selected foods, group names, comparison plates, custom calorie targets, and modified nutrient goals are synced to compact URL query parameters (`?f=...&n=...&f2=...&n2=...&k=...&g=...`) with a header share button for one-click copying and restoration.
+- **Shareable Plate & Comparison URLs:** Selected foods, group names, comparison plates, custom calorie targets, and modified nutrient goals are synced to compact URL query parameters (`?f=...&n=...&f2=...&n2=...&k=...&g=...`) with a Share button next to Compare once foods are selected.
 - **Light & Dark Mode:** Toggleable theme persisted in `localStorage` (defaults to dark mode).
 
 ## Getting Started

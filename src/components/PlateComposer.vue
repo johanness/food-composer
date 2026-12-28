@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onUnmounted, ref } from 'vue';
 import { useFoodStore } from '../stores/foodStore';
 import { useThemeStore } from '../stores/themeStore';
 import { useSavedGroupsStore } from '../stores/savedGroupsStore';
-import { ScaleIcon, ArrowsRightLeftIcon, XMarkIcon } from '@heroicons/vue/24/outline';
+import { ScaleIcon, ArrowsRightLeftIcon, XMarkIcon, ShareIcon, CheckIcon } from '@heroicons/vue/24/outline';
 import { getNutrientRating } from '../services/nutrientRating';
 import type { TrackedNutrientKey } from '../constants/nutrients';
 import type { Nutrition } from '../types';
@@ -12,6 +12,53 @@ import GroupPanel from './GroupPanel.vue';
 const store = useFoodStore();
 const themeStore = useThemeStore();
 const savedGroupsStore = useSavedGroupsStore();
+
+const copied = ref(false);
+let copyResetTimer: ReturnType<typeof setTimeout> | undefined;
+
+function fallbackCopyText(text: string): boolean {
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.opacity = '0';
+  document.body.appendChild(textarea);
+  textarea.select();
+  const ok = document.execCommand('copy');
+  document.body.removeChild(textarea);
+  return ok;
+}
+
+async function sharePlate() {
+  const url = store.getShareUrl();
+  if (!url) return;
+
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(url);
+    } else if (!fallbackCopyText(url)) {
+      return;
+    }
+  } catch {
+    if (!fallbackCopyText(url)) {
+      return;
+    }
+  }
+
+  copied.value = true;
+  if (copyResetTimer !== undefined) {
+    clearTimeout(copyResetTimer);
+  }
+  copyResetTimer = setTimeout(() => {
+    copied.value = false;
+  }, 2000);
+}
+
+onUnmounted(() => {
+  if (copyResetTimer !== undefined) {
+    clearTimeout(copyResetTimer);
+  }
+});
 
 interface MicroMetric {
   key: keyof Nutrition;
@@ -94,22 +141,24 @@ function getMacroTextColor(
         </div>
       </div>
 
-      <div class="flex items-center gap-4 ml-auto">
+      <div class="flex flex-wrap items-center justify-end gap-3 sm:gap-4 ml-auto">
         <div class="flex items-center space-x-2">
           <input
             type="number"
+            min="0"
             :value="store.targetKcal"
             @input="updateTarget"
             aria-label="Daily calorie target"
-            class="w-24 text-right bg-transparent text-2xl font-bold text-gray-900 dark:text-white focus:outline-none border-b border-transparent focus:border-emerald-500 transition-colors"
+            class="kcal-input w-28 pr-1.5 text-right bg-transparent text-2xl font-bold text-gray-900 dark:text-white focus:outline-none border-b border-transparent focus:border-emerald-500 transition-colors"
           />
           <span class="text-sm text-gray-500 dark:text-gray-400 font-medium">kcal</span>
         </div>
 
-        <div class="h-6 w-px bg-gray-200 dark:bg-neutral-700"></div>
+        <div class="hidden sm:block h-6 w-px bg-gray-200 dark:bg-neutral-700"></div>
 
-        <div v-if="!store.isComparing">
+        <div class="flex flex-wrap items-center gap-2">
           <button
+            v-if="!store.isComparing"
             type="button"
             @click="store.startCompare()"
             class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-500 transition-colors"
@@ -117,25 +166,41 @@ function getMacroTextColor(
             <ArrowsRightLeftIcon class="w-4 h-4" />
             <span>Compare</span>
           </button>
-        </div>
-        <div v-else class="flex items-center gap-1.5">
+          <template v-else>
+            <button
+              type="button"
+              @click="store.swapGroups()"
+              title="Swap Group A and Group B"
+              class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-gray-200 dark:border-neutral-700 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-neutral-700 transition-colors"
+            >
+              <ArrowsRightLeftIcon class="w-3.5 h-3.5" />
+              <span>Swap</span>
+            </button>
+            <button
+              type="button"
+              @click="store.stopCompare()"
+              title="Exit comparison mode"
+              class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-gray-200 dark:border-neutral-700 text-gray-600 dark:text-gray-400 hover:text-red-500 dark:hover:text-red-400 hover:bg-gray-100 dark:hover:bg-neutral-700 transition-colors"
+            >
+              <XMarkIcon class="w-3.5 h-3.5" />
+              <span>Exit Compare</span>
+            </button>
+          </template>
+
           <button
+            v-if="hasAnyFood"
             type="button"
-            @click="store.swapGroups()"
-            title="Swap Group A and Group B"
-            class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-gray-200 dark:border-neutral-700 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-neutral-700 transition-colors"
+            @click="sharePlate()"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg transition-colors"
+            :class="copied
+              ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 ring-1 ring-emerald-500/40'
+              : 'bg-emerald-600 text-white hover:bg-emerald-500 shadow-sm'"
+            :title="copied ? 'Shareable link copied!' : 'Copy shareable link'"
+            :aria-label="copied ? 'Shareable link copied' : 'Share plate'"
           >
-            <ArrowsRightLeftIcon class="w-3.5 h-3.5" />
-            <span>Swap</span>
-          </button>
-          <button
-            type="button"
-            @click="store.stopCompare()"
-            title="Exit comparison mode"
-            class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-gray-200 dark:border-neutral-700 text-gray-600 dark:text-gray-400 hover:text-red-500 dark:hover:text-red-400 hover:bg-gray-100 dark:hover:bg-neutral-700 transition-colors"
-          >
-            <XMarkIcon class="w-3.5 h-3.5" />
-            <span>Exit Compare</span>
+            <CheckIcon v-if="copied" class="w-4 h-4" />
+            <ShareIcon v-else class="w-4 h-4" />
+            <span>{{ copied ? 'Copied!' : 'Share' }}</span>
           </button>
         </div>
       </div>
@@ -294,5 +359,9 @@ function getMacroTextColor(
 <style scoped>
 .custom-shadow {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
+}
+.kcal-input::-webkit-inner-spin-button,
+.kcal-input::-webkit-outer-spin-button {
+  margin-left: 0.5rem;
 }
 </style>
