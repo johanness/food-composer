@@ -40,7 +40,7 @@ See [.agent/requirements.md](.agent/requirements.md) for the original product sp
 
 ### Baseline Status
 
-`npx vitest run` (35 tests across 9 files), `npx vue-tsc -b`, and `npm run build` (`vue-tsc -b && vite build`) all pass cleanly with zero errors.
+`npx vitest run` (42 tests across 10 files), `npx vue-tsc -b`, and `npm run build` (`vue-tsc -b && vite build`) all pass cleanly with zero errors.
 
 Do not introduce `vue-tsc` errors in files you touch.
 
@@ -48,22 +48,22 @@ Do not introduce `vue-tsc` errors in files you touch.
 
 - `index.html` — Entry HTML with early `localStorage` theme bootstrap to prevent flash of wrong theme
 - `src/App.vue` — Root layout, header with share button, theme toggle, and goal modal button
-- `src/types.ts` — `Nutrition`, `Food`, and `Portion` interfaces (31 nutrient fields)
+- `src/types.ts` — `Nutrition`, `Food` (including optional `aliases`), and `Portion` interfaces (31 nutrient fields)
 - `src/constants/nutrients.ts` — Single source of truth for `TRACKED_NUTRIENTS` metadata and default 2000 kcal targets
 - `src/stores/foodStore.ts` — Pinia setup store `useFoodStore` (single-plate and Group A/B comparison state, `targetKcal`, `portions`, `totals`, `targets`, and URL state hydration/sync)
 - `src/stores/savedGroupsStore.ts` — Pinia setup store `useSavedGroupsStore` (persists named food groups in `localStorage` and matches URL food sets)
 - `src/stores/themeStore.ts` — Pinia setup store `useThemeStore` (persists `'light' | 'dark'` in `localStorage`)
 - `src/services/calculator.ts` — `calculatePortions` (equal calorie split, `0` weight guard for zero-calorie foods) and `calculateTotalNutrition`
-- `src/services/searchService.ts` — `Fuse.js` fuzzy search (`searchFoods`, `getAllFoods`, `getFoodById`) over `src/data/foods.json`
+- `src/services/searchService.ts` — Two-tier food search (`searchFoods`, `getFoodGroups`, `getMatchedAliases`, `getAllFoods`, `getFoodById`) over `src/data/foods.json` combining exact/multi-token matching + staple ranking with `Fuse.js` fuzzy fallback, category filtering, and nutrition sorting
 - `src/services/nutrientRating.ts` — Smooth gradient nutrient ratings (`getNutrientRating`, `summarizeGroupRating`) with advisory upper-limit handling for water-soluble vitamins
 - `src/services/urlState.ts` — Compact base36/diff URL parameter encoding and decoding (`f`, `n`, `f2`, `n2`, `c`, `k`, `g`) for shareable plates and comparisons
-- `src/components/FoodSearch.vue` — Search input with active-group target switcher in comparison mode and dropdown results (top 50 matches)
+- `src/components/FoodSearch.vue` — Search input with active-group target switcher in comparison mode, category/sort controls, keyboard navigation, and dropdown results showing categories, matched aliases, and per-100g calories/protein (top 50 matches)
 - `src/components/GroupPanel.vue` — Food group card with editable group name, local saved-group selector/matcher, save/clear controls, and compact portion rows
 - `src/components/PlateComposer.vue` — Daily target input, compare/swap controls, single or side-by-side `GroupPanel`s, and macro/micro comparison dashboard
 - `src/components/NutritionGraphs.vue` — Grouped target verification (always-visible core essentials; collapsible Minerals and Vitamins with A/B summary badges)
 - `src/components/NutrientBar.vue` — Gradient progress bar row (single or dual A/B comparison bars) with min/max markers for a tracked nutrient
 - `src/components/GoalInput.vue` — Scrollable modal form editing min/max targets in `useFoodStore`
-- `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`) and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
+- `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`), cleans `NFS` suffixes from display names, extracts filtered `Additional Description` and curated grocery synonym `aliases`, and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
 - `src/data/foods-raw.json.gz`, `src/data/foods.json` — Compressed raw USDA FNDDS archive and transformed nutrition dataset
 - `tsconfig.app.json`, `tsconfig.node.json` — Separate TS configs for Vue app (`src/scripts` excluded) and Node scripts (`vite.config.ts`, `src/scripts/**/*.ts`)
 

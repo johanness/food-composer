@@ -39,6 +39,7 @@ export interface Food {
     id: string;
     name: string;
     group?: string;
+    aliases?: string[];
     nutrition: Nutrition;
 }
 

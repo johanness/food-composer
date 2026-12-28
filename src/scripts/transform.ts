@@ -54,10 +54,20 @@ interface FoodNutrient {
     amount?: number;
 }
 
+interface FoodAttribute {
+    name?: string;
+    value?: string;
+    foodAttributeType?: {
+        id?: number;
+        name?: string;
+    };
+}
+
 interface RawFood {
     fdcId?: number;
     description: string;
     foodNutrients?: FoodNutrient[];
+    foodAttributes?: FoodAttribute[];
     wweiaFoodCategory?: {
         wweiaFoodCategoryDescription?: string;
     };
@@ -69,6 +79,135 @@ interface RawFood {
 interface RawData {
     SurveyFoods?: RawFood[];
     FoundationFoods?: RawFood[];
+}
+
+// Survey boilerplate in USDA FNDDS "Additional Description" attributes that hurts search relevance
+const NOISY_ATTRIBUTE_PATTERNS: readonly RegExp[] = [
+    /\bNS\b/i,
+    /\bNFS\b/i,
+    /^(all|any|other)\b/i,
+    /^with or without\b/i,
+    /^(from|on) /i,
+    /^pre-sliced\b/i,
+    /^cooking spray\b/i,
+    /^canned,\s*commercially\b/i,
+    /\bother than\b/i,
+    /^all meat,\s*poultry/i,
+    /^almond,\s*coconut,\s*rice,\s*or soy milk$/i,
+    /^vegetables other than\b/i,
+    /^diet,\s*low calorie/i,
+    /^white,\s*cheese,\s*vodka/i,
+    /^butter or oil-based sauce$/i,
+    /^marinara,\s*red sauce$/i,
+    /^peppers and\/or onions$/i,
+    /^bread,\s*bun or roll$/i,
+    /^spaghetti,\s*any shape pasta$/i,
+];
+
+// Curated grocery / US-UK terminology pairs added as aliases when matching terms appear
+const CURATED_SYNONYMS: ReadonlyArray<readonly [RegExp, readonly string[]]> = [
+    [/\beggplant\b/i, ['aubergine']],
+    [/\bzucchini\b/i, ['courgette']],
+    [/\bshrimp\b/i, ['prawns']],
+    [/\bcilantro\b/i, ['coriander']],
+    [/\barugula\b/i, ['rocket']],
+    [/\bchickpeas?\b/i, ['garbanzo', 'garbanzo beans']],
+    [/\boatmeal\b/i, ['oats', 'porridge']],
+    [/\boats\b/i, ['oatmeal', 'porridge']],
+    [/\bpeppers,\s*(sweet|green|red)\b/i, ['bell pepper', 'sweet pepper']],
+    [/\bpeppers,\s*hot\b/i, ['chili pepper', 'hot pepper']],
+    [/\bonions,\s*green\b/i, ['scallion', 'scallions', 'spring onion']],
+    [/\bground\s+(beef|turkey|pork|chicken|lamb)\b/i, ['minced meat', 'mince']],
+    [/\b(fat free|nonfat)\b/i, ['skim', 'skimmed']],
+    [/\bwhole wheat\b/i, ['wholemeal', 'whole grain']],
+    [/\byogurt\b/i, ['yoghurt']],
+    [/\bdonut\b/i, ['doughnut']],
+    [/\bchili\b/i, ['chilli']],
+    [/\brutabaga\b/i, ['swede']],
+    [/\bcornstarch\b/i, ['cornflour']],
+    [/\bpowdered sugar\b/i, ['icing sugar', 'confectioners sugar']],
+    [/\bcantaloupe\b/i, ['rockmelon']],
+    [/\bcanola oil\b/i, ['rapeseed oil']],
+    [/\bsnow\s*peas?\b/i, ['mangetout']],
+    [/\bheavy cream\b/i, ['double cream']],
+    [/\bhalf and half\b/i, ['single cream']],
+    [/\bsweet potato\b/i, ['yam']],
+    [/\bsoybean curd\b/i, ['tofu', 'bean curd']],
+];
+
+function stripNfsLabel(description: string): string {
+    return description
+        .replace(/\s+or\s+NFS\b/gi, '')
+        .replace(/,\s*NFS\s*,/gi, ',')
+        .replace(/,\s*NFS\b/gi, '')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/,\s*$/g, '')
+        .trim();
+}
+
+function buildDisplayNames(items: readonly RawFood[]): string[] {
+    const nonNfsNames = new Set(
+        items
+            .map((item) => item.description.trim())
+            .filter((name) => !/\bNFS\b/.test(name))
+    );
+
+    const usedNames = new Set(nonNfsNames);
+
+    return items.map((item) => {
+        const rawName = item.description.trim();
+        if (!/\bNFS\b/.test(rawName)) {
+            return rawName;
+        }
+
+        const cleaned = stripNfsLabel(rawName);
+        if (!cleaned) {
+            return rawName;
+        }
+
+        if (!usedNames.has(cleaned)) {
+            usedNames.add(cleaned);
+            return cleaned;
+        }
+
+        const disambiguated = `${cleaned} (generic)`;
+        usedNames.add(disambiguated);
+        return disambiguated;
+    });
+}
+
+function extractAliases(item: RawFood, displayName: string): string[] {
+    const seen = new Set<string>();
+    const aliases: string[] = [];
+    const normalizedDisplay = displayName.toLowerCase();
+
+    const addAlias = (candidate: string) => {
+        const trimmed = candidate.trim();
+        if (!trimmed) return;
+        const lower = trimmed.toLowerCase();
+        if (lower === normalizedDisplay || seen.has(lower)) return;
+        seen.add(lower);
+        aliases.push(trimmed);
+    };
+
+    for (const attr of item.foodAttributes ?? []) {
+        if (attr.foodAttributeType?.name !== 'Additional Description') continue;
+        const value = attr.value?.trim();
+        if (!value || value.length > 50) continue;
+        if (NOISY_ATTRIBUTE_PATTERNS.some((pattern) => pattern.test(value))) continue;
+        addAlias(value);
+    }
+
+    const combinedText = `${displayName} ${aliases.join(' ')}`;
+    for (const [pattern, extras] of CURATED_SYNONYMS) {
+        if (pattern.test(combinedText)) {
+            for (const extra of extras) {
+                addAlias(extra);
+            }
+        }
+    }
+
+    return aliases;
 }
 
 function getNutrient(nutrients: FoodNutrient[], numbers: readonly string[]): number {
@@ -94,19 +233,25 @@ function transform() {
         const rawData = readRawData();
         const sourceFoods = rawData.SurveyFoods ?? rawData.FoundationFoods ?? [];
 
-        const transformedFoods = sourceFoods
-            .filter((item) => Array.isArray(item.foodNutrients) && item.foodNutrients.length > 0)
-            .map((item, index) => {
-                const nutrients = item.foodNutrients ?? [];
-                const group =
-                    item.wweiaFoodCategory?.wweiaFoodCategoryDescription ??
-                    item.foodCategory?.description;
+        const validFoods = sourceFoods.filter(
+            (item) => Array.isArray(item.foodNutrients) && item.foodNutrients.length > 0
+        );
+        const displayNames = buildDisplayNames(validFoods);
 
-                return {
-                    id: item.fdcId ? String(item.fdcId) : String(index + 1),
-                    name: item.description,
-                    ...(group ? { group } : {}),
-                    nutrition: {
+        const transformedFoods = validFoods.map((item, index) => {
+            const nutrients = item.foodNutrients ?? [];
+            const group =
+                item.wweiaFoodCategory?.wweiaFoodCategoryDescription ??
+                item.foodCategory?.description;
+            const name = displayNames[index];
+            const aliases = extractAliases(item, name);
+
+            return {
+                id: item.fdcId ? String(item.fdcId) : String(index + 1),
+                name,
+                ...(group ? { group } : {}),
+                ...(aliases.length > 0 ? { aliases } : {}),
+                nutrition: {
                         calories: getNutrient(nutrients, NUTRIENT_MAPPING.calories),
                         protein: getNutrient(nutrients, NUTRIENT_MAPPING.protein),
                         carbs: getNutrient(nutrients, NUTRIENT_MAPPING.carbs),
