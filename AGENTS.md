@@ -66,6 +66,7 @@ Do not introduce `vue-tsc` errors in files you touch.
 - `src/scripts/transform.ts` — Node script that decompresses `src/data/foods-raw.json.gz` (or reads `foods-raw.json`), cleans `NFS` suffixes from display names, extracts filtered `Additional Description` and curated grocery synonym `aliases`, and maps USDA `SurveyFoods` / `FoundationFoods` to `src/data/foods.json`
 - `src/data/foods-raw.json.gz`, `src/data/foods.json` — Compressed raw USDA FNDDS archive and transformed nutrition dataset
 - `tsconfig.app.json`, `tsconfig.node.json` — Separate TS configs for Vue app (`src/scripts` excluded) and Node scripts (`vite.config.ts`, `src/scripts/**/*.ts`)
+- `vite.config.ts`, `.github/workflows/deploy.yml` — Vite config (`base: '/food-composer/'`) and GitHub Pages CI/CD workflow
 
 ## Coding Conventions
 

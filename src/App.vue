@@ -82,7 +82,7 @@ onUnmounted(() => {
 
       <!-- Footer -->
        <footer class="mt-20 text-center text-sm text-gray-500 dark:text-neutral-600 border-t border-gray-200 dark:border-neutral-800 pt-8">
-          <p>Built with Vue 3, Pinia & Tailwind CSS</p>
+          <p>Made with 💙 in Hamburg</p>
        </footer>
     </div>
   </div>
